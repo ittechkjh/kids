@@ -1,6 +1,6 @@
 // 전국 17개 시도 지역행사 & 대회일정 데이터셋
 window.DODAM_EVENTS_METADATA = {
-  "lastUpdated": "2026-11-29",
+  "lastUpdated": "2026-11-30",
   "totalEvents": 2826,
   "festivalsCount": 1850,
   "contestsCount": 976,
@@ -14,9 +14,9 @@ window.DODAM_EVENTS_METADATA = {
   "regionStats": {
     "seoul": {
       "name": "서울특별시",
-      "festivals": 631,
+      "festivals": 634,
       "contests": 83,
-      "total": 714
+      "total": 717
     },
     "incheon": {
       "name": "인천광역시",
@@ -62,9 +62,9 @@ window.DODAM_EVENTS_METADATA = {
     },
     "gyeonggi": {
       "name": "경기도",
-      "festivals": 359,
+      "festivals": 356,
       "contests": 103,
-      "total": 462
+      "total": 459
     },
     "gangwon": {
       "name": "강원특별자치도",
@@ -134,12 +134,12 @@ window.DODAM_EVENTS_METADATA = {
     {
       "key": "seoul_open_data",
       "name": "서울열린데이터광장 공원문화행사",
-      "count": 391
+      "count": 394
     },
     {
       "key": "gyeonggi_data_dream",
       "name": "경기데이터드림 문화체육",
-      "count": 161
+      "count": 158
     },
     {
       "key": "wevity_contest",
@@ -151,7 +151,7 @@ window.DODAM_EVENTS_METADATA = {
 
 window.DODAM_NATIONWIDE_EVENTS = [
   {
-    "id": "gg-fest-123552737515892201",
+    "id": "gg-fest-2147837632363949198",
     "boardType": "festivals",
     "title": "제1회 상록수문화제",
     "category": "festival_culture",
@@ -182,7 +182,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8786302683133929783",
+    "id": "gg-fest-1971451917252805371",
     "boardType": "festivals",
     "title": "2014 안양 아줌마축제",
     "category": "festival_performance",
@@ -213,7 +213,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7288174315445397994",
+    "id": "gg-fest-7778278257769743992",
     "boardType": "festivals",
     "title": "2014 안양시민축제",
     "category": "expo_science",
@@ -244,7 +244,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5189337412062366083",
+    "id": "gg-fest-5475648840846747026",
     "boardType": "festivals",
     "title": "제2회 상록수문화제",
     "category": "festival_culture",
@@ -275,7 +275,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3681144391104262479",
+    "id": "gg-fest-9124728548722309102",
     "boardType": "festivals",
     "title": "제15회 구리한강 유채꽃 축제",
     "category": "festival_season",
@@ -306,7 +306,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6364087342253386383",
+    "id": "gg-fest-8975538150684208570",
     "boardType": "festivals",
     "title": "2015 안양 아줌마축제",
     "category": "festival_performance",
@@ -337,7 +337,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6367565084689647636",
+    "id": "gg-fest-3547761092202083379",
     "boardType": "festivals",
     "title": "제3회 상록수문화제",
     "category": "festival_culture",
@@ -368,7 +368,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2276899580692669176",
+    "id": "gg-fest-5903363275281316972",
     "boardType": "festivals",
     "title": "2015 안양 시민축제",
     "category": "expo_science",
@@ -399,7 +399,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4923495156860442467",
+    "id": "gg-fest-8463007825175156241",
     "boardType": "festivals",
     "title": "제15회 구리 코스모스 축제",
     "category": "festival_culture",
@@ -430,7 +430,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-155383863558979653",
+    "id": "gg-fest-8138447432810264206",
     "boardType": "festivals",
     "title": "제16회 구리한강 유채꽃 축제",
     "category": "festival_season",
@@ -461,7 +461,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7874141206913271824",
+    "id": "gg-fest-3613497864447101626",
     "boardType": "festivals",
     "title": "2016 안양 아줌마축제",
     "category": "festival_food",
@@ -523,7 +523,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3271808023281068945",
+    "id": "gg-fest-2728120568792356608",
     "boardType": "festivals",
     "title": "여르미오페스티벌",
     "category": "festival_performance",
@@ -554,7 +554,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5199100805564782007",
+    "id": "gg-fest-8475423618718682606",
     "boardType": "festivals",
     "title": "2016 광복기념음악회",
     "category": "festival_performance",
@@ -585,7 +585,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3317079486367928427",
+    "id": "gg-fest-2113032311308761773",
     "boardType": "festivals",
     "title": "제4회 상록수문화제",
     "category": "festival_culture",
@@ -616,7 +616,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5682346181433677678",
+    "id": "gg-fest-452640640225879447",
     "boardType": "festivals",
     "title": "제16회 구리 코스모스 축제",
     "category": "festival_culture",
@@ -647,7 +647,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6389070724943565346",
+    "id": "gg-fest-7279404867314404137",
     "boardType": "festivals",
     "title": "2016 안양 시민축제",
     "category": "expo_science",
@@ -678,7 +678,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8786131814754906043",
+    "id": "gg-fest-6250410800889078116",
     "boardType": "festivals",
     "title": "2016 제5회 안양공공예술프로젝트",
     "category": "expo_science",
@@ -709,7 +709,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6319608779193407132",
+    "id": "gg-fest-2837903279835329646",
     "boardType": "festivals",
     "title": "2017 안양충훈벚꽃축제",
     "category": "sports_marathon",
@@ -740,7 +740,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5221132017983413904",
+    "id": "gg-fest-2815098578147534103",
     "boardType": "festivals",
     "title": "제17회 구리 유채꽃 축제",
     "category": "festival_season",
@@ -771,7 +771,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2343553312939771626",
+    "id": "gg-fest-3048560200016914971",
     "boardType": "festivals",
     "title": "2017 안양 아줌마축제",
     "category": "festival_performance",
@@ -802,7 +802,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8519106388383019949",
+    "id": "gg-fest-4399849050668177373",
     "boardType": "festivals",
     "title": "2017 광복기념음악회",
     "category": "festival_performance",
@@ -833,7 +833,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-186067101132847730",
+    "id": "gg-fest-6262454570981929303",
     "boardType": "festivals",
     "title": "2017 안양 시민축제",
     "category": "expo_science",
@@ -864,7 +864,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8813650731809316863",
+    "id": "gg-fest-4191333747128319943",
     "boardType": "festivals",
     "title": "제5회 상록수문화제",
     "category": "festival_culture",
@@ -895,7 +895,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1481187687174687323",
+    "id": "gg-fest-5252829155575358798",
     "boardType": "festivals",
     "title": "제17회 구리 코스모스 축제",
     "category": "festival_season",
@@ -926,7 +926,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1829236681367048986",
+    "id": "gg-fest-6787755202007201537",
     "boardType": "festivals",
     "title": "2018 안양충훈벚꽃축제",
     "category": "sports_marathon",
@@ -957,7 +957,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1066824688690909122",
+    "id": "gg-fest-6703253352204284367",
     "boardType": "festivals",
     "title": "제18회 구리 유채꽃 축제",
     "category": "festival_season",
@@ -988,7 +988,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3717472705935446824",
+    "id": "gg-fest-2803502941571847982",
     "boardType": "festivals",
     "title": "2018 안양여성축제",
     "category": "festival_performance",
@@ -1019,7 +1019,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-214987807135228305",
+    "id": "gg-fest-14387327256814075",
     "boardType": "festivals",
     "title": "2018 광복기념음악회",
     "category": "festival_performance",
@@ -1050,7 +1050,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6003603168072612178",
+    "id": "gg-fest-3609981448481814552",
     "boardType": "festivals",
     "title": "2018 안양 시민축제",
     "category": "expo_science",
@@ -1081,7 +1081,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5969078032828122477",
+    "id": "gg-fest-1305760541036085294",
     "boardType": "festivals",
     "title": "제6회 상록수문화제",
     "category": "festival_culture",
@@ -1112,7 +1112,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4170724486188078477",
+    "id": "gg-fest-4451303600781611528",
     "boardType": "festivals",
     "title": "제18회 구리 코스모스 축제",
     "category": "festival_season",
@@ -1143,7 +1143,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7862243445067229059",
+    "id": "gg-fest-5576838040166663473",
     "boardType": "festivals",
     "title": "2019 안양충훈벚꽃축제",
     "category": "sports_marathon",
@@ -1174,7 +1174,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7512621634959036029",
+    "id": "gg-fest-2766517684122706982",
     "boardType": "festivals",
     "title": "제19회 구리 유채꽃 축제",
     "category": "festival_season",
@@ -1205,7 +1205,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4433082007202488370",
+    "id": "gg-fest-3935327600736030437",
     "boardType": "festivals",
     "title": "2019 안양여성축제",
     "category": "festival_performance",
@@ -1236,7 +1236,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7355058048701245949",
+    "id": "gg-fest-4809355447514064630",
     "boardType": "festivals",
     "title": "2019 광복기념음악회",
     "category": "festival_performance",
@@ -1267,7 +1267,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8983653883225625016",
+    "id": "gg-fest-8679928276741735402",
     "boardType": "festivals",
     "title": "2019 안양 시민축제",
     "category": "expo_science",
@@ -1298,7 +1298,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8160208925107310537",
+    "id": "gg-fest-4732127986572335361",
     "boardType": "festivals",
     "title": "제19회 구리 코스모스 축제",
     "category": "festival_season",
@@ -1329,7 +1329,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2223364017292078488",
+    "id": "gg-fest-1925282325005787768",
     "boardType": "festivals",
     "title": "제7회 상록수문화제",
     "category": "expo_science",
@@ -1360,7 +1360,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6435697498875122217",
+    "id": "gg-fest-7408906950974056048",
     "boardType": "festivals",
     "title": "2021 안양시민축제&amp;lt;우선멈춤&amp;gt;",
     "category": "festival_culture",
@@ -1391,7 +1391,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8391469485516471449",
+    "id": "gg-fest-3889111404348367157",
     "boardType": "festivals",
     "title": "제8회 상록수문화제",
     "category": "festival_performance",
@@ -1450,10 +1450,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-3152990181427450377",
+    "id": "gg-fest-2313629858270959693",
     "boardType": "festivals",
     "title": "2022 안양시민축제&amp;lt;우선멈춤&amp;gt;",
     "category": "festival_culture",
@@ -1484,7 +1484,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4861093235393783654",
+    "id": "gg-fest-2975624877186682965",
     "boardType": "festivals",
     "title": "제9회 상록수문화제",
     "category": "expo_science",
@@ -1543,7 +1543,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S221208131717851016",
@@ -1574,10 +1574,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-397"
+    "dday": "D-396"
   },
   {
-    "id": "gg-fest-3060549221213502658",
+    "id": "gg-fest-2849724443548117759",
     "boardType": "festivals",
     "title": "제24회 양평단월고로쇠축제",
     "category": "festival_culture",
@@ -1608,7 +1608,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7315233611972098575",
+    "id": "gg-fest-3904541589169996650",
     "boardType": "festivals",
     "title": "제20회 양평산수유한우축제",
     "category": "festival_season",
@@ -1639,7 +1639,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1863750215202075965",
+    "id": "gg-fest-1901091227330805505",
     "boardType": "festivals",
     "title": "2023 안양충훈벚꽃축제",
     "category": "festival_season",
@@ -1670,7 +1670,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-287153280878714864",
+    "id": "gg-fest-2808530838138887178",
     "boardType": "festivals",
     "title": "제13회 양평 용문산 산나물축제",
     "category": "festival_performance",
@@ -1701,7 +1701,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3171789356932953988",
+    "id": "gg-fest-7083749095250646682",
     "boardType": "festivals",
     "title": "2023 구리 유채꽃 한강예술제",
     "category": "festival_season",
@@ -1732,7 +1732,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5897923511340305499",
+    "id": "gg-fest-1420764032179878866",
     "boardType": "festivals",
     "title": "2023 광복78주년 광복기념음악회",
     "category": "festival_performance",
@@ -1763,7 +1763,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3481789770431035089",
+    "id": "gg-fest-3487520453895110788",
     "boardType": "festivals",
     "title": "2023 안양춤축제 ANYANG DANCE FESTIVAL",
     "category": "expo_science",
@@ -1794,7 +1794,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3628581613089192324",
+    "id": "gg-fest-4939532829101803020",
     "boardType": "festivals",
     "title": "제10회 상록수문화제",
     "category": "expo_science",
@@ -1825,7 +1825,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3759094814119118443",
+    "id": "gg-fest-5968044589151231916",
     "boardType": "festivals",
     "title": "제4회 양평부추축제",
     "category": "festival_food",
@@ -1856,7 +1856,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7163779623968152115",
+    "id": "gg-fest-4642309867549282117",
     "boardType": "festivals",
     "title": "2023 구리 코스모스 한강예술제",
     "category": "festival_season",
@@ -1887,7 +1887,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8403224886571081723",
+    "id": "gg-fest-1150891162264004621",
     "boardType": "festivals",
     "title": "제19회 포천백운계곡 동장군 축제",
     "category": "expo_science",
@@ -1918,7 +1918,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1040527517841118449",
+    "id": "gg-fest-6161428536573707967",
     "boardType": "festivals",
     "title": "2024 안양충훈벚꽃축제",
     "category": "festival_season",
@@ -1949,7 +1949,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4079879407895244477",
+    "id": "seoul-res-S240122144020674558",
+    "boardType": "festivals",
+    "title": "북촌전통공예체험관 프로그램(Bukchon Traditional Crafts Experience Center Program)",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "북촌전통공예체험관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 북촌전통공예체험관",
+    "startDate": "2024-05-01",
+    "endDate": "2027-04-30",
+    "applyStartDate": "2024-05-01",
+    "applyEndDate": "2027-04-30",
+    "status": "applying",
+    "targetAudience": " 제한없음(초등학생 이상)",
+    "fee": "유료(요금안내문의)",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S240122144020674558",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1705911054743XIUWJY3OQHE5U949ITJ2VDT25",
+    "description": "북촌전통공예체험관 프로그램(Bukchon Traditional Crafts Experience Center Program) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-151"
+  },
+  {
+    "id": "gg-fest-5802495081169146606",
     "boardType": "festivals",
     "title": "2024 구리 유채꽃 축제",
     "category": "festival_season",
@@ -2008,10 +2039,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-1500059331679596162",
+    "id": "gg-fest-1071727511158163190",
     "boardType": "festivals",
     "title": "2024 안양춤축제 ANYANG DANCE FESTIVAL",
     "category": "expo_science",
@@ -2042,7 +2073,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5709527975643224794",
+    "id": "gg-fest-2394433813880663034",
     "boardType": "festivals",
     "title": "2024 구리 코스모스 축제",
     "category": "festival_season",
@@ -2073,7 +2104,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6664730287740146907",
+    "id": "gg-fest-7251274921672185582",
     "boardType": "festivals",
     "title": "제27회 포천 산정호수 명성산 억새꽃 축제",
     "category": "festival_season",
@@ -2104,7 +2135,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1973451548166001621",
+    "id": "gg-fest-8602379506888872420",
     "boardType": "festivals",
     "title": "제11회 상록수문화제",
     "category": "festival_performance",
@@ -2135,7 +2166,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5166785278501828062",
+    "id": "gg-fest-8530953193944858906",
     "boardType": "festivals",
     "title": "2024 제2회 안양일번가 넘버원 페스티벌",
     "category": "festival_performance",
@@ -2166,7 +2197,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5011248027552226927",
+    "id": "gg-fest-2122929652374667671",
     "boardType": "festivals",
     "title": "제20회 포천백운계곡 동장군 축제",
     "category": "expo_science",
@@ -2256,7 +2287,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S221229095405951078",
@@ -2287,10 +2318,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-397"
+    "dday": "D-396"
   },
   {
-    "id": "gg-fest-4333144730894041991",
+    "id": "gg-fest-3354410208955998382",
     "boardType": "festivals",
     "title": "광명등문화축제",
     "category": "expo_science",
@@ -2321,7 +2352,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5599766712183741304",
+    "id": "gg-fest-5478888070029938769",
     "boardType": "festivals",
     "title": "2025 안양충훈벚꽃축제",
     "category": "festival_season",
@@ -2352,7 +2383,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6789179939760874807",
+    "id": "gg-fest-283819652687192707",
     "boardType": "festivals",
     "title": "안산 벚꽃놀이터",
     "category": "festival_season",
@@ -2383,7 +2414,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-9073883492656082163",
+    "id": "gg-fest-1296134207483991864",
     "boardType": "festivals",
     "title": "2025 포천 한탄강 가든페스타",
     "category": "festival_season",
@@ -2414,7 +2445,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7765834425666185735",
+    "id": "gg-fest-3117529152404969542",
     "boardType": "festivals",
     "title": "2025 구리 유채꽃 축제",
     "category": "festival_season",
@@ -2445,7 +2476,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8741227540244626589",
+    "id": "gg-fest-2153416728265973815",
     "boardType": "festivals",
     "title": "제33회 오리문화제",
     "category": "festival_performance",
@@ -2476,7 +2507,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-407266975198271204",
+    "id": "gg-fest-4715607401254857361",
     "boardType": "festivals",
     "title": "의정부음악극축제",
     "category": "park_eco",
@@ -2507,7 +2538,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5056618063200481149",
+    "id": "gg-fest-6210900013816222324",
     "boardType": "festivals",
     "title": "제37회 고양행주문화제",
     "category": "festival_light",
@@ -2538,7 +2569,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2973406841226989548",
+    "id": "gg-fest-7507500425299666499",
     "boardType": "festivals",
     "title": "오(oh)장미빛축제",
     "category": "festival_light",
@@ -2600,7 +2631,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4483405735081119242",
+    "id": "gg-fest-2319586655836380056",
     "boardType": "festivals",
     "title": "2025 제8회 양주 회암사지 왕실 축제",
     "category": "festival_tradition",
@@ -2631,7 +2662,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4770197342347958513",
+    "id": "gg-fest-4851412141398889716",
     "boardType": "festivals",
     "title": "동두천락페스티벌",
     "category": "festival_performance",
@@ -2662,7 +2693,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5127297042512558551",
+    "id": "gg-fest-2115286768601055880",
     "boardType": "festivals",
     "title": "남한산성문화제",
     "category": "festival_tradition",
@@ -2693,7 +2724,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1009161060502347084",
+    "id": "gg-fest-9110375065610607019",
     "boardType": "festivals",
     "title": "구름산예술제",
     "category": "expo_science",
@@ -2752,10 +2783,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-6548744307461853064",
+    "id": "gg-fest-8419411365215055231",
     "boardType": "festivals",
     "title": "2025 구리 코스모스 축제",
     "category": "festival_season",
@@ -2786,7 +2817,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4469695389097931676",
+    "id": "gg-fest-7672837895202665032",
     "boardType": "festivals",
     "title": "2025년 제7회 양주 천만송이 천일홍 축제",
     "category": "festival_season",
@@ -2817,7 +2848,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5081633092220032857",
+    "id": "gg-fest-29299447748045827",
     "boardType": "festivals",
     "title": "2025 안양춤축제 ANYANG DANCE FESTIVAL",
     "category": "expo_science",
@@ -2848,7 +2879,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8557199024143018340",
+    "id": "gg-fest-7843904060850561235",
     "boardType": "festivals",
     "title": "2025 고양호수예술축제",
     "category": "festival_performance",
@@ -2879,7 +2910,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1048641941432681641",
+    "id": "gg-fest-1751735696990071258",
     "boardType": "festivals",
     "title": "회룡문화제",
     "category": "festival_culture",
@@ -2910,7 +2941,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5319191005147305852",
+    "id": "gg-fest-3582942298920323881",
     "boardType": "festivals",
     "title": "제12회 상록수문화제",
     "category": "expo_science",
@@ -2941,7 +2972,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6128609746345424647",
+    "id": "gg-fest-5006009122002982609",
     "boardType": "festivals",
     "title": "의왕백운호수축제",
     "category": "festival_tradition",
@@ -2972,7 +3003,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4285265935279727774",
+    "id": "gg-fest-2839567937105358351",
     "boardType": "festivals",
     "title": "동두천시 자원봉사 축제",
     "category": "festival_culture",
@@ -3003,7 +3034,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3536463358691383307",
+    "id": "gg-fest-6203961486937211238",
     "boardType": "festivals",
     "title": "2025 페스티벌 광명",
     "category": "festival_performance",
@@ -3034,7 +3065,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8266631272524159313",
+    "id": "gg-fest-4915084459348160786",
     "boardType": "festivals",
     "title": "천사데이기념행사",
     "category": "sports_marathon",
@@ -3065,7 +3096,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7590498730367572544",
+    "id": "gg-fest-8079873336297476584",
     "boardType": "festivals",
     "title": "2025 제3회 안양일번가 넘버원 페스티벌",
     "category": "festival_performance",
@@ -3096,7 +3127,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4663501532464196554",
+    "id": "gg-fest-4527087925526762941",
     "boardType": "festivals",
     "title": "제22회 자라섬 재즈페스티벌",
     "category": "festival_performance",
@@ -3127,7 +3158,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7344887891412322428",
+    "id": "gg-fest-7680133274970192",
     "boardType": "festivals",
     "title": "2025 구리 빛 축제",
     "category": "festival_light",
@@ -3158,7 +3189,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6855608106593597964",
+    "id": "gg-fest-5732340832254632865",
     "boardType": "festivals",
     "title": "왕방산 국제MTB대회",
     "category": "festival_tradition",
@@ -3220,7 +3251,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6329905536888662411",
+    "id": "gg-fest-8496429236665034915",
     "boardType": "festivals",
     "title": "광명동굴빛축제",
     "category": "festival_light",
@@ -3251,7 +3282,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1851139684372964577",
+    "id": "gg-fest-5882148777181099457",
     "boardType": "festivals",
     "title": "동두천 청소년 별자리과학 축제",
     "category": "festival_culture",
@@ -3282,7 +3313,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7525155464798772279",
+    "id": "gg-fest-1023761100894984915",
     "boardType": "festivals",
     "title": "도심재생 야간축제",
     "category": "festival_culture",
@@ -3561,7 +3592,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8828398798762820752",
+    "id": "gg-fest-2793854143061472307",
     "boardType": "festivals",
     "title": "2025 동두천무형문화대축제",
     "category": "festival_performance",
@@ -3682,7 +3713,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-2642299",
@@ -3775,7 +3806,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3473295",
@@ -3806,7 +3837,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-1506389",
@@ -3868,7 +3899,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-292961",
@@ -3899,7 +3930,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-2809535",
@@ -3930,7 +3961,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3107059",
@@ -3961,7 +3992,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S251024140943450780",
@@ -3992,7 +4023,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S251229135612718733",
@@ -4023,7 +4054,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S251211152049329500",
@@ -4054,10 +4085,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-1579248099205202439",
+    "id": "gg-fest-1938424204467701935",
     "boardType": "festivals",
     "title": "2026년 판교마당바위 해맞이축제",
     "category": "park_eco",
@@ -4116,7 +4147,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S251118151942565695",
@@ -4147,7 +4178,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-2433596",
@@ -4178,7 +4209,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3075387",
@@ -4271,10 +4302,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-6483827546984775228",
+    "id": "gg-fest-4610651011922271472",
     "boardType": "festivals",
     "title": "의왕왕송호수 겨울축제(날짜미정)",
     "category": "festival_tradition",
@@ -4550,193 +4581,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
-  },
-  {
-    "id": "seoul-res-S260219101249709810",
-    "boardType": "festivals",
-    "title": "[서대문 도보여행] (1코스) 독립의 열망을 품은 길, 의주로 -토,일",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "충정로 일대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 충정로 일대",
-    "startDate": "2026-02-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(초등생이상 ※미취학 아동 참여 불가)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260219101249709810",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1771463856139H3HLUVQ66SUF3BXT258TT779M",
-    "description": "[서대문 도보여행] (1코스) 독립의 열망을 품은 길, 의주로 -토,일 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "문화행사",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260219105240053113",
-    "boardType": "festivals",
-    "title": "[서대문도보여행] (3코스) 신촌 응답하라 7080 - 토,일",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "신촌 일대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 신촌 일대",
-    "startDate": "2026-02-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(초등생 이상 ※미취학 아동 참여 불가)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260219105240053113",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17714660059159W31CRCV2X53FF7T9BQYZH33J",
-    "description": "[서대문도보여행] (3코스) 신촌 응답하라 7080 - 토,일 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "문화행사",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260219105939817351",
-    "boardType": "festivals",
-    "title": "[서대문도보여행] (4코스) 젊음의 도시 신촌 대학탐방 - 토,일",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "신촌 일대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 신촌 일대",
-    "startDate": "2026-02-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(초등생 이상 ※미취학 아동 참여 불가)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260219105939817351",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1771466410975H0Q0M4C9F0E8JVTG6TARKZC6X",
-    "description": "[서대문도보여행] (4코스) 젊음의 도시 신촌 대학탐방 - 토,일 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "문화행사",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260219103325998584",
-    "boardType": "festivals",
-    "title": "[서대문 도보여행] (2코스) 역사와 함께하는 안산 트레킹 로드 - 토,일 오전10시",
-    "category": "sports_marathon",
-    "categoryName": "가족마라톤·걷기",
-    "badge": "🏃 가족마라톤",
-    "organizer": "무악재 일대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 무악재 일대",
-    "startDate": "2026-02-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(초등생이상 ※미취학 아동 참여 불가)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260219103325998584",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1771464860756NPA0213GVYODR6P7RX4WW99T1",
-    "description": "[서대문 도보여행] (2코스) 역사와 함께하는 안산 트레킹 로드 - 토,일 오전10시 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "문화행사",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260219110239284010",
-    "boardType": "festivals",
-    "title": "[서대문 도보여행] (5코스) 안산자락길 나만의 힐링로드 - (수) 오전10시",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "무악재 일대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 무악재 일대",
-    "startDate": "2026-02-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260219110239284010",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1771466585767ELLZ0TQSEWMBY2K7ZH804R9IH",
-    "description": "[서대문 도보여행] (5코스) 안산자락길 나만의 힐링로드 - (수) 오전10시 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "문화행사",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260219110747674175",
-    "boardType": "festivals",
-    "title": "[서대문 도보여행] (5코스) 안산자락길 나만의 힐링로드 - (수) 오후3시",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "무악재 일대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 무악재 일대",
-    "startDate": "2026-02-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260219110747674175",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1771466895764T1DBQ9O37SD99S0SPGQSOFFPD",
-    "description": "[서대문 도보여행] (5코스) 안산자락길 나만의 힐링로드 - (수) 오후3시 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "문화행사",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S251230111810028700",
@@ -4767,69 +4612,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
-  },
-  {
-    "id": "seoul-res-S260121103540996855",
-    "boardType": "festivals",
-    "title": "용산가족공원 텃밭 분양(휠체어 장애인-개인)",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "용산가족공원>텃밭",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 용산가족공원>텃밭",
-    "startDate": "2026-02-12",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-12",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 장애인(휠체어 장애인)",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260121103540996855",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17689601087798PK3TWGELFIRX7F087XLANWIH",
-    "description": "용산가족공원 텃밭 분양(휠체어 장애인-개인) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "농장체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260119094803988526",
-    "boardType": "festivals",
-    "title": "용산가족공원 텃밭 분양(개인)",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "용산가족공원>텃밭",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 용산가족공원>텃밭",
-    "startDate": "2026-02-12",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-12",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(서울시민)",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260119094803988526",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768785023270IVHDVYP7P2RSWN4CGPVD8EV4F",
-    "description": "용산가족공원 텃밭 분양(개인) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "농장체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-391883",
@@ -4863,37 +4646,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S260120093914230381",
-    "boardType": "festivals",
-    "title": "용산가족공원 텃밭 분양(단체)",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "용산가족공원>텃밭",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 용산가족공원>텃밭",
-    "startDate": "2026-02-20",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-02-20",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260120093914230381",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1768870286466YXDQP1KCT3MPMWU8TIYT817JT",
-    "description": "용산가족공원 텃밭 분양(단체) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "농장체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
     "id": "seoul-res-S260221121628918043",
     "boardType": "festivals",
     "title": "(한강야생탐사센터/상시) '26년 한강생태유아놀이 기관모집",
@@ -4922,7 +4674,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-1892201",
@@ -5139,7 +4891,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3479057",
@@ -5232,7 +4984,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-3488655",
@@ -5263,7 +5015,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
     "id": "tourapi-fest-3488421",
@@ -5294,7 +5046,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
     "id": "tourapi-fest-506398",
@@ -5387,7 +5139,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
     "id": "tourapi-fest-4062064",
@@ -5511,7 +5263,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-25"
+    "dday": "D-24"
   },
   {
     "id": "tourapi-fest-525292",
@@ -5669,37 +5421,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S260320170624732091",
-    "boardType": "festivals",
-    "title": "2026년 서울역사박물관 어린이박물관 관람 안내 (개인)",
-    "category": "expo_science",
-    "categoryName": "박물관·과학·전시",
-    "badge": "🏛️ 박물관·과학·전시",
-    "organizer": "서울역사박물관",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 서울역사박물관",
-    "startDate": "2026-03-27",
-    "endDate": "2026-12-31",
-    "applyStartDate": "2026-03-27",
-    "applyEndDate": "2026-12-31",
-    "status": "applying",
-    "targetAudience": " 가족(6~13세 어린이를 동반한 가족)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260320170624732091",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17739940976200MRGT4JQG2UXAYUPRNH1XN6H8",
-    "description": "2026년 서울역사박물관 어린이박물관 관람 안내 (개인) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "전시/관람",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-32"
-  },
-  {
     "id": "seoul-res-S260327162305644088",
     "boardType": "festivals",
     "title": "[금천구] 호암산 치유의 숲길-성인 대상 산림치유 프로그램(월/화/금/일)",
@@ -5728,7 +5449,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260327164415079205",
@@ -5759,7 +5480,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S260320170624732091",
+    "boardType": "festivals",
+    "title": "2026년 서울역사박물관 어린이박물관 관람 안내 (개인)",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "서울역사박물관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 서울역사박물관",
+    "startDate": "2026-03-27",
+    "endDate": "2026-12-31",
+    "applyStartDate": "2026-03-27",
+    "applyEndDate": "2026-12-31",
+    "status": "applying",
+    "targetAudience": " 가족(6~13세 어린이를 동반한 가족)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260320170624732091",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17739940976200MRGT4JQG2UXAYUPRNH1XN6H8",
+    "description": "2026년 서울역사박물관 어린이박물관 관람 안내 (개인) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3110031",
@@ -6026,7 +5778,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-04-01",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=2026%20%EB%AC%B8%ED%99%94%EA%B0%80%20%EC%9E%88%EB%8A%94%20%EB%82%A0",
@@ -6038,7 +5790,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-999659",
@@ -6162,7 +5914,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-4"
+    "dday": "D-3"
   },
   {
     "id": "seoul-res-S260327145232997620",
@@ -6193,7 +5945,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260327154204488439",
@@ -6224,7 +5976,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260327162312620249",
@@ -6255,7 +6007,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260202111818860854",
@@ -6286,10 +6038,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-3"
+    "dday": "D-2"
   },
   {
-    "id": "gg-fest-4112669786697040931",
+    "id": "gg-fest-6506863010652483171",
     "boardType": "festivals",
     "title": "제20회 수진공원 벌터산한마당축제",
     "category": "expo_science",
@@ -7080,7 +6832,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-04-04",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%EC%95%88%EC%84%B1%20%EB%82%A8%EC%82%AC%EB%8B%B9%EB%B0%94%EC%9A%B0%EB%8D%95%EC%9D%B4%20%ED%92%8D%EB%AC%BC%EB%8B%A8%20%EC%83%81%EC%84%A4%20%EA%B3%B5%EC%97%B0%20%E2%80%98%EA%B3%B0%EB%B1%85%EC%9D%B4%ED%85%84%EB%8B%A4%E2%80%99",
@@ -7092,7 +6844,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-142186",
@@ -7374,7 +7126,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5179435196973214484",
+    "id": "gg-fest-6056521715714212506",
     "boardType": "festivals",
     "title": "이천체험문화축제",
     "category": "festival_food",
@@ -7526,7 +7278,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-11"
+    "dday": "D-10"
   },
   {
     "id": "tourapi-fest-2541370",
@@ -8025,7 +7777,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5475338419684288002",
+    "id": "gg-fest-2392427447165386377",
     "boardType": "festivals",
     "title": "2026 김포 벚꽃축제",
     "category": "festival_season",
@@ -8335,7 +8087,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6078285427079215392",
+    "id": "gg-fest-4504394300363008814",
     "boardType": "festivals",
     "title": "하남뮤직페스티벌",
     "category": "festival_performance",
@@ -8456,7 +8208,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-16"
+    "dday": "D-15"
   },
   {
     "id": "tourapi-fest-3113152",
@@ -8583,7 +8335,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4291500052394469221",
+    "id": "gg-fest-2654464377167515890",
     "boardType": "festivals",
     "title": "군포철쭉축제",
     "category": "expo_science",
@@ -9417,7 +9169,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "tourapi-fest-506473",
@@ -9479,7 +9231,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3489178",
@@ -9944,7 +9696,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-2974166",
@@ -10164,7 +9916,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8633316849820830392",
+    "id": "gg-fest-2887702102342801669",
     "boardType": "festivals",
     "title": "여주도자기축제",
     "category": "expo_science",
@@ -10505,7 +10257,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3427173555259301510",
+    "id": "gg-fest-5777628594410796055",
     "boardType": "festivals",
     "title": "제41회 부천복사골예술제",
     "category": "expo_science",
@@ -10877,7 +10629,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-887047120657561937",
+    "id": "gg-fest-2328108646095693889",
     "boardType": "festivals",
     "title": "성남 어린이날 행사",
     "category": "festival_performance",
@@ -10936,7 +10688,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-715421",
@@ -11342,7 +11094,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4098263013766782772",
+    "id": "gg-fest-3849721650059410612",
     "boardType": "festivals",
     "title": "제16회 화성시 가족사랑축제",
     "category": "festival_culture",
@@ -11373,7 +11125,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4229399886302439165",
+    "id": "gg-fest-7724873278146551982",
     "boardType": "festivals",
     "title": "지구촌 어울림 축제",
     "category": "festival_food",
@@ -11559,7 +11311,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8025783198801873901",
+    "id": "gg-fest-5152358853821985335",
     "boardType": "festivals",
     "title": "식품안전의 날 행사",
     "category": "festival_culture",
@@ -11962,7 +11714,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-866760244018918623",
+    "id": "gg-fest-4360685869767418973",
     "boardType": "festivals",
     "title": "화성시 연등 음악 축제",
     "category": "festival_culture",
@@ -12303,7 +12055,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3856350614496293132",
+    "id": "gg-fest-7500878649432962240",
     "boardType": "festivals",
     "title": "제15회 화성 뱃놀이 축제",
     "category": "festival_performance",
@@ -12334,7 +12086,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4877714610614341966",
+    "id": "gg-fest-8207142811876132339",
     "boardType": "festivals",
     "title": "화성뱃놀이축제",
     "category": "festival_culture",
@@ -12734,7 +12486,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-4082595",
@@ -12765,7 +12517,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-1835137",
@@ -12830,37 +12582,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S260224104301208605",
-    "boardType": "festivals",
-    "title": "정동한바퀴(중구 도보관광 프로그램)",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "정동극장",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 정동극장",
-    "startDate": "2026-06-05",
-    "endDate": "2026-11-30",
-    "applyStartDate": "2026-06-05",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "targetAudience": " 제한없음",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260224104301208605",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=177189742337285VMDY8KRAXEA33XRS0BYNLJX",
-    "description": "정동한바퀴(중구 도보관광 프로그램) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-1"
-  },
-  {
     "id": "seoul-res-S260224101724117788",
     "boardType": "festivals",
     "title": "한양도성 남산구간(중구 도보관광 프로그램)",
@@ -12889,7 +12610,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260224102109201335",
@@ -12920,7 +12641,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260224102837558949",
@@ -12951,7 +12672,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S260224104301208605",
+    "boardType": "festivals",
+    "title": "정동한바퀴(중구 도보관광 프로그램)",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "정동극장",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 정동극장",
+    "startDate": "2026-06-05",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-06-05",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260224104301208605",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=177189742337285VMDY8KRAXEA33XRS0BYNLJX",
+    "description": "정동한바퀴(중구 도보관광 프로그램) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260224103058044167",
@@ -12982,7 +12734,100 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S260224101456347520",
+    "boardType": "festivals",
+    "title": "광희문 달빛로드(중구 도보관광 프로그램)",
+    "category": "festival_light",
+    "categoryName": "빛·야경·드론쇼",
+    "badge": "✨ 빛·야경축제",
+    "organizer": "흥인지문(1,4호선 동대문역 6번 출구 앞)",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 흥인지문(1,4호선 동대문역 6번 출구 앞)",
+    "startDate": "2026-06-05",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-06-05",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음(보호자동반 必)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260224101456347520",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1772770436859FVMU39KTXDCBT4QMU34THEOFY",
+    "description": "광희문 달빛로드(중구 도보관광 프로그램) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S260224103707722202",
+    "boardType": "festivals",
+    "title": "남산 기억로(중구 도보관광 프로그램)",
+    "category": "festival_tradition",
+    "categoryName": "전통·역사문화",
+    "badge": "🎎 전통·역사문화",
+    "organizer": "남산골 한옥마을",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 남산골 한옥마을",
+    "startDate": "2026-06-05",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-06-05",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260224103707722202",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1771897111959TMFP5ZV9M0EV5UBO4HTWZMTYT",
+    "description": "남산 기억로(중구 도보관광 프로그램) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S260224100937129854",
+    "boardType": "festivals",
+    "title": "장충단 호국의 길(중구 도보관광 프로그램)",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "장충단비(동대입구역(3호선) 6번 출구 앞)",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 장충단비(동대입구역(3호선) 6번 출구 앞)",
+    "startDate": "2026-06-05",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-06-05",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음(보호자동반 必)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260224100937129854",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17870186981769YQ22XI384KQRK8NHIGLQL8HI",
+    "description": "장충단 호국의 길(중구 도보관광 프로그램) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-3386681",
@@ -14442,7 +14287,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8073718489486892514",
+    "id": "gg-fest-6467516315643468078",
     "boardType": "festivals",
     "title": "2026 김포 아라마린페스티벌",
     "category": "festival_culture",
@@ -14876,7 +14721,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3250407618667546608",
+    "id": "gg-fest-4382813684417016304",
     "boardType": "festivals",
     "title": "6월 마토예술제",
     "category": "festival_performance",
@@ -14935,7 +14780,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "가족나들이"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
     "id": "tourapi-fest-1801011",
@@ -16457,7 +16302,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2730088618438976154",
+    "id": "gg-fest-8370245257581095801",
     "boardType": "contests",
     "title": "제16회 평택뮤직페스티벌&amp;전국밴드경연대회",
     "category": "contest_general",
@@ -16919,7 +16764,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-2539802",
@@ -17415,7 +17260,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
     "id": "tourapi-fest-4097098",
@@ -18376,7 +18221,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "tourapi-fest-4109448",
@@ -18441,37 +18286,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S260331102728499826",
-    "boardType": "festivals",
-    "title": "[동대문구]숲해설(쉬어가는 숲)",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "배봉산 야외무대",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 배봉산 야외무대",
-    "startDate": "2026-09-01",
-    "endDate": "2026-11-30",
-    "applyStartDate": "2026-09-01",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "targetAudience": " 제한없음",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260331102728499826",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1774920661391TJH7F2XZY965D2XZ53NE7YAOJ",
-    "description": "[동대문구]숲해설(쉬어가는 숲) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "산림여가",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-1"
-  },
-  {
     "id": "seoul-res-S260331092511567063",
     "boardType": "festivals",
     "title": "[동대문구]숲해설(유아대상)",
@@ -18500,7 +18314,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260331094059820862",
@@ -18531,7 +18345,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260331095645441301",
@@ -18562,7 +18376,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260331101020237744",
@@ -18593,7 +18407,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S260331102728499826",
+    "boardType": "festivals",
+    "title": "[동대문구]숲해설(쉬어가는 숲)",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "배봉산 야외무대",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 배봉산 야외무대",
+    "startDate": "2026-09-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-09-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260331102728499826",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1774920661391TJH7F2XZY965D2XZ53NE7YAOJ",
+    "description": "[동대문구]숲해설(쉬어가는 숲) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "산림여가",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S260305144721722072",
@@ -18624,10 +18469,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-5673130409153785714",
+    "id": "gg-fest-5533486205032223877",
     "boardType": "festivals",
     "title": "2026 파크콘서트",
     "category": "festival_performance",
@@ -19185,7 +19030,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-9152942659154953340",
+    "id": "gg-fest-7337287265296361329",
     "boardType": "festivals",
     "title": "사회복지페스티벌",
     "category": "festival_culture",
@@ -19461,7 +19306,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "seoul-res-S260814141742001692",
@@ -19492,10 +19337,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
-    "id": "gg-fest-5271027364183689449",
+    "id": "gg-fest-6600547070505401080",
     "boardType": "festivals",
     "title": "2026년 파주포크페스티벌",
     "category": "festival_performance",
@@ -19526,7 +19371,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7870660179654409960",
+    "id": "gg-fest-7839721833078031103",
     "boardType": "festivals",
     "title": "화성송산포도축제",
     "category": "farm_harvest",
@@ -19929,7 +19774,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8077055481891994003",
+    "id": "gg-fest-7638685749179020047",
     "boardType": "festivals",
     "title": "제18회 DMZ 국제다큐멘터리 영화제",
     "category": "festival_performance",
@@ -20828,7 +20673,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4854736491123581112",
+    "id": "gg-fest-6999261065337501963",
     "boardType": "festivals",
     "title": "제13회 노을동요제",
     "category": "festival_performance",
@@ -21197,7 +21042,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-10"
+    "dday": "D-9"
   },
   {
     "id": "tourapi-fest-2728613",
@@ -21944,7 +21789,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1893305185499657226",
+    "id": "gg-fest-3934760998803790884",
     "boardType": "festivals",
     "title": "제20회 시흥갯골축제",
     "category": "festival_performance",
@@ -21975,7 +21820,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5082585907174553609",
+    "id": "gg-fest-1132776067906514634",
     "boardType": "festivals",
     "title": "2026 과천공연예술축제",
     "category": "festival_performance",
@@ -22006,7 +21851,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1139942478298758436",
+    "id": "gg-fest-7753975088223641157",
     "boardType": "festivals",
     "title": "부천국제만화제",
     "category": "festival_culture",
@@ -22843,7 +22688,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1264313606453354695",
+    "id": "gg-fest-488926819923140573",
     "boardType": "festivals",
     "title": "하남이성산성문화축제",
     "category": "festival_food",
@@ -22874,7 +22719,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4451742093770387851",
+    "id": "gg-fest-4342700189622840967",
     "boardType": "festivals",
     "title": "제3회 도농 어울림 축제",
     "category": "festival_culture",
@@ -23491,7 +23336,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130072",
@@ -23522,7 +23367,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130368",
@@ -23553,7 +23398,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2656739",
@@ -23584,7 +23429,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2763826",
@@ -23615,7 +23460,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2779116",
@@ -23646,7 +23491,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2931892",
@@ -23677,7 +23522,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2931932",
@@ -23708,7 +23553,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3005374",
@@ -23739,7 +23584,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3015096",
@@ -23770,7 +23615,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3043602",
@@ -23801,7 +23646,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3055494",
@@ -23832,7 +23677,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3075454",
@@ -23863,7 +23708,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3081404",
@@ -23894,7 +23739,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3082918",
@@ -23925,7 +23770,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3082948",
@@ -23956,7 +23801,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3395136",
@@ -23987,7 +23832,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2758036",
@@ -24018,7 +23863,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-229911",
@@ -24049,7 +23894,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1934593",
@@ -24080,7 +23925,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4177310",
@@ -24111,7 +23956,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1611872",
@@ -24142,7 +23987,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3036287",
@@ -24173,7 +24018,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4172567",
@@ -24204,7 +24049,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4172456",
@@ -24235,7 +24080,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4171855",
@@ -24266,7 +24111,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4171802",
@@ -24297,7 +24142,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3017214",
@@ -24328,7 +24173,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1784117",
@@ -24359,7 +24204,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2010617",
@@ -24390,7 +24235,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130536",
@@ -24421,7 +24266,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4175556",
@@ -24452,7 +24297,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3081930",
@@ -24483,7 +24328,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3081851",
@@ -24514,7 +24359,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2638587",
@@ -24545,7 +24390,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1842088",
@@ -24576,7 +24421,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2751586",
@@ -24607,7 +24452,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129703",
@@ -24638,7 +24483,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3416331",
@@ -24669,7 +24514,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1113463",
@@ -24700,7 +24545,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2757395",
@@ -24731,7 +24576,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2798027",
@@ -24762,7 +24607,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2610168",
@@ -24793,7 +24638,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129765",
@@ -24824,7 +24669,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129781",
@@ -24855,7 +24700,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129840",
@@ -24886,7 +24731,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129946",
@@ -24917,7 +24762,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129993",
@@ -24948,7 +24793,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130019",
@@ -24979,7 +24824,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130081",
@@ -25010,7 +24855,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130099",
@@ -25041,7 +24886,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130136",
@@ -25072,7 +24917,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130162",
@@ -25103,7 +24948,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130252",
@@ -25134,7 +24979,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130295",
@@ -25165,7 +25010,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130358",
@@ -25196,7 +25041,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130438",
@@ -25227,7 +25072,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130523",
@@ -25258,7 +25103,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130668",
@@ -25289,7 +25134,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130701",
@@ -25320,7 +25165,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130759",
@@ -25351,7 +25196,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130766",
@@ -25382,7 +25227,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130803",
@@ -25413,7 +25258,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130804",
@@ -25444,7 +25289,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130815",
@@ -25475,7 +25320,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130831",
@@ -25506,7 +25351,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130837",
@@ -25537,7 +25382,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130848",
@@ -25568,7 +25413,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130861",
@@ -25599,7 +25444,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130863",
@@ -25630,7 +25475,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130907",
@@ -25661,7 +25506,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-231975",
@@ -25692,7 +25537,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-252656",
@@ -25723,7 +25568,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-589639",
@@ -25754,7 +25599,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-690984",
@@ -25785,7 +25630,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-764191",
@@ -25816,7 +25661,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-795012",
@@ -25847,7 +25692,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1022196",
@@ -25878,7 +25723,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1105923",
@@ -25909,7 +25754,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1116611",
@@ -25940,7 +25785,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1177980",
@@ -25971,7 +25816,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1284446",
@@ -26002,7 +25847,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1395604",
@@ -26033,7 +25878,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1605877",
@@ -26064,7 +25909,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1626328",
@@ -26095,7 +25940,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1627305",
@@ -26126,7 +25971,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1684836",
@@ -26157,7 +26002,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1722441",
@@ -26188,7 +26033,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1747948",
@@ -26219,7 +26064,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1938427",
@@ -26250,7 +26095,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1944709",
@@ -26281,7 +26126,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1959509",
@@ -26312,7 +26157,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2033055",
@@ -26343,7 +26188,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2049478",
@@ -26374,7 +26219,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2363243",
@@ -26405,7 +26250,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2369504",
@@ -26436,7 +26281,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2370207",
@@ -26467,7 +26312,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2371605",
@@ -26498,7 +26343,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2493039",
@@ -26529,7 +26374,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2514027",
@@ -26560,7 +26405,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2536623",
@@ -26591,7 +26436,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2537146",
@@ -26622,7 +26467,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2551464",
@@ -26653,7 +26498,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2613665",
@@ -26684,7 +26529,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2648106",
@@ -26715,7 +26560,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2650054",
@@ -26746,7 +26591,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2719566",
@@ -26777,7 +26622,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2720650",
@@ -26808,7 +26653,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2733410",
@@ -26839,7 +26684,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2739454",
@@ -26870,7 +26715,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2751074",
@@ -26901,7 +26746,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2766538",
@@ -26932,7 +26777,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2775531",
@@ -26963,7 +26808,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2782404",
@@ -26994,7 +26839,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2790505",
@@ -27025,7 +26870,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "세종특별자치시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2795559",
@@ -27056,7 +26901,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2795796",
@@ -27087,7 +26932,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3333975",
@@ -27118,7 +26963,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3369859",
@@ -27149,7 +26994,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3428354",
@@ -27180,7 +27025,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3440381",
@@ -27211,7 +27056,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3588481",
@@ -27242,7 +27087,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4087160",
@@ -27273,7 +27118,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130870",
@@ -27304,7 +27149,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130655",
@@ -27335,7 +27180,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130719",
@@ -27366,7 +27211,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130858",
@@ -27397,7 +27242,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-662140",
@@ -27428,7 +27273,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-1615946",
@@ -27459,7 +27304,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2601710",
@@ -27490,7 +27335,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2752134",
@@ -27521,7 +27366,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130878",
@@ -27552,7 +27397,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2779442",
@@ -27583,7 +27428,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2932047",
@@ -27614,7 +27459,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3006865",
@@ -27645,7 +27490,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3027519",
@@ -27676,7 +27521,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3030422",
@@ -27707,7 +27552,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3043208",
@@ -27738,7 +27583,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3076035",
@@ -27769,7 +27614,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3079178",
@@ -27800,7 +27645,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3386123",
@@ -27831,7 +27676,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-4060957",
@@ -27862,7 +27707,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2553566",
@@ -27893,7 +27738,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3008744",
@@ -27924,7 +27769,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3089983",
@@ -27955,7 +27800,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3035875",
@@ -27986,7 +27831,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-2752466",
@@ -28017,7 +27862,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-130498",
@@ -28048,7 +27893,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-3085035",
@@ -28079,7 +27924,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-cul-129728",
@@ -28110,7 +27955,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2742194",
@@ -28141,7 +27986,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2660545",
@@ -28172,7 +28017,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3441328",
@@ -28203,7 +28048,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3448401",
@@ -28234,7 +28079,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-126119",
@@ -28265,7 +28110,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-126490",
@@ -28296,7 +28141,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130143",
@@ -28327,7 +28172,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130191",
@@ -28358,7 +28203,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130825",
@@ -28389,7 +28234,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130826",
@@ -28420,7 +28265,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1105980",
@@ -28451,7 +28296,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1125312",
@@ -28482,7 +28327,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1627481",
@@ -28513,7 +28358,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1694495",
@@ -28544,7 +28389,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1908192",
@@ -28575,7 +28420,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2371001",
@@ -28606,7 +28451,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2507011",
@@ -28637,7 +28482,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2545920",
@@ -28668,7 +28513,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2551413",
@@ -28699,7 +28544,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2662902",
@@ -28730,7 +28575,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2714225",
@@ -28761,7 +28606,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2742225",
@@ -28792,7 +28637,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2742316",
@@ -28823,7 +28668,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2742469",
@@ -28854,7 +28699,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2752336",
@@ -28885,7 +28730,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2753854",
@@ -28916,7 +28761,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2755676",
@@ -28947,7 +28792,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2756153",
@@ -28978,7 +28823,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2766536",
@@ -29009,7 +28854,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3080928",
@@ -29040,7 +28885,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3082317",
@@ -29071,7 +28916,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "세종특별자치시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3341251",
@@ -29102,7 +28947,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3351144",
@@ -29133,7 +28978,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3353336",
@@ -29164,7 +29009,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2773287",
@@ -29195,7 +29040,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2733981",
@@ -29226,7 +29071,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2753103",
@@ -29257,7 +29102,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2743740",
@@ -29288,7 +29133,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130827",
@@ -29319,7 +29164,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128989",
@@ -29350,7 +29195,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130778",
@@ -29381,7 +29226,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2863914",
@@ -29412,7 +29257,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2752942",
@@ -29443,7 +29288,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2754482",
@@ -29474,7 +29319,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131143",
@@ -29505,7 +29350,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-407172",
@@ -29536,7 +29381,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3018678",
@@ -29567,7 +29412,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1885110",
@@ -29598,7 +29443,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131187",
@@ -29629,7 +29474,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-587289",
@@ -29660,7 +29505,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3454469",
@@ -29691,7 +29536,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130854",
@@ -29722,7 +29567,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131136",
@@ -29753,7 +29598,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131137",
@@ -29784,7 +29629,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131138",
@@ -29815,7 +29660,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131139",
@@ -29846,7 +29691,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131145",
@@ -29877,7 +29722,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131150",
@@ -29908,7 +29753,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131222",
@@ -29939,7 +29784,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131408",
@@ -29970,7 +29815,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131447",
@@ -30001,7 +29846,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131451",
@@ -30032,7 +29877,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131455",
@@ -30063,7 +29908,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131456",
@@ -30094,7 +29939,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131474",
@@ -30125,7 +29970,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131513",
@@ -30156,7 +30001,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131633",
@@ -30187,7 +30032,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131640",
@@ -30218,7 +30063,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131644",
@@ -30249,7 +30094,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131686",
@@ -30280,7 +30125,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131696",
@@ -30311,7 +30156,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131824",
@@ -30342,7 +30187,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131847",
@@ -30373,7 +30218,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131885",
@@ -30404,7 +30249,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1117178",
@@ -30435,7 +30280,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1622322",
@@ -30466,7 +30311,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1623708",
@@ -30497,7 +30342,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1884337",
@@ -30528,7 +30373,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1896625",
@@ -30559,7 +30404,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1939121",
@@ -30590,7 +30435,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1971317",
@@ -30621,7 +30466,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1973361",
@@ -30652,7 +30497,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2392565",
@@ -30683,7 +30528,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2465032",
@@ -30714,7 +30559,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2673827",
@@ -30745,7 +30590,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2737317",
@@ -30776,7 +30621,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2762808",
@@ -30807,7 +30652,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2818337",
@@ -30838,7 +30683,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2740098",
@@ -30869,7 +30714,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131188",
@@ -30900,7 +30745,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1613631",
@@ -30931,7 +30776,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4104487",
@@ -30962,7 +30807,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-129394",
@@ -30993,7 +30838,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2782971",
@@ -31024,7 +30869,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1351373",
@@ -31055,7 +30900,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3060959",
@@ -31086,7 +30931,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2854436",
@@ -31117,7 +30962,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128177",
@@ -31148,7 +30993,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-131801",
@@ -31179,7 +31024,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1972487",
@@ -31210,7 +31055,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2588908",
@@ -31241,7 +31086,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3013923",
@@ -31272,7 +31117,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2554516",
@@ -31303,7 +31148,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128566",
@@ -31334,7 +31179,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1351667",
@@ -31365,7 +31210,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1996263",
@@ -31396,7 +31241,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3466257",
@@ -31427,7 +31272,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1082315",
@@ -31458,7 +31303,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1351017",
@@ -31489,7 +31334,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2436435",
@@ -31520,7 +31365,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2662610",
@@ -31551,7 +31396,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2771373",
@@ -31582,7 +31427,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3357398",
@@ -31613,7 +31458,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3444315",
@@ -31644,7 +31489,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4171749",
@@ -31675,7 +31520,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1346799",
@@ -31706,7 +31551,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1351484",
@@ -31737,7 +31582,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2007983",
@@ -31768,7 +31613,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2537165",
@@ -31799,7 +31644,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2610850",
@@ -31830,7 +31675,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2711379",
@@ -31861,7 +31706,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3082235",
@@ -31892,7 +31737,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2023330",
@@ -31923,7 +31768,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2650827",
@@ -31954,7 +31799,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128604",
@@ -31985,7 +31830,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2789519",
@@ -32016,7 +31861,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1351613",
@@ -32047,7 +31892,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3337188",
@@ -32078,7 +31923,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "세종특별자치시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1553067",
@@ -32109,7 +31954,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2827405",
@@ -32140,7 +31985,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128564",
@@ -32171,7 +32016,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4151496",
@@ -32202,7 +32047,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2790490",
@@ -32233,7 +32078,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2996749",
@@ -32264,7 +32109,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2736733",
@@ -32295,7 +32140,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2822328",
@@ -32326,7 +32171,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2380834",
@@ -32357,7 +32202,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128618",
@@ -32388,7 +32233,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3061178",
@@ -32419,7 +32264,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1689699",
@@ -32450,7 +32295,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2736727",
@@ -32481,7 +32326,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2007117",
@@ -32512,7 +32357,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2615319",
@@ -32543,7 +32388,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-660722",
@@ -32574,7 +32419,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-751881",
@@ -32605,7 +32450,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-128218",
@@ -32636,7 +32481,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-129785",
@@ -32667,7 +32512,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130148",
@@ -32698,7 +32543,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130712",
@@ -32729,7 +32574,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1054895",
@@ -32760,7 +32605,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1798541",
@@ -32791,7 +32636,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1838591",
@@ -32822,7 +32667,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1838602",
@@ -32853,7 +32698,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1850672",
@@ -32884,7 +32729,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-1956986",
@@ -32915,7 +32760,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2033294",
@@ -32946,7 +32791,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2379568",
@@ -32977,7 +32822,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2385666",
@@ -33008,7 +32853,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2469139",
@@ -33039,7 +32884,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2514062",
@@ -33070,7 +32915,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2515791",
@@ -33101,7 +32946,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2613272",
@@ -33132,7 +32977,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2623664",
@@ -33163,7 +33008,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2654508",
@@ -33194,7 +33039,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2655877",
@@ -33225,7 +33070,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2663368",
@@ -33256,7 +33101,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2676283",
@@ -33287,7 +33132,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2718735",
@@ -33318,7 +33163,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2778182",
@@ -33349,7 +33194,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2753817",
@@ -33380,7 +33225,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2745731",
@@ -33411,7 +33256,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2470024",
@@ -33442,7 +33287,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130606",
@@ -33473,7 +33318,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2759936",
@@ -33504,7 +33349,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2782811",
@@ -33535,7 +33380,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3376308",
@@ -33566,7 +33411,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2514714",
@@ -33597,7 +33442,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3581398",
@@ -33628,7 +33473,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3340253",
@@ -33659,7 +33504,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3000522",
@@ -33690,7 +33535,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4060676",
@@ -33721,7 +33566,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3578788",
@@ -33752,7 +33597,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3534509",
@@ -33783,7 +33628,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2608977",
@@ -33814,7 +33659,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2554569",
@@ -33845,7 +33690,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2554262",
@@ -33876,7 +33721,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130952",
@@ -33907,7 +33752,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "세종특별자치시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2563078",
@@ -33938,7 +33783,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3019131",
@@ -33969,7 +33814,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-770557",
@@ -34000,7 +33845,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130934",
@@ -34031,7 +33876,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2453996",
@@ -34062,7 +33907,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2782072",
@@ -34093,7 +33938,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130857",
@@ -34124,7 +33969,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4160739",
@@ -34155,7 +34000,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130513",
@@ -34186,7 +34031,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2559372",
@@ -34217,7 +34062,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130897",
@@ -34248,7 +34093,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-130263",
@@ -34279,7 +34124,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2765202",
@@ -34310,7 +34155,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3446993",
@@ -34341,7 +34186,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2734820",
@@ -34372,7 +34217,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2747505",
@@ -34403,7 +34248,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4157931",
@@ -34434,7 +34279,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2369352",
@@ -34465,7 +34310,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4155788",
@@ -34496,7 +34341,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-753850",
@@ -34527,7 +34372,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2451912",
@@ -34558,7 +34403,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2778914",
@@ -34589,7 +34434,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4133718",
@@ -34620,7 +34465,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-946271",
@@ -34651,7 +34496,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2980474",
@@ -34682,7 +34527,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2744422",
@@ -34713,7 +34558,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2743251",
@@ -34744,7 +34589,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2734219",
@@ -34775,7 +34620,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2745701",
@@ -34806,7 +34651,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2753098",
@@ -34837,7 +34682,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2762882",
@@ -34868,7 +34713,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3306903",
@@ -34899,7 +34744,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3057020",
@@ -34930,7 +34775,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3305837",
@@ -34961,7 +34806,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3305883",
@@ -34992,7 +34837,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3306317",
@@ -35023,7 +34868,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3307741",
@@ -35054,7 +34899,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4026181",
@@ -35085,7 +34930,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4026182",
@@ -35116,7 +34961,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4026184",
@@ -35147,7 +34992,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4026465",
@@ -35178,7 +35023,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4027370",
@@ -35209,7 +35054,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3083429",
@@ -35240,7 +35085,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3069551",
@@ -35271,7 +35116,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2931803",
@@ -35302,7 +35147,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3060803",
@@ -35333,7 +35178,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3114823",
@@ -35364,7 +35209,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2910530",
@@ -35395,7 +35240,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "제주특별자치도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2914258",
@@ -35426,7 +35271,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2930391",
@@ -35457,7 +35302,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3060930",
@@ -35488,7 +35333,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2910520",
@@ -35519,7 +35364,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2915352",
@@ -35550,7 +35395,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2924615",
@@ -35581,7 +35426,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-2931477",
@@ -35612,7 +35457,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3306421",
@@ -35643,7 +35488,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3306766",
@@ -35674,7 +35519,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-3307662",
@@ -35705,7 +35550,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4008284",
@@ -35736,7 +35581,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4011069",
@@ -35767,7 +35612,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-kw-4011152",
@@ -35798,7 +35643,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "공공데이터포털"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261001095049851872",
@@ -35829,7 +35674,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261001095928739036",
@@ -35860,10 +35705,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "gg-fest-6977848255077399001",
+    "id": "gg-fest-2595891806595218588",
     "boardType": "festivals",
     "title": "제5회 정자동 놀터축제 및 작품발표회",
     "category": "expo_science",
@@ -35894,7 +35739,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2165555952968835409",
+    "id": "gg-fest-3804069416735582899",
     "boardType": "festivals",
     "title": "2026 모두모여모란",
     "category": "festival_performance",
@@ -35925,7 +35770,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3102505379354124115",
+    "id": "gg-fest-1618300768660260842",
     "boardType": "festivals",
     "title": "튼튼쑥쑥 걷기대회",
     "category": "sports_marathon",
@@ -35956,7 +35801,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4416545105314426295",
+    "id": "gg-fest-8518535867000798843",
     "boardType": "festivals",
     "title": "식품제조 홍보 및 판매관",
     "category": "festival_culture",
@@ -35987,6 +35832,37 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
+    "id": "gg-park-41450-00064",
+    "boardType": "festivals",
+    "title": "[하남시] 미사 수변 13호 공원 주말 가족 피크닉·공원산책",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "경기도 하남시청",
+    "sourceType": "gyeonggi_data_dream",
+    "sourceLabel": "경기데이터드림 공원정보",
+    "region": "gyeonggi",
+    "regionName": "경기도",
+    "location": "경기도 하남시 풍산동 584",
+    "startDate": "2026-10-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-10-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": "가족 나들이객 / 어린이",
+    "fee": "무료 개방",
+    "url": "https://data.gg.go.kr",
+    "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
+    "description": "미사 수변 13호 공원 (수변공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
+    "tags": [
+      "경기데이터드림",
+      "수변공원",
+      "하남시",
+      "주말피크닉"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
     "id": "gg-park-41310-00104",
     "boardType": "festivals",
     "title": "[구리시] 갈매천공원 주말 가족 피크닉·공원산책",
@@ -36015,7 +35891,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "구리시",
       "주말피크닉"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "gg-park-41113-00035",
@@ -36046,21 +35922,21 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "수원시",
       "주말피크닉"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "gg-park-41210-00076",
+    "id": "gg-park-41370-00127",
     "boardType": "festivals",
-    "title": "[광명시] 일직수변공원 주말 가족 피크닉·공원산책",
+    "title": "[오산시] 세교2지구 제1호 수변공원 주말 가족 피크닉·공원산책",
     "category": "park_eco",
     "categoryName": "숲·공원 생태체험",
     "badge": "🌿 숲·공원 생태체험",
-    "organizer": "경기도 광명시청",
+    "organizer": "오산시 환경사업소 도시공원녹지과",
     "sourceType": "gyeonggi_data_dream",
     "sourceLabel": "경기데이터드림 공원정보",
     "region": "gyeonggi",
     "regionName": "경기도",
-    "location": "경기도 광명시 일직동 395-4",
+    "location": "경기도 오산시 궐동 802",
     "startDate": "2026-10-01",
     "endDate": "2026-11-30",
     "applyStartDate": "2026-10-01",
@@ -36070,45 +35946,14 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "fee": "무료 개방",
     "url": "https://data.gg.go.kr",
     "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "일직수변공원 (수변공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
+    "description": "세교2지구 제1호 수변공원 (수변공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
     "tags": [
       "경기데이터드림",
       "수변공원",
-      "광명시",
+      "오산시",
       "주말피크닉"
     ],
-    "dday": "D-1"
-  },
-  {
-    "id": "gg-park-41500-00042",
-    "boardType": "festivals",
-    "title": "[이천시] 설봉아랫마을문화공원 주말 가족 피크닉·공원산책",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "경기도 이천시청",
-    "sourceType": "gyeonggi_data_dream",
-    "sourceLabel": "경기데이터드림 공원정보",
-    "region": "gyeonggi",
-    "regionName": "경기도",
-    "location": "경기도 이천시 관고동 246-7",
-    "startDate": "2026-10-01",
-    "endDate": "2026-11-30",
-    "applyStartDate": "2026-10-01",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "targetAudience": "가족 나들이객 / 어린이",
-    "fee": "무료 개방",
-    "url": "https://data.gg.go.kr",
-    "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "설봉아랫마을문화공원 (문화공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
-    "tags": [
-      "경기데이터드림",
-      "문화공원",
-      "이천시",
-      "주말피크닉"
-    ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "gg-park-41220-00301",
@@ -36139,69 +35984,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "평택시",
       "주말피크닉"
     ],
-    "dday": "D-1"
-  },
-  {
-    "id": "gg-park-41390-00181",
-    "boardType": "festivals",
-    "title": "[시흥시] 밤비천물길공원 주말 가족 피크닉·공원산책",
-    "category": "farm_harvest",
-    "categoryName": "수확·농촌체험",
-    "badge": "🍎 수확·농촌체험",
-    "organizer": "경기도 시흥시청",
-    "sourceType": "gyeonggi_data_dream",
-    "sourceLabel": "경기데이터드림 공원정보",
-    "region": "gyeonggi",
-    "regionName": "경기도",
-    "location": "경기도 시흥시 대야동 642-64",
-    "startDate": "2026-10-01",
-    "endDate": "2026-11-30",
-    "applyStartDate": "2026-10-01",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "targetAudience": "가족 나들이객 / 어린이",
-    "fee": "무료 개방",
-    "url": "https://data.gg.go.kr",
-    "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "밤비천물길공원 (수변공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
-    "tags": [
-      "경기데이터드림",
-      "수변공원",
-      "시흥시",
-      "주말피크닉"
-    ],
-    "dday": "D-1"
-  },
-  {
-    "id": "gg-park-41390-00184",
-    "boardType": "festivals",
-    "title": "[시흥시] 매화체육공원1 주말 가족 피크닉·공원산책",
-    "category": "festival_season",
-    "categoryName": "꽃·단풍·계절축제",
-    "badge": "🌸 계절·꽃축제",
-    "organizer": "경기도 시흥시청",
-    "sourceType": "gyeonggi_data_dream",
-    "sourceLabel": "경기데이터드림 공원정보",
-    "region": "gyeonggi",
-    "regionName": "경기도",
-    "location": "경기도 시흥시 매화동 154-1",
-    "startDate": "2026-10-01",
-    "endDate": "2026-11-30",
-    "applyStartDate": "2026-10-01",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "targetAudience": "가족 나들이객 / 어린이",
-    "fee": "무료 개방",
-    "url": "https://data.gg.go.kr",
-    "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "매화체육공원1 (체육공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
-    "tags": [
-      "경기데이터드림",
-      "체육공원",
-      "시흥시",
-      "주말피크닉"
-    ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "gg-park-41465-00127",
@@ -36232,43 +36015,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용인시",
       "주말피크닉"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "gg-park-41220-00102",
+    "id": "gg-park-41480-00050",
     "boardType": "festivals",
-    "title": "[평택시] 군문 수변공원 주말 가족 피크닉·공원산책",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "경기도 평택시청",
-    "sourceType": "gyeonggi_data_dream",
-    "sourceLabel": "경기데이터드림 공원정보",
-    "region": "gyeonggi",
-    "regionName": "경기도",
-    "location": "경기도 평택시 군문동 201-1",
-    "startDate": "2026-10-01",
-    "endDate": "2026-11-30",
-    "applyStartDate": "2026-10-01",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "targetAudience": "가족 나들이객 / 어린이",
-    "fee": "무료 개방",
-    "url": "https://data.gg.go.kr",
-    "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "군문 수변공원 (수변공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
-    "tags": [
-      "경기데이터드림",
-      "수변공원",
-      "평택시",
-      "주말피크닉"
-    ],
-    "dday": "D-1"
-  },
-  {
-    "id": "gg-park-41480-00111",
-    "boardType": "festivals",
-    "title": "[파주시] 운정지구 수변공원3 주말 가족 피크닉·공원산책",
+    "title": "[파주시] 오름공원 주말 가족 피크닉·공원산책",
     "category": "park_eco",
     "categoryName": "숲·공원 생태체험",
     "badge": "🌿 숲·공원 생태체험",
@@ -36277,7 +36029,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "sourceLabel": "경기데이터드림 공원정보",
     "region": "gyeonggi",
     "regionName": "경기도",
-    "location": "경기도 파주시 야당동 1086",
+    "location": "경기도 파주시 야당동 993",
     "startDate": "2026-10-01",
     "endDate": "2026-11-30",
     "applyStartDate": "2026-10-01",
@@ -36287,28 +36039,28 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "fee": "무료 개방",
     "url": "https://data.gg.go.kr",
     "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "운정지구 수변공원3 (수변공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
+    "description": "오름공원 (문화공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
     "tags": [
       "경기데이터드림",
-      "수변공원",
+      "문화공원",
       "파주시",
       "주말피크닉"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "gg-park-41210-00075",
+    "id": "gg-park-41570-00201",
     "boardType": "festivals",
-    "title": "[광명시] 기형도문화공원 주말 가족 피크닉·공원산책",
+    "title": "[김포시] 율생체육공원 주말 가족 피크닉·공원산책",
     "category": "park_eco",
     "categoryName": "숲·공원 생태체험",
     "badge": "🌿 숲·공원 생태체험",
-    "organizer": "경기도 광명시청",
+    "organizer": "경기도 김포시 체육과",
     "sourceType": "gyeonggi_data_dream",
     "sourceLabel": "경기데이터드림 공원정보",
     "region": "gyeonggi",
     "regionName": "경기도",
-    "location": "경기도 광명시 일직동 산20-2외",
+    "location": "경기도 김포시 대곶면 율생리 219-27",
     "startDate": "2026-10-01",
     "endDate": "2026-11-30",
     "applyStartDate": "2026-10-01",
@@ -36318,17 +36070,17 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "fee": "무료 개방",
     "url": "https://data.gg.go.kr",
     "imageUrl": "https://images.unsplash.com/photo-1519331379826-f10be5486c6f?w=800&auto=format&fit=crop&q=80",
-    "description": "기형도문화공원 (문화공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
+    "description": "율생체육공원 (체육공원) - 잔디마당, 산책로, 편의시설이 완비된 경기도 가족 나들이 추천 공원입니다.",
     "tags": [
       "경기데이터드림",
-      "문화공원",
-      "광명시",
+      "체육공원",
+      "김포시",
       "주말피크닉"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "rss-gg-9026538996926426622",
+    "id": "rss-gg-7983273646881735463",
     "boardType": "festivals",
     "title": "2021 안양시민축제&amp;amp;lt;우선멈춤&amp;amp;gt;",
     "category": "park_eco",
@@ -36355,10 +36107,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기데이터드림",
       "경기도"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "rss-gg-6988961311738680751",
+    "id": "rss-gg-6099874955799725473",
     "boardType": "festivals",
     "title": "2022 안양시민축제&amp;amp;lt;우선멈춤&amp;amp;gt;",
     "category": "park_eco",
@@ -36385,10 +36137,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기데이터드림",
       "경기도"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "rss-gg-2893476652191323101",
+    "id": "rss-gg-3672253103623751771",
     "boardType": "contests",
     "title": "제16회 평택뮤직페스티벌&amp;amp;전국밴드경연대회",
     "category": "contest_general",
@@ -36415,7 +36167,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기데이터드림",
       "경기도"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-140799",
@@ -36976,7 +36728,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7270883382243957407",
+    "id": "gg-fest-2602868227674804038",
     "boardType": "festivals",
     "title": "안성맞춤 남사당바우덕이축제",
     "category": "festival_culture",
@@ -37007,7 +36759,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-55840133784080861",
+    "id": "gg-fest-2354750546710649426",
     "boardType": "festivals",
     "title": "2026 헤이리 판 페스티벌",
     "category": "expo_science",
@@ -37689,7 +37441,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5821779869049174521",
+    "id": "gg-fest-2391883841883959700",
     "boardType": "festivals",
     "title": "정조효문화제 및 정조대왕능행차 공동재현",
     "category": "festival_tradition",
@@ -37720,7 +37472,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-326836218532318945",
+    "id": "gg-fest-486329464834508701",
     "boardType": "festivals",
     "title": "용인시민의 날 연계 축제 행사",
     "category": "festival_culture",
@@ -37751,7 +37503,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3272008858081072615",
+    "id": "gg-fest-7519070687949365509",
     "boardType": "festivals",
     "title": "2026 수원화성 미디어아트",
     "category": "festival_light",
@@ -37844,7 +37596,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1102230604909959876",
+    "id": "gg-fest-1173614884964588214",
     "boardType": "festivals",
     "title": "2026 정조대왕 능행차 공동재현",
     "category": "festival_tradition",
@@ -37875,7 +37627,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-6421484924609039051",
+    "id": "gg-fest-4658192734706732236",
     "boardType": "festivals",
     "title": "제63회 수원화성문화제",
     "category": "festival_tradition",
@@ -38340,7 +38092,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-9050384759846353758",
+    "id": "gg-fest-3460708945930728186",
     "boardType": "festivals",
     "title": "제18회 시민어울림한마당",
     "category": "festival_culture",
@@ -39143,10 +38895,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "gg-fest-3911367568954306848",
+    "id": "gg-fest-6895553971691568092",
     "boardType": "festivals",
     "title": "제26회 복사골청소년예술제",
     "category": "festival_culture",
@@ -39177,7 +38929,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1401233291149568525",
+    "id": "gg-fest-3846751053264830357",
     "boardType": "festivals",
     "title": "제3회 파주페어_북앤컬처",
     "category": "expo_science",
@@ -39608,7 +39360,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "tourapi-fest-4099133",
@@ -39658,7 +39410,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-10-12",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=2026%20DMZ%20OPEN%20Festival",
@@ -39670,7 +39422,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-3011280",
@@ -39983,7 +39735,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "wevity-9059469321703668231",
+    "id": "wevity-5723539965281608421",
     "boardType": "contests",
     "title": "제5회 한국여성작가 회화공모전 & K-WOMEN IN PARIS",
     "category": "contest_music",
@@ -40000,7 +39752,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=111880",
@@ -40014,7 +39766,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7337157810953129216",
+    "id": "wevity-7215085828619416114",
     "boardType": "contests",
     "title": "제1회 중앙일보 어린이 미술대회",
     "category": "contest_music",
@@ -40031,7 +39783,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=111838",
@@ -40045,7 +39797,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6174955238477287009",
+    "id": "wevity-2859836627686861236",
     "boardType": "contests",
     "title": "제14회 한옥디자인 국제 공모전",
     "category": "contest_music",
@@ -40062,7 +39814,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=109966",
@@ -40076,7 +39828,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-914199480237375278",
+    "id": "wevity-1759777939947710050",
     "boardType": "contests",
     "title": "신용보증재단중앙회 캐릭터공모전",
     "category": "contest_art",
@@ -40093,7 +39845,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112609",
@@ -40107,7 +39859,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-33735297834184895",
+    "id": "wevity-3882586509765013822",
     "boardType": "contests",
     "title": "HJC 헬멧 그래픽 디자인 공모전 2026",
     "category": "contest_art",
@@ -40124,7 +39876,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112563",
@@ -40138,7 +39890,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6197114435086332832",
+    "id": "wevity-8574629776469868528",
     "boardType": "contests",
     "title": "2026 제35회 대한민국패키지디자인대전",
     "category": "contest_art",
@@ -40155,7 +39907,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112525",
@@ -40169,7 +39921,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8080541379467613218",
+    "id": "wevity-2336105922527739018",
     "boardType": "contests",
     "title": "키위 오픈 기념 웹툰 연재 공모전 (누구나 작가가 될 수 있다)",
     "category": "contest_art",
@@ -40186,7 +39938,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112499",
@@ -40200,7 +39952,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7740727209889489678",
+    "id": "wevity-5694019282421170209",
     "boardType": "contests",
     "title": "제30회 보령머드축제 공식 포스터 디자인 공모전",
     "category": "contest_art",
@@ -40217,7 +39969,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112467",
@@ -40231,7 +39983,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7044932810419509531",
+    "id": "wevity-8582312514464077471",
     "boardType": "contests",
     "title": "밀양아리랑대축제 AI 포스터 공모전",
     "category": "contest_art",
@@ -40248,7 +40000,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112439",
@@ -40262,7 +40014,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4809045103433908091",
+    "id": "wevity-7702284356778235112",
     "boardType": "contests",
     "title": "2027 영암 왕인문화축제 홍보물 디자인 공모전",
     "category": "contest_art",
@@ -40279,7 +40031,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112350",
@@ -40293,7 +40045,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5406911889407893050",
+    "id": "wevity-9096148856389060280",
     "boardType": "contests",
     "title": "전국 어린이 에너지절약 그림 포스터 공모전",
     "category": "contest_art",
@@ -40310,7 +40062,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112347",
@@ -40324,7 +40076,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8890243671108670178",
+    "id": "wevity-6026868701248439749",
     "boardType": "contests",
     "title": "2027 춘천마임축제 메인포스터 디자인 공모전",
     "category": "contest_art",
@@ -40341,7 +40093,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112331",
@@ -40355,13 +40107,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-847412443233135342",
+    "id": "wevity-4141193949878150343",
     "boardType": "contests",
-    "title": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전",
+    "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
     "category": "contest_art",
     "categoryName": "사생대회·미술공모",
     "badge": "🎨 사생·미술공모",
-    "organizer": "문화체육관광부",
+    "organizer": "밝은성모안과의원",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "chungnam",
@@ -40372,12 +40124,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112325",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261112140625_50314e43.jpg",
-    "description": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전 - 문화체육관광부 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112262",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261109181003_00584828.jpg",
+    "description": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 - 밝은성모안과의원 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
     "tags": [
       "전국대회",
       "공모전",
@@ -40386,13 +40138,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6196232096572870597",
+    "id": "wevity-8662542883893007735",
     "boardType": "contests",
-    "title": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전",
+    "title": "제57회 대원 수퍼만화 대상",
     "category": "contest_art",
     "categoryName": "사생대회·미술공모",
     "badge": "🎨 사생·미술공모",
-    "organizer": "밝은성모안과의원",
+    "organizer": "대원씨아이(주)",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "busan",
@@ -40403,12 +40155,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112262",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261109181003_00584828.jpg",
-    "description": "폰트 출시 기념 ㅂㅇㅅㅁ 디자인 공모전 - 밝은성모안과의원 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112246",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261109160620_b2944c7f.jpg",
+    "description": "제57회 대원 수퍼만화 대상 - 대원씨아이(주) 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
     "tags": [
       "전국대회",
       "공모전",
@@ -40417,13 +40169,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1295130154295555030",
+    "id": "wevity-7801598624827060735",
     "boardType": "contests",
-    "title": "제57회 대원 수퍼만화 대상",
+    "title": "한국연구재단 창립 50주년 기념 대국민 엠블럼 공모전",
     "category": "contest_art",
     "categoryName": "사생대회·미술공모",
     "badge": "🎨 사생·미술공모",
-    "organizer": "대원씨아이(주)",
+    "organizer": "한국연구재단",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "daegu",
@@ -40434,12 +40186,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112246",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261109160620_b2944c7f.jpg",
-    "description": "제57회 대원 수퍼만화 대상 - 대원씨아이(주) 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=1&ix=112229",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261111232324_e0903a85.jpg",
+    "description": "한국연구재단 창립 50주년 기념 대국민 엠블럼 공모전 - 한국연구재단 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
     "tags": [
       "전국대회",
       "공모전",
@@ -40448,13 +40200,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2570623418074207339",
+    "id": "wevity-2456995237562280546",
     "boardType": "contests",
-    "title": "한국연구재단 창립 50주년 기념 대국민 엠블럼 공모전",
+    "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
     "category": "contest_art",
     "categoryName": "사생대회·미술공모",
     "badge": "🎨 사생·미술공모",
-    "organizer": "한국연구재단",
+    "organizer": "(주)미미월드",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "ulsan",
@@ -40465,38 +40217,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112229",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261111232324_e0903a85.jpg",
-    "description": "한국연구재단 창립 50주년 기념 대국민 엠블럼 공모전 - 한국연구재단 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "미술",
-      "울산광역시"
-    ]
-  },
-  {
-    "id": "wevity-5765102897382336295",
-    "boardType": "contests",
-    "title": "2026 미미홈 꾸미기 콘테스트 (미미홈꾸)",
-    "category": "contest_art",
-    "categoryName": "사생대회·미술공모",
-    "badge": "🎨 사생·미술공모",
-    "organizer": "(주)미미월드",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gyeongnam",
-    "regionName": "경상남도",
-    "location": "경상남도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112034",
@@ -40506,11 +40227,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전국대회",
       "공모전",
       "미술",
-      "경상남도"
+      "울산광역시"
     ]
   },
   {
-    "id": "wevity-4386628836086424577",
+    "id": "wevity-4844982999523444773",
     "boardType": "contests",
     "title": "서울미래인재재단 대표 캐릭터 공모전 (서울의 미래, 새로운 얼굴)",
     "category": "contest_art",
@@ -40527,7 +40248,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111977",
@@ -40541,38 +40262,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4733280368284905628",
-    "boardType": "contests",
-    "title": "타구·바쿠와 함께하는 신규 캐릭터 기념품 디자인 공모전",
-    "category": "contest_art",
-    "categoryName": "사생대회·미술공모",
-    "badge": "🎨 사생·미술공모",
-    "organizer": "대구교통공사",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "daegu",
-    "regionName": "대구광역시",
-    "location": "대구광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111939",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261030193034_4f29d5bf.jpg",
-    "description": "타구·바쿠와 함께하는 신규 캐릭터 기념품 디자인 공모전 - 대구교통공사 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "미술",
-      "대구광역시"
-    ]
-  },
-  {
-    "id": "wevity-1242655884595399198",
+    "id": "wevity-1249864179843723923",
     "boardType": "contests",
     "title": "2026 레진성인공모전",
     "category": "contest_art",
@@ -40581,15 +40271,15 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "organizer": "레진엔터테인먼트",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gyeongbuk",
-    "regionName": "경상북도",
-    "location": "경상북도 및 전국 온라인 접수",
+    "region": "gyeongnam",
+    "regionName": "경상남도",
+    "location": "경상남도 및 전국 온라인 접수",
     "startDate": "2026-10-15",
     "endDate": "2026-12-15",
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111586",
@@ -40599,11 +40289,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전국대회",
       "공모전",
       "미술",
-      "경상북도"
+      "경상남도"
     ]
   },
   {
-    "id": "wevity-4281151132899011871",
+    "id": "wevity-8805309907210112245",
     "boardType": "contests",
     "title": "2026 제23회 고양호수만화축제 청소년만화 공모전",
     "category": "contest_art",
@@ -40620,7 +40310,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111498",
@@ -40634,13 +40324,44 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6086650306186472680",
+    "id": "wevity-7043394098936952001",
     "boardType": "contests",
     "title": "2026 대한민국 국제 어린이 미술 대회",
     "category": "contest_art",
     "categoryName": "사생대회·미술공모",
     "badge": "🎨 사생·미술공모",
     "organizer": "국제 파인 아트 디자인 협회",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "gyeongbuk",
+    "regionName": "경상북도",
+    "location": "경상북도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111394",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261003014022_9ef40469.jpg",
+    "description": "2026 대한민국 국제 어린이 미술 대회 - 국제 파인 아트 디자인 협회 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "미술",
+      "경상북도"
+    ]
+  },
+  {
+    "id": "wevity-9207985307085691285",
+    "boardType": "contests",
+    "title": "CREPET AWARDS 2026 반려용품 디자인 공모전",
+    "category": "contest_art",
+    "categoryName": "사생대회·미술공모",
+    "badge": "🎨 사생·미술공모",
+    "organizer": "주식회사 에이아이아트",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gwangju",
@@ -40651,12 +40372,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111394",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261003014022_9ef40469.jpg",
-    "description": "2026 대한민국 국제 어린이 미술 대회 - 국제 파인 아트 디자인 협회 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111351",
+    "imageUrl": "https://www.wevity.com/upload/contest/20260929203851_7cc926b5.jpg",
+    "description": "CREPET AWARDS 2026 반려용품 디자인 공모전 - 주식회사 에이아이아트 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
     "tags": [
       "전국대회",
       "공모전",
@@ -40665,13 +40386,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6832043921264506516",
+    "id": "wevity-7953830681691623229",
     "boardType": "contests",
-    "title": "CREPET AWARDS 2026 반려용품 디자인 공모전",
-    "category": "contest_art",
-    "categoryName": "사생대회·미술공모",
-    "badge": "🎨 사생·미술공모",
-    "organizer": "주식회사 에이아이아트",
+    "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
+    "category": "contest_coding",
+    "categoryName": "AI·코딩·SW대회",
+    "badge": "💻 AI·코딩대회",
+    "organizer": "라사라패션교육개발",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "jeonbuk",
@@ -40682,38 +40403,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=111351",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260929203851_7cc926b5.jpg",
-    "description": "CREPET AWARDS 2026 반려용품 디자인 공모전 - 주식회사 에이아이아트 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "미술",
-      "전북특별자치도"
-    ]
-  },
-  {
-    "id": "wevity-4978664343077657364",
-    "boardType": "contests",
-    "title": "제6회 플라이하이 AI 패션 디자인 고교 콘테스트",
-    "category": "contest_coding",
-    "categoryName": "AI·코딩·SW대회",
-    "badge": "💻 AI·코딩대회",
-    "organizer": "라사라패션교육개발",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "jeonnam",
-    "regionName": "전라남도",
-    "location": "전라남도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=110817",
@@ -40723,11 +40413,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전국대회",
       "공모전",
       "미술",
-      "전라남도"
+      "전북특별자치도"
     ]
   },
   {
-    "id": "wevity-8677928379920916132",
+    "id": "wevity-5143811142688659894",
     "boardType": "contests",
     "title": "2026년 천안시청소년재단 공식 마스코트 공모전",
     "category": "contest_art",
@@ -40744,7 +40434,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112338",
@@ -40758,7 +40448,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1453732461252564244",
+    "id": "wevity-2223769495061233046",
+    "boardType": "contests",
+    "title": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전",
+    "category": "contest_art",
+    "categoryName": "사생대회·미술공모",
+    "badge": "🎨 사생·미술공모",
+    "organizer": "문화체육관광부",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "jeonnam",
+    "regionName": "전라남도",
+    "location": "전라남도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112325",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261112140625_50314e43.jpg",
+    "description": "쉽고 바른 정보통신기술(ICT) 공공언어 웹툰 공모전 - 문화체육관광부 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "미술",
+      "전라남도"
+    ]
+  },
+  {
+    "id": "wevity-2273758557238334105",
     "boardType": "contests",
     "title": "광명상생플랫폼 로고 공모전",
     "category": "contest_art",
@@ -40775,7 +40496,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112279",
@@ -40789,7 +40510,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5701552373184050757",
+    "id": "wevity-3684569135653506779",
     "boardType": "contests",
     "title": "건학 50주년 기념 동명대학교 캐릭터 공모전",
     "category": "contest_art",
@@ -40806,7 +40527,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112233",
@@ -40820,7 +40541,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7745171720999370802",
+    "id": "wevity-7659505129676993233",
     "boardType": "contests",
     "title": "유랑 사회적협동조합 로고 디자인 공모전",
     "category": "contest_art",
@@ -40837,7 +40558,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112215",
@@ -40851,7 +40572,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8670297332544260359",
+    "id": "wevity-2900169024383139386",
     "boardType": "contests",
     "title": "생성형 AI를 활용한 평택시청소년재단 캐릭터(마스코트) 공모전",
     "category": "contest_art",
@@ -40868,7 +40589,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112204",
@@ -40882,7 +40603,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3705707696887165467",
+    "id": "wevity-8436377941795216943",
     "boardType": "contests",
     "title": "Tree Eco 파충류 캐릭터 디자인 공모전",
     "category": "contest_art",
@@ -40899,7 +40620,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112177",
@@ -40913,7 +40634,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8045128147782322617",
+    "id": "wevity-7969694877817490523",
     "boardType": "contests",
     "title": "2026 순천 IP 창·제작 지원사업 참여 기업 모집 공고",
     "category": "contest_art",
@@ -40930,10 +40651,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=112168",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=2&ix=112168",
     "imageUrl": "https://www.wevity.com/upload/contest/20261104190102_d6acbf99.jpg",
     "description": "2026 순천 IP 창·제작 지원사업 참여 기업 모집 공고 - 순천문화재단 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
     "tags": [
@@ -40944,7 +40665,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4273255685727876803",
+    "id": "wevity-5654162131995290713",
     "boardType": "contests",
     "title": "아시아 창업엑스포 FLY ASIA 심벌마크 디자인 공모",
     "category": "contest_art",
@@ -40961,7 +40682,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=112083",
@@ -40975,7 +40696,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3771084476095310365",
+    "id": "wevity-8167021088074300433",
     "boardType": "contests",
     "title": "제9회 만화일러스트 공모전",
     "category": "contest_art",
@@ -40992,7 +40713,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=112016",
@@ -41006,7 +40727,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2547567003552103006",
+    "id": "wevity-4037781254591925557",
     "boardType": "contests",
     "title": "2026 부산 지역어 알리기 한 장 만화 공모전",
     "category": "contest_art",
@@ -41023,7 +40744,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111983",
@@ -41037,7 +40758,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3072360090368904356",
+    "id": "wevity-7252909294738356911",
     "boardType": "contests",
     "title": "2026 아름다운 우리말 달력 만들기 공모전",
     "category": "contest_art",
@@ -41054,7 +40775,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111979",
@@ -41068,7 +40789,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5214132733186691052",
+    "id": "wevity-3013947634546815700",
     "boardType": "contests",
     "title": "강남구중독관리통합지원센터 캐릭터 공모전",
     "category": "contest_art",
@@ -41085,7 +40806,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111942",
@@ -41099,7 +40820,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9101097081113642115",
+    "id": "wevity-5723295887386221529",
+    "boardType": "contests",
+    "title": "타구·바쿠와 함께하는 신규 캐릭터 기념품 디자인 공모전",
+    "category": "contest_art",
+    "categoryName": "사생대회·미술공모",
+    "badge": "🎨 사생·미술공모",
+    "organizer": "대구교통공사",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "daegu",
+    "regionName": "대구광역시",
+    "location": "대구광역시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111939",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261030193034_4f29d5bf.jpg",
+    "description": "타구·바쿠와 함께하는 신규 캐릭터 기념품 디자인 공모전 - 대구교통공사 주최 전국 공모전 및 경진대회입니다. 분야 : 디자인/캐릭터/웹툰",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "미술",
+      "대구광역시"
+    ]
+  },
+  {
+    "id": "wevity-7167846284877101318",
     "boardType": "contests",
     "title": "드골2: 자유의 시대 포스터·굿즈 공모전",
     "category": "contest_art",
@@ -41116,7 +40868,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111868",
@@ -41130,7 +40882,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1055288697562449223",
+    "id": "wevity-2038862506360429957",
     "boardType": "contests",
     "title": "2026 한국공항보안(주) AI 디지털 이미지 공모전",
     "category": "contest_art",
@@ -41147,7 +40899,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111785",
@@ -41161,7 +40913,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2266919341692375496",
+    "id": "wevity-2169869757463986443",
     "boardType": "contests",
     "title": "6G Vision Fest 2026 어린이 미래 상상 그림 공모전",
     "category": "contest_stem",
@@ -41178,7 +40930,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111776",
@@ -41192,7 +40944,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8893800830158971744",
+    "id": "wevity-3715291874312894599",
     "boardType": "contests",
     "title": "2026 부천시 웹툰융합 공모전",
     "category": "contest_art",
@@ -41209,7 +40961,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111749",
@@ -41223,7 +40975,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-203549002950431280",
+    "id": "wevity-741134831455921816",
     "boardType": "contests",
     "title": "2026년 부산항만공사 청소년 인권존중 포스터 공모전",
     "category": "contest_art",
@@ -41240,7 +40992,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111710",
@@ -41254,7 +41006,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1783416070978776371",
+    "id": "wevity-6177142645252150168",
     "boardType": "contests",
     "title": "2026년 경상남도 어린이 불조심 포스터 공모전",
     "category": "contest_art",
@@ -41271,7 +41023,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111684",
@@ -41285,7 +41037,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6893114455186429718",
+    "id": "wevity-1387295333494093697",
     "boardType": "contests",
     "title": "2026년 단양 유네스코 세계지질공원 기념우표 디자인 공모전",
     "category": "contest_art",
@@ -41302,7 +41054,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111663",
@@ -41316,7 +41068,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8084791103186828560",
+    "id": "wevity-1723003183039020908",
     "boardType": "contests",
     "title": "세계중요농업유산 등재 광양섬진강재첩 공동브랜드 디자인 공모전",
     "category": "contest_art",
@@ -41333,7 +41085,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111662",
@@ -41347,7 +41099,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-124199705845603463",
+    "id": "wevity-5918034039034074118",
     "boardType": "contests",
     "title": "2026 국가유산형 드론콘텐츠 디자인 공모전",
     "category": "contest_art",
@@ -41364,7 +41116,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=3&ix=111654",
@@ -41378,7 +41130,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4788469583170153198",
+    "id": "wevity-8624363906205056980",
     "boardType": "contests",
     "title": "2026년 서울특별시 어린이·청소년 시민발언대 청소년이 바꾸는 서울 인스타툰 공모전",
     "category": "contest_art",
@@ -41395,7 +41147,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111579",
@@ -41409,7 +41161,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8760241807912493899",
+    "id": "wevity-8127282376646905537",
     "boardType": "contests",
     "title": "에너지산업 수도 울진 BI 디자인 대국민 공모전",
     "category": "contest_art",
@@ -41426,7 +41178,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111537",
@@ -41440,7 +41192,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1227301024678411272",
+    "id": "wevity-8574811379287177901",
     "boardType": "contests",
     "title": "제 27회 청소년만화축제 만화작품 공모전",
     "category": "contest_art",
@@ -41457,7 +41209,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111516",
@@ -41471,7 +41223,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-343878034964229847",
+    "id": "wevity-7405638066777885817",
     "boardType": "contests",
     "title": "부산 동구 북항 상어 캐릭터 디자인 공모전",
     "category": "contest_art",
@@ -41488,7 +41240,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111471",
@@ -41502,7 +41254,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7019880146627247147",
+    "id": "wevity-5908287679176109916",
     "boardType": "contests",
     "title": "2026년 용산구시설관리공단 캐릭터 공모전",
     "category": "contest_art",
@@ -41519,7 +41271,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111456",
@@ -41533,7 +41285,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6582821992015141738",
+    "id": "wevity-3578286845019770437",
     "boardType": "contests",
     "title": "청주페이 카드 디자인 공모전",
     "category": "contest_art",
@@ -41550,7 +41302,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111416",
@@ -41564,7 +41316,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1264510533817584610",
+    "id": "wevity-3511403126637300912",
     "boardType": "contests",
     "title": "2026 4TH 메타툰 여성향 성인 단편 노블코믹스 작화 모집 공모전",
     "category": "contest_art",
@@ -41581,7 +41333,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111403",
@@ -41595,7 +41347,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7702799808646686929",
+    "id": "wevity-5093700531251570199",
     "boardType": "contests",
     "title": "2028 세계디자인수도 부산 파빌리온 디자인 국제공모전",
     "category": "contest_art",
@@ -41612,7 +41364,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111400",
@@ -41626,7 +41378,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5766058605047792092",
+    "id": "wevity-626755075536620702",
     "boardType": "contests",
     "title": "2026 팬트리픽 마스코트 일러스트 공모전",
     "category": "contest_art",
@@ -41643,7 +41395,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111293",
@@ -41657,7 +41409,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7494442237140556430",
+    "id": "wevity-5836557220203878438",
     "boardType": "contests",
     "title": "2026 제6회 필(必)환경 캠페인 공모전",
     "category": "contest_art",
@@ -41674,7 +41426,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111277",
@@ -41688,7 +41440,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9179978079584203077",
+    "id": "wevity-6357061163693013530",
     "boardType": "contests",
     "title": "제2회 K-슈즈 메이킹 챌린지",
     "category": "contest_art",
@@ -41705,7 +41457,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111243",
@@ -41719,7 +41471,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4772170889979781663",
+    "id": "wevity-4382180389750734189",
     "boardType": "contests",
     "title": "전남광주 업고 튀어",
     "category": "contest_art",
@@ -41736,7 +41488,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111232",
@@ -41750,7 +41502,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5491594479099098883",
+    "id": "wevity-790873892684835680",
     "boardType": "contests",
     "title": "전국우주항공경진대회-AI 활용 우주 SF 웹툰 대회",
     "category": "contest_stem",
@@ -41767,7 +41519,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111199",
@@ -41781,7 +41533,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5080373680430920770",
+    "id": "wevity-2540585295782417074",
     "boardType": "contests",
     "title": "2026년 초등학생 달빛어린이병원 그림 공모전",
     "category": "contest_art",
@@ -41798,7 +41550,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111175",
@@ -41812,7 +41564,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3897966688986858129",
+    "id": "wevity-8520097062018739470",
     "boardType": "contests",
     "title": "[디자인-부산2026] 디자인 해커톤 1기 공개모집",
     "category": "contest_coding",
@@ -41829,7 +41581,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=4&ix=111171",
@@ -41843,7 +41595,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5059479987536817631",
+    "id": "wevity-6930965020812416856",
     "boardType": "contests",
     "title": "부산의 수돗물 순수365 홍보디자인 공모전",
     "category": "contest_art",
@@ -41860,7 +41612,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111170",
@@ -41874,7 +41626,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2498288457444397907",
+    "id": "wevity-4170565255299623905",
     "boardType": "contests",
     "title": "[동두천양주교육지원청] 동양 RAS PICK 캐릭터 디자인 공모전",
     "category": "contest_art",
@@ -41891,7 +41643,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111145",
@@ -41905,7 +41657,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3057813766892254273",
+    "id": "wevity-8726744183349493928",
     "boardType": "contests",
     "title": "2027 국악누리 표지 그림 공모전",
     "category": "contest_art",
@@ -41922,7 +41674,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111136",
@@ -41936,7 +41688,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2558039275463489917",
+    "id": "wevity-6556927422120300575",
     "boardType": "contests",
     "title": "피란수도 부산유산 BI공모전",
     "category": "contest_art",
@@ -41953,7 +41705,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111119",
@@ -41967,7 +41719,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1121653978175642708",
+    "id": "wevity-2315367634957523769",
     "boardType": "contests",
     "title": "제6회 필(必)환경 캠페인 공모전",
     "category": "contest_art",
@@ -41984,7 +41736,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111112",
@@ -41998,7 +41750,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1197906919874235745",
+    "id": "wevity-6069259556078911544",
     "boardType": "contests",
     "title": "경상남도교육청 동부학생안전체험원 심벌마크(BI) 공모전",
     "category": "contest_art",
@@ -42015,7 +41767,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111068",
@@ -42029,7 +41781,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6984691904663930642",
+    "id": "wevity-2609127159654261295",
     "boardType": "contests",
     "title": "제7회 당진시 지방세 홍보 포스터 공모전",
     "category": "contest_art",
@@ -42046,7 +41798,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111048",
@@ -42060,7 +41812,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3800399556565275200",
+    "id": "wevity-6992201488747580803",
     "boardType": "contests",
     "title": "제6회 원주DB 프로농구단 시티유니폼 디자인 공모전",
     "category": "contest_art",
@@ -42077,7 +41829,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111042",
@@ -42091,7 +41843,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3062100130496071520",
+    "id": "wevity-4218187062013489776",
     "boardType": "contests",
     "title": "무안군 굿즈 디자인 경진대회",
     "category": "contest_art",
@@ -42108,7 +41860,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=111002",
@@ -42122,7 +41874,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5515487730115784592",
+    "id": "wevity-1754134318284199960",
     "boardType": "contests",
     "title": "제39회 빙그레 어린이 그림 잔치",
     "category": "contest_art",
@@ -42139,7 +41891,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=110999",
@@ -42153,7 +41905,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9044134530436632344",
+    "id": "wevity-1216063651081429610",
     "boardType": "contests",
     "title": "디자인 잇 어워드 챌린지 2026",
     "category": "contest_art",
@@ -42170,7 +41922,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=110977",
@@ -42184,7 +41936,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2678653343837614946",
+    "id": "wevity-5636166924306843954",
     "boardType": "contests",
     "title": "유원커버(U1 COVER) 유원대학교 2027학년도 정시모집요강 표지디자인 공모전",
     "category": "contest_art",
@@ -42201,7 +41953,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=110961",
@@ -42215,7 +41967,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3379879839753613059",
+    "id": "wevity-6983081794625716832",
     "boardType": "contests",
     "title": "2026 하남시안전체험장 신규 로고 공모전",
     "category": "contest_art",
@@ -42232,7 +41984,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=110944",
@@ -42246,7 +41998,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3785294644523100744",
+    "id": "wevity-8946944528636735277",
     "boardType": "contests",
     "title": "제3회 게임문화 그림일기 및 광고 포스터 공모전",
     "category": "contest_coding",
@@ -42263,7 +42015,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=110935",
@@ -42277,7 +42029,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4515201110587031357",
+    "id": "wevity-1631393053506643512",
     "boardType": "contests",
     "title": "제20회 월간 아이러브캐릭터 캐릭터 공모전",
     "category": "contest_art",
@@ -42294,7 +42046,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=5&ix=110910",
@@ -42308,7 +42060,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1281276479413658056",
+    "id": "wevity-4686953584755006121",
     "boardType": "contests",
     "title": "The Pattern 2026 콘테스트 : 오픈소스 패션 모델링 어워드",
     "category": "contest_music",
@@ -42325,7 +42077,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110905",
@@ -42339,7 +42091,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8241066379610730592",
+    "id": "wevity-3227177283033900358",
     "boardType": "contests",
     "title": "부천을 굿즈하다 관광기념품 공모전",
     "category": "contest_art",
@@ -42356,7 +42108,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110798",
@@ -42370,7 +42122,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8316305405501217203",
+    "id": "wevity-7448664213415143645",
     "boardType": "contests",
     "title": "2026 K-디자인콘서트 공모전",
     "category": "contest_art",
@@ -42387,7 +42139,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110788",
@@ -42401,7 +42153,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3216902060681898148",
+    "id": "wevity-417199629656403055",
     "boardType": "contests",
     "title": "2027 우체국 연하카드·연하엽서 디자인 공모전",
     "category": "contest_art",
@@ -42418,7 +42170,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110786",
@@ -42432,7 +42184,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3118392315011767225",
+    "id": "wevity-4872208319938916529",
     "boardType": "contests",
     "title": "서대문장애인종합복지관 개관 28주년 기념 마스코트 공모전",
     "category": "contest_art",
@@ -42449,7 +42201,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110778",
@@ -42463,7 +42215,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8790484662194832595",
+    "id": "wevity-7266127092486211952",
     "boardType": "contests",
     "title": "관악구 청소년과 함께하는 흡연예방 스토리 포스터 공모전",
     "category": "contest_art",
@@ -42480,7 +42232,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110739",
@@ -42494,7 +42246,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7058897253858022589",
+    "id": "wevity-2833709973925637562",
     "boardType": "contests",
     "title": "2026년 제41회 디자인 & 일러스트레이션 국제공모전",
     "category": "contest_art",
@@ -42511,7 +42263,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110709",
@@ -42525,7 +42277,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6273376293108296871",
+    "id": "wevity-1788351048916653752",
     "boardType": "contests",
     "title": "2026년 정신건강의 날 기념 정신건강 캐릭터 공모전",
     "category": "contest_art",
@@ -42542,7 +42294,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110684",
@@ -42556,7 +42308,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4466209629889409707",
+    "id": "wevity-738992919468053729",
     "boardType": "contests",
     "title": "2026 제12회 동편제국악축제 포스터 디자인 공모전",
     "category": "contest_art",
@@ -42573,7 +42325,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110634",
@@ -42587,7 +42339,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2925609228879994009",
+    "id": "wevity-1311815945331874555",
     "boardType": "contests",
     "title": "2026년 국립공원 재난안전 콘텐츠 대국민 공모전",
     "category": "contest_art",
@@ -42604,7 +42356,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110616",
@@ -42618,7 +42370,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1903052186497462647",
+    "id": "wevity-3391633140530305533",
     "boardType": "contests",
     "title": "제14회 대한민국 어린이제품 디자인 공모전",
     "category": "contest_art",
@@ -42635,7 +42387,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110599",
@@ -42649,7 +42401,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7688299697171223000",
+    "id": "wevity-802698055983620303",
     "boardType": "contests",
     "title": "제17회 현대 주얼리 디자인 공모전",
     "category": "contest_art",
@@ -42666,7 +42418,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110591",
@@ -42680,7 +42432,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1084022719683718550",
+    "id": "wevity-7919695394330910319",
     "boardType": "contests",
     "title": "2026 제12회 한국 AI 신발 디자인 공모전",
     "category": "contest_art",
@@ -42697,7 +42449,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110590",
@@ -42711,7 +42463,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5795802566657925243",
+    "id": "wevity-1376462076626557148",
     "boardType": "contests",
     "title": "2026 서대문구청소년상담복지센터 캐릭터 공모전",
     "category": "contest_art",
@@ -42728,7 +42480,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110579",
@@ -42742,7 +42494,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8230393341723904873",
+    "id": "wevity-3425508803076559169",
     "boardType": "contests",
     "title": "2026 광명업사이클아트센터 업사이클 브릭아트 공모전",
     "category": "contest_art",
@@ -42759,7 +42511,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=6&ix=110571",
@@ -42773,7 +42525,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2397029203317589679",
+    "id": "wevity-3303608036393790699",
     "boardType": "contests",
     "title": "2026 의정부시 Sign-Up 간판 디자인 공모전",
     "category": "contest_art",
@@ -42790,7 +42542,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110566",
@@ -42804,7 +42556,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4716558577061664483",
+    "id": "wevity-7649370604627898267",
     "boardType": "contests",
     "title": "2026 경남 3D 웹툰배경 활용 단편웹툰 공모전",
     "category": "contest_art",
@@ -42821,7 +42573,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110490",
@@ -42835,7 +42587,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2138962761503450147",
+    "id": "wevity-2674402331662850127",
     "boardType": "contests",
     "title": "기관 캐릭터 활용 안전·재난 포스터 공모전",
     "category": "contest_art",
@@ -42852,7 +42604,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110473",
@@ -42866,7 +42618,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2532315234463892788",
+    "id": "wevity-4829749162536136042",
     "boardType": "contests",
     "title": "제1회 평창군 청소년 예방 그림 공모전",
     "category": "contest_art",
@@ -42883,7 +42635,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110436",
@@ -42897,7 +42649,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-901711837903350130",
+    "id": "wevity-3531109719866719875",
     "boardType": "contests",
     "title": "2026년 부산교통공사 AI 이미지 공모전",
     "category": "contest_art",
@@ -42914,7 +42666,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110404",
@@ -42928,7 +42680,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7137397572781824451",
+    "id": "wevity-3294450203195074577",
     "boardType": "contests",
     "title": "2026년 장애인식개선 캠페인 우리, 함께 걷는 풍경 일러스트 공모전",
     "category": "contest_art",
@@ -42945,7 +42697,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110403",
@@ -42959,7 +42711,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-550785485134473184",
+    "id": "wevity-7312647178651653479",
     "boardType": "contests",
     "title": "통영시 청년센터 캐릭터 공모전",
     "category": "contest_art",
@@ -42976,7 +42728,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110399",
@@ -42990,7 +42742,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-424663222573926218",
+    "id": "wevity-6948544847952371941",
     "boardType": "contests",
     "title": "2026년 대전광역시 어린이 교통안전 그림공모전",
     "category": "contest_art",
@@ -43007,7 +42759,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110389",
@@ -43021,7 +42773,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3908146191924393814",
+    "id": "wevity-5691812508380211522",
     "boardType": "contests",
     "title": "2026년 서울시 어린이 소방안전 포스터 공모전",
     "category": "contest_art",
@@ -43038,7 +42790,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110382",
@@ -43052,7 +42804,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5948941901765978393",
+    "id": "wevity-6955625487979294420",
     "boardType": "contests",
     "title": "붉은 동백의 순간 MOMENTO 와인라벨 아트웍 공모전 (참가비 있음)",
     "category": "contest_art",
@@ -43069,7 +42821,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110380",
@@ -43083,7 +42835,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1788042154434879284",
+    "id": "wevity-3882474713151803688",
     "boardType": "contests",
     "title": "빠나나AI 캐릭터 챌린지",
     "category": "contest_art",
@@ -43100,7 +42852,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110377",
@@ -43114,7 +42866,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2083731094551589775",
+    "id": "wevity-8055914350925862680",
     "boardType": "contests",
     "title": "2026년 중독예방 포스터 공모전",
     "category": "contest_art",
@@ -43131,7 +42883,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110375",
@@ -43145,7 +42897,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4898559026186491295",
+    "id": "wevity-8541747499496311311",
     "boardType": "contests",
     "title": "pixiv 한국 학생 일러스트 공모전 2026",
     "category": "contest_art",
@@ -43162,7 +42914,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110271",
@@ -43176,7 +42928,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5847240980611676401",
+    "id": "wevity-7003587101290911394",
     "boardType": "contests",
     "title": "2026 제7회 한국드로잉 공모대전",
     "category": "contest_art",
@@ -43193,7 +42945,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110228",
@@ -43207,7 +42959,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3293663400243344653",
+    "id": "wevity-2527188000104638276",
     "boardType": "contests",
     "title": "2026 IDAWARD 제14회 대구인쇄출판 디자인공모전",
     "category": "contest_art",
@@ -43224,7 +42976,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=19&gbn=view&gp=7&ix=110193",
@@ -43238,7 +42990,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4737563583024426801",
+    "id": "wevity-349316146003891850",
     "boardType": "contests",
     "title": "(4주) 신춘문예 작가님에게 글쓰기를 배워보세요! 참여자 모집 중",
     "category": "contest_music",
@@ -43255,7 +43007,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112398",
@@ -43269,7 +43021,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-623488012823558484",
+    "id": "wevity-1163832126792970006",
     "boardType": "contests",
     "title": "공모전 준비 중이라면? AI 교정 서비스 [교정의 신]과 함께!",
     "category": "contest_music",
@@ -43286,7 +43038,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=111812",
@@ -43300,7 +43052,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1682981977675215244",
+    "id": "wevity-1375687355523860776",
     "boardType": "contests",
     "title": "제4회 현대문학x미래엔 청소년문학상 공모전",
     "category": "contest_music",
@@ -43317,7 +43069,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=109996",
@@ -43331,7 +43083,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8836987276685559247",
+    "id": "wevity-1559732895014284597",
     "boardType": "contests",
     "title": "대한토목학회 이음기자단 2기 모집 (토목 계열 · 미디어, 영상 계열)",
     "category": "contest_writing",
@@ -43348,7 +43100,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112618",
@@ -43362,7 +43114,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7930775253071640585",
+    "id": "wevity-6761338554015801677",
     "boardType": "contests",
     "title": "제1회 푸슐랭 짧은 글 공모전",
     "category": "contest_writing",
@@ -43379,7 +43131,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112613",
@@ -43393,7 +43145,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3642932059656340141",
+    "id": "wevity-8757494023500331782",
     "boardType": "contests",
     "title": "2027 K-디카시저널 디카시 신춘문예",
     "category": "contest_writing",
@@ -43410,7 +43162,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112550",
@@ -43424,7 +43176,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6341543061568262624",
+    "id": "wevity-8595799218697622520",
     "boardType": "contests",
     "title": "2027년도 제8회 미니픽션 신인상 공모",
     "category": "contest_writing",
@@ -43441,7 +43193,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112542",
@@ -43455,7 +43207,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2472907589226467783",
+    "id": "wevity-3260832268579967902",
     "boardType": "contests",
     "title": "2027년 사단법인 한국극작가협회 신춘문예 공모",
     "category": "contest_writing",
@@ -43472,7 +43224,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112504",
@@ -43486,7 +43238,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1737421711218152582",
+    "id": "wevity-7876358099128314672",
     "boardType": "contests",
     "title": "제5회 위즈덤하우스 어린이청소년 판타지문학상 공모",
     "category": "contest_writing",
@@ -43503,7 +43255,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112414",
@@ -43517,7 +43269,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6228561667191903721",
+    "id": "wevity-4057656005510117572",
     "boardType": "contests",
     "title": "문익환 목사 창작희곡 공모전",
     "category": "contest_writing",
@@ -43534,7 +43286,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112327",
@@ -43548,7 +43300,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2468185233658217607",
+    "id": "wevity-3903678527180565688",
     "boardType": "contests",
     "title": "2027 한라일보 신춘문예 공모",
     "category": "contest_writing",
@@ -43565,7 +43317,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112305",
@@ -43579,7 +43331,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4150412232768219848",
+    "id": "wevity-4547138172395787725",
     "boardType": "contests",
     "title": "제5회 진주남강청소년문학상 현상 공모",
     "category": "contest_writing",
@@ -43596,7 +43348,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112300",
@@ -43610,7 +43362,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-540467424729926198",
+    "id": "wevity-527514676131430150",
     "boardType": "contests",
     "title": "2027 광주일보 신춘문예",
     "category": "contest_writing",
@@ -43627,7 +43379,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112286",
@@ -43641,7 +43393,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8658658282372651141",
+    "id": "wevity-8080315222832123867",
     "boardType": "contests",
     "title": "2027 전북도민일보 신춘문예 공모",
     "category": "contest_writing",
@@ -43658,7 +43410,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112284",
@@ -43672,7 +43424,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2713521393830937855",
+    "id": "wevity-7489826730049941206",
     "boardType": "contests",
     "title": "제1회 ALONA 웹소설 공모전",
     "category": "contest_writing",
@@ -43689,7 +43441,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=1&ix=112240",
@@ -43703,7 +43455,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5174399571309226025",
+    "id": "wevity-9118221381971644309",
     "boardType": "contests",
     "title": "GoodNovel 제2회 대형 웹소설 공모전",
     "category": "contest_writing",
@@ -43720,7 +43472,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112237",
@@ -43734,7 +43486,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9103818860584783584",
+    "id": "wevity-7914009655796020465",
     "boardType": "contests",
     "title": "필전 2026 조선 백일장",
     "category": "contest_writing",
@@ -43751,7 +43503,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112226",
@@ -43765,7 +43517,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4611135883896569225",
+    "id": "wevity-5446711715029364334",
     "boardType": "contests",
     "title": "2027 강원일보 신춘문예 작품공모",
     "category": "contest_writing",
@@ -43782,7 +43534,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112222",
@@ -43796,7 +43548,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5943179422580517828",
+    "id": "wevity-5442663705653609633",
     "boardType": "contests",
     "title": "2026 세명 대학언론상 공모전",
     "category": "contest_writing",
@@ -43813,7 +43565,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112201",
@@ -43827,7 +43579,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3800482241331712893",
+    "id": "wevity-7902467204621883527",
     "boardType": "contests",
     "title": "2026 전국 우리쌤 자랑대회",
     "category": "contest_writing",
@@ -43844,7 +43596,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112191",
@@ -43858,7 +43610,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-919157040650448122",
+    "id": "wevity-5187971832151031451",
     "boardType": "contests",
     "title": "2027년 경향신문 신춘문예",
     "category": "contest_writing",
@@ -43875,7 +43627,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112178",
@@ -43889,7 +43641,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2434276392029966197",
+    "id": "wevity-777741658821339603",
     "boardType": "contests",
     "title": "2027 영남일보 신춘문예 공모",
     "category": "contest_writing",
@@ -43906,7 +43658,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112176",
@@ -43920,7 +43672,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-252563541099236604",
+    "id": "wevity-1963045828055260540",
     "boardType": "contests",
     "title": "2027년 조선일보 신춘문예",
     "category": "contest_writing",
@@ -43937,7 +43689,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112174",
@@ -43951,7 +43703,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5520707176151951918",
+    "id": "wevity-6852630985666958584",
     "boardType": "contests",
     "title": "2027년 문화일보 신춘문예",
     "category": "contest_writing",
@@ -43968,7 +43720,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112172",
@@ -43982,7 +43734,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1029644855397761286",
+    "id": "wevity-2864705799568723980",
     "boardType": "contests",
     "title": "2027 전북일보 신춘문예 공모",
     "category": "contest_writing",
@@ -43999,7 +43751,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112170",
@@ -44013,7 +43765,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5813340626248487041",
+    "id": "wevity-5189398570513758369",
     "boardType": "contests",
     "title": "제1회 동물사랑 디카시 공모전",
     "category": "contest_writing",
@@ -44030,7 +43782,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112148",
@@ -44044,7 +43796,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-144747637555286097",
+    "id": "wevity-805759752598676827",
     "boardType": "contests",
     "title": "제11회 디멘시아문학상 공모전",
     "category": "contest_writing",
@@ -44061,7 +43813,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112089",
@@ -44075,7 +43827,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-772613577280886976",
+    "id": "wevity-195010188867061040",
     "boardType": "contests",
     "title": "2027 부산일보 신춘문예",
     "category": "contest_writing",
@@ -44092,7 +43844,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112068",
@@ -44106,7 +43858,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4475150070454965018",
+    "id": "wevity-5659966890211920611",
     "boardType": "contests",
     "title": "2027 경인일보 신춘문예",
     "category": "contest_writing",
@@ -44123,7 +43875,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112067",
@@ -44137,7 +43889,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-943721476309063923",
+    "id": "wevity-8544491620331047374",
     "boardType": "contests",
     "title": "2027 경남신문 신춘문예 작품 공모",
     "category": "contest_writing",
@@ -44154,7 +43906,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=2&ix=112062",
@@ -44168,7 +43920,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2482681463831276126",
+    "id": "wevity-5019587125574729214",
     "boardType": "contests",
     "title": "제23회 세계문학상",
     "category": "contest_writing",
@@ -44185,7 +43937,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=112061",
@@ -44199,7 +43951,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3061497061738038747",
+    "id": "wevity-4033719269750786546",
     "boardType": "contests",
     "title": "2027 한국일보 신춘문예 공모",
     "category": "contest_writing",
@@ -44216,7 +43968,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=112052",
@@ -44230,7 +43982,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5501278906712162314",
+    "id": "wevity-7460165246280145081",
     "boardType": "contests",
     "title": "2027 서울신문 신춘문예 공모",
     "category": "contest_writing",
@@ -44247,7 +43999,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=112051",
@@ -44261,7 +44013,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2966164126312306180",
+    "id": "wevity-6059126501191029231",
     "boardType": "contests",
     "title": "제18회 손바닥문학상",
     "category": "contest_writing",
@@ -44278,7 +44030,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=112050",
@@ -44292,7 +44044,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-540095656105498003",
+    "id": "wevity-1890284524384682468",
     "boardType": "contests",
     "title": "2027 매일신춘문예 공모",
     "category": "contest_writing",
@@ -44309,7 +44061,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111917",
@@ -44323,7 +44075,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2405674441819842437",
+    "id": "wevity-3971999409035400203",
     "boardType": "contests",
     "title": "2027 국제신문 신춘문예 공모",
     "category": "contest_writing",
@@ -44340,7 +44092,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111860",
@@ -44354,7 +44106,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3402652487822151854",
+    "id": "wevity-7210547105539073442",
     "boardType": "contests",
     "title": "세계일보 2027 신춘문예 공모",
     "category": "contest_writing",
@@ -44371,7 +44123,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111859",
@@ -44385,7 +44137,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7412863360159705649",
+    "id": "wevity-3365330004737249143",
     "boardType": "contests",
     "title": "2027년 현대경제신문 신춘문예 공모",
     "category": "contest_writing",
@@ -44402,7 +44154,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111857",
@@ -44416,7 +44168,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-172270322413215287",
+    "id": "wevity-7407395246689377790",
     "boardType": "contests",
     "title": "2027 광남일보 한국문학대상",
     "category": "contest_writing",
@@ -44433,7 +44185,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111856",
@@ -44447,7 +44199,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5376480033431194644",
+    "id": "wevity-8222052798259892646",
     "boardType": "contests",
     "title": "제39회 무등일보 신춘문예 공모",
     "category": "contest_writing",
@@ -44464,7 +44216,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111791",
@@ -44478,7 +44230,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1073413795167968921",
+    "id": "wevity-759531898039590365",
     "boardType": "contests",
     "title": "제1회 우리학교 청소년 문학상 공모",
     "category": "contest_writing",
@@ -44495,7 +44247,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111773",
@@ -44509,7 +44261,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5212840763123033424",
+    "id": "wevity-8661828433346347437",
     "boardType": "contests",
     "title": "제1회 웨이노벨 웹소설 공모전 FIRST STORY CHALLENGE 2026",
     "category": "contest_writing",
@@ -44526,7 +44278,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111762",
@@ -44540,7 +44292,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7756185673875421961",
+    "id": "wevity-5834807127660231774",
     "boardType": "contests",
     "title": "실상문학 신인문학상 작품 모집",
     "category": "contest_writing",
@@ -44557,7 +44309,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111655",
@@ -44571,7 +44323,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2384010738722574449",
+    "id": "wevity-360033984939540285",
     "boardType": "contests",
     "title": "포스텍 2027 SF 어워드",
     "category": "contest_writing",
@@ -44588,7 +44340,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111608",
@@ -44602,7 +44354,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5690781386333231501",
+    "id": "wevity-5861156979970932613",
     "boardType": "contests",
     "title": "제2회 블루카이트 창작 글쓰기 대회 (참가비 있음)",
     "category": "contest_writing",
@@ -44619,7 +44371,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=3&ix=111594",
@@ -44633,7 +44385,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6914678152448450210",
+    "id": "wevity-590766038522745029",
     "boardType": "contests",
     "title": "제5회 전국 고교생 웹소설 공모전",
     "category": "contest_writing",
@@ -44650,7 +44402,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111510",
@@ -44664,7 +44416,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4690394691584042704",
+    "id": "wevity-1011278941732149147",
     "boardType": "contests",
     "title": "2027 제3회 소원문학상",
     "category": "contest_writing",
@@ -44681,7 +44433,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111492",
@@ -44695,7 +44447,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2294708060248911730",
+    "id": "wevity-3542288953834529123",
     "boardType": "contests",
     "title": "2027 오펜 공모전 (스토리텔러)",
     "category": "contest_writing",
@@ -44712,7 +44464,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111477",
@@ -44726,7 +44478,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5263393599970597818",
+    "id": "wevity-4887050108086439670",
     "boardType": "contests",
     "title": "2027년 경남도민신문 신춘문예 공모",
     "category": "contest_writing",
@@ -44743,7 +44495,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111381",
@@ -44757,7 +44509,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2334045148282717428",
+    "id": "wevity-1855204038606184298",
     "boardType": "contests",
     "title": "2027 영주신문 제4회 신춘문예 및 학생(학교밖청소년) 백일장 응모",
     "category": "contest_writing",
@@ -44774,7 +44526,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111374",
@@ -44788,7 +44540,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1640176031910884509",
+    "id": "wevity-4895864987543211293",
     "boardType": "contests",
     "title": "제5회 중부광역신문 신춘문예",
     "category": "contest_writing",
@@ -44805,7 +44557,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111372",
@@ -44819,7 +44571,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3318205963500024701",
+    "id": "wevity-4046233875251674060",
     "boardType": "contests",
     "title": "제17회 천강문학상 작품 공모",
     "category": "contest_writing",
@@ -44836,7 +44588,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111333",
@@ -44850,7 +44602,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3189322990813807263",
+    "id": "wevity-1128712743347778849",
     "boardType": "contests",
     "title": "2026 제3회 리아북스 그림책 공모전",
     "category": "contest_writing",
@@ -44867,7 +44619,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111309",
@@ -44881,7 +44633,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2375103444005587675",
+    "id": "wevity-2307189137807099918",
     "boardType": "contests",
     "title": "2027년 시산맥 신춘문예 공모",
     "category": "contest_writing",
@@ -44898,7 +44650,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111292",
@@ -44912,7 +44664,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7176444896279456712",
+    "id": "wevity-4935989016875603384",
     "boardType": "contests",
     "title": "제25회 사계절문학상 공모",
     "category": "contest_writing",
@@ -44929,7 +44681,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=111023",
@@ -44943,7 +44695,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3376844581997985372",
+    "id": "wevity-2886679746860465565",
     "boardType": "contests",
     "title": "제5회 책읽는곰 어린이책 공모전",
     "category": "contest_writing",
@@ -44960,7 +44712,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=110884",
@@ -44974,7 +44726,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5899226711777857845",
+    "id": "wevity-1258254557367540618",
     "boardType": "contests",
     "title": "2026 밀리로드 출간 공모전 시즌 4",
     "category": "contest_writing",
@@ -44991,7 +44743,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=110768",
@@ -45005,7 +44757,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3176990687562148835",
+    "id": "wevity-2716261712377574558",
     "boardType": "contests",
     "title": "2027 창비 청소년 문학상 공모",
     "category": "contest_writing",
@@ -45022,7 +44774,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=109881",
@@ -45036,7 +44788,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3617504602201150800",
+    "id": "wevity-742744628773466723",
     "boardType": "contests",
     "title": "제1회 자갈치문학상 공모",
     "category": "contest_writing",
@@ -45053,7 +44805,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=109195",
@@ -45067,7 +44819,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3128367457592322193",
+    "id": "wevity-6756949191566979527",
     "boardType": "contests",
     "title": "제 2회 창비교육 동화 공모전 이야기친구상",
     "category": "contest_writing",
@@ -45084,7 +44836,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=4&ix=109126",
@@ -45098,7 +44850,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3189618388663728515",
+    "id": "wevity-8437766327368184688",
     "boardType": "contests",
     "title": "제1회 해냄 청소년 인문 사회 도서 공모전",
     "category": "contest_writing",
@@ -45115,7 +44867,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=108740",
@@ -45129,7 +44881,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2449947508339952348",
+    "id": "wevity-3795585467604021589",
     "boardType": "contests",
     "title": "소소한설 공모전",
     "category": "contest_writing",
@@ -45146,7 +44898,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=107059",
@@ -45160,7 +44912,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6195356210536401251",
+    "id": "wevity-8397024390976572653",
     "boardType": "contests",
     "title": "2026 제8회 우리서울 이야기 공모",
     "category": "contest_writing",
@@ -45177,7 +44929,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112444",
@@ -45191,7 +44943,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1660369947797830995",
+    "id": "wevity-7561527834532334887",
     "boardType": "contests",
     "title": "2026년 제19회 시민 시 낭송 대회",
     "category": "contest_writing",
@@ -45208,7 +44960,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112442",
@@ -45222,7 +44974,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6072409011074003842",
+    "id": "wevity-4909740547590623468",
     "boardType": "contests",
     "title": "농민신문 제31회 신춘문예 작품 공모",
     "category": "contest_music",
@@ -45239,7 +44991,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112349",
@@ -45253,7 +45005,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3928452792572520651",
+    "id": "wevity-3155586572066033845",
     "boardType": "contests",
     "title": "2026 전북학생 문학상 공모전",
     "category": "contest_writing",
@@ -45270,7 +45022,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112228",
@@ -45284,7 +45036,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9100716668983088409",
+    "id": "wevity-3798419096517397677",
     "boardType": "contests",
     "title": "웅진식품 50주년 기념 문학공모전",
     "category": "contest_writing",
@@ -45301,7 +45053,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112216",
@@ -45315,7 +45067,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5476766950104294367",
+    "id": "wevity-5271339188992163494",
     "boardType": "contests",
     "title": "제1회 Daum AI 숏드라마 시나리오 공모전 (내용 수정)",
     "category": "contest_writing",
@@ -45332,7 +45084,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112212",
@@ -45346,7 +45098,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-231531195480992502",
+    "id": "wevity-8460988520893465100",
     "boardType": "contests",
     "title": "제25회 전국여성환경백일장",
     "category": "contest_writing",
@@ -45363,7 +45115,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112182",
@@ -45377,7 +45129,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8379074888464155210",
+    "id": "wevity-1359832296410697498",
     "boardType": "contests",
     "title": "2027 동아신춘문예",
     "category": "contest_writing",
@@ -45394,7 +45146,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112175",
@@ -45408,7 +45160,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7214319676327743807",
+    "id": "wevity-1351802327858244851",
     "boardType": "contests",
     "title": "2026 강원일보 시니어문학상",
     "category": "contest_writing",
@@ -45425,7 +45177,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=112059",
@@ -45439,7 +45191,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2250143919068148628",
+    "id": "wevity-9151814612490412832",
     "boardType": "contests",
     "title": "2026 충남 문화예술후원사업 문화CF 스타상 (청년예술부문) 공모",
     "category": "contest_writing",
@@ -45456,7 +45208,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=111916",
@@ -45470,7 +45222,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-615352584268425305",
+    "id": "wevity-6383396480602063432",
     "boardType": "contests",
     "title": "2026 제1회 창원 마산국화축제 홍보 현장 디카시백일장",
     "category": "contest_writing",
@@ -45487,7 +45239,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=111909",
@@ -45501,7 +45253,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4498043138798780779",
+    "id": "wevity-6072464711304955227",
     "boardType": "contests",
     "title": "2026 국립한밭대학교 포토에세이 공모전",
     "category": "contest_writing",
@@ -45518,7 +45270,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=111883",
@@ -45532,7 +45284,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2565052768042065377",
+    "id": "wevity-1824270338667324384",
     "boardType": "contests",
     "title": "한층 업그레이드된 책쓰기 프로젝트 59기 모집｜1인1권 출간보장/6주과정/인세지급",
     "category": "contest_music",
@@ -45549,7 +45301,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=5&ix=111881",
@@ -45563,7 +45315,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7090676608781980281",
+    "id": "wevity-5413211592568978590",
     "boardType": "contests",
     "title": "2026 광명시 올해의 책 독후감 공모전",
     "category": "contest_reading",
@@ -45580,7 +45332,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111796",
@@ -45594,7 +45346,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7436341785708639245",
+    "id": "wevity-8166113012772972922",
     "boardType": "contests",
     "title": "제26회 국립순천대학교 청소년 문예백일장",
     "category": "contest_writing",
@@ -45611,7 +45363,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111795",
@@ -45625,7 +45377,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2616918322085278286",
+    "id": "wevity-1574798041569118340",
     "boardType": "contests",
     "title": "2026 부산 국제 한국디카시 공모전",
     "category": "contest_writing",
@@ -45642,7 +45394,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111789",
@@ -45656,7 +45408,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-219520922221463953",
+    "id": "wevity-5106754064969113149",
     "boardType": "contests",
     "title": "제2회 연세국제창작공모전",
     "category": "contest_writing",
@@ -45673,7 +45425,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111781",
@@ -45687,7 +45439,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9069365240122081836",
+    "id": "wevity-703279818529065536",
     "boardType": "contests",
     "title": "6G 서비스 시나리오 공모전",
     "category": "contest_writing",
@@ -45704,7 +45456,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111775",
@@ -45718,7 +45470,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6029852764198637456",
+    "id": "wevity-6219922286567257152",
     "boardType": "contests",
     "title": "제1회 꿈꾸미닷컴 꿈 수필 공모전",
     "category": "contest_writing",
@@ -45735,7 +45487,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111739",
@@ -45749,7 +45501,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3450745085298489103",
+    "id": "wevity-9173731679948074208",
     "boardType": "contests",
     "title": "2026 함안복합문학관 디카시 공모전",
     "category": "contest_writing",
@@ -45766,7 +45518,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111645",
@@ -45780,7 +45532,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6533216339827636277",
+    "id": "wevity-5512449437118019507",
     "boardType": "contests",
     "title": "제4회 춘천 한 문장 봄내글판 전국 공모전",
     "category": "contest_writing",
@@ -45797,7 +45549,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111644",
@@ -45811,7 +45563,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2881723214874101964",
+    "id": "wevity-1957648185992650713",
     "boardType": "contests",
     "title": "2026년 겨울편 서울꿈새김판 문안 공모전",
     "category": "contest_writing",
@@ -45828,7 +45580,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111631",
@@ -45842,7 +45594,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1318587466485577172",
+    "id": "wevity-6557482515988588876",
     "boardType": "contests",
     "title": "2027 불교신문 신춘문예 공모",
     "category": "contest_writing",
@@ -45859,7 +45611,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111618",
@@ -45873,7 +45625,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7375081923489337331",
+    "id": "wevity-3297667669243947359",
     "boardType": "contests",
     "title": "2026년 나라사랑 글짓기 대회",
     "category": "contest_writing",
@@ -45890,7 +45642,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111600",
@@ -45904,7 +45656,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5250976334164851245",
+    "id": "wevity-5040466171236803906",
     "boardType": "contests",
     "title": "2026 광주콘텐츠코리아랩 웹소설 원천 스토리 공모전",
     "category": "contest_writing",
@@ -45921,7 +45673,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111531",
@@ -45935,7 +45687,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8081451789216856268",
+    "id": "wevity-2728869286485358765",
     "boardType": "contests",
     "title": "제15회 구상한강백일장",
     "category": "contest_writing",
@@ -45952,7 +45704,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111501",
@@ -45966,7 +45718,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3002380593964403896",
+    "id": "wevity-5597073254252276422",
     "boardType": "contests",
     "title": "서울SEOUL디카시 공모대전",
     "category": "contest_writing",
@@ -45983,7 +45735,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=6&ix=111476",
@@ -45997,7 +45749,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2774717285967839550",
+    "id": "wevity-2007471956429983549",
     "boardType": "contests",
     "title": "오늘, 내 삶의 이름은 영천(영천시 생활인구 수기, 시, 사진 공모전)",
     "category": "contest_writing",
@@ -46014,7 +45766,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111472",
@@ -46028,7 +45780,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2728538633302258343",
+    "id": "wevity-7959853061983623965",
     "boardType": "contests",
     "title": "제28회 문학축제 한양의시선(舊 시이어짓기대회)",
     "category": "contest_writing",
@@ -46045,7 +45797,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111470",
@@ -46059,7 +45811,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4177958191105904323",
+    "id": "wevity-8952618265491486106",
     "boardType": "contests",
     "title": "제2회 AI전자그림책 공모전 - AI 이야기 숲",
     "category": "contest_reading",
@@ -46076,7 +45828,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111449",
@@ -46090,7 +45842,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5914683890680528108",
+    "id": "wevity-4843121283204662630",
     "boardType": "contests",
     "title": "제2회 강남구 세계청소년 백일장",
     "category": "contest_writing",
@@ -46107,7 +45859,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111436",
@@ -46121,7 +45873,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2103805563218885599",
+    "id": "wevity-5815487434229657645",
     "boardType": "contests",
     "title": "제18회 포항소재 문학작품 공모전",
     "category": "contest_writing",
@@ -46138,7 +45890,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111428",
@@ -46152,7 +45904,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6913523342021840509",
+    "id": "wevity-1821932076562596254",
     "boardType": "contests",
     "title": "제30회 우암문화제 우암전국백일장대회 참가자 모집",
     "category": "contest_writing",
@@ -46169,7 +45921,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111420",
@@ -46183,7 +45935,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4110095349856939877",
+    "id": "wevity-117253299207638614",
     "boardType": "contests",
     "title": "[광주 신세계안과] 제47회 빛창공모전 겨울편 공모",
     "category": "contest_writing",
@@ -46200,7 +45952,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111406",
@@ -46214,7 +45966,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7607483199093525977",
+    "id": "wevity-4335203354214687877",
     "boardType": "contests",
     "title": "제36회 시장경제칼럼 공모전",
     "category": "contest_writing",
@@ -46231,7 +45983,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111388",
@@ -46245,7 +45997,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1428841447503912272",
+    "id": "wevity-1759121284199269086",
     "boardType": "contests",
     "title": "제9회 박상륭상 응모원고 모집",
     "category": "contest_writing",
@@ -46262,7 +46014,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111371",
@@ -46276,7 +46028,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1374408224450150057",
+    "id": "wevity-5285503737830836773",
     "boardType": "contests",
     "title": "제4회 만추문예",
     "category": "contest_writing",
@@ -46293,7 +46045,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111332",
@@ -46307,7 +46059,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2244300361828745072",
+    "id": "wevity-3574943170693870590",
     "boardType": "contests",
     "title": "제65회 율곡제 백일장",
     "category": "contest_writing",
@@ -46324,7 +46076,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111316",
@@ -46338,7 +46090,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4326149707793259518",
+    "id": "wevity-908761990864627170",
     "boardType": "contests",
     "title": "제31회 전국안양시낭송대회 예선 참가자 모집",
     "category": "contest_writing",
@@ -46355,7 +46107,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111300",
@@ -46369,7 +46121,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8325124147422171319",
+    "id": "wevity-1932496041969503309",
     "boardType": "contests",
     "title": "직장인 사연 공모전 (제2회 쉐어잇 빡춘문예)",
     "category": "contest_writing",
@@ -46386,7 +46138,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111217",
@@ -46400,7 +46152,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7738876525948520039",
+    "id": "wevity-2849721153515961708",
     "boardType": "contests",
     "title": "제31회 사랑의 편지쓰기 공모",
     "category": "contest_writing",
@@ -46417,7 +46169,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=23&gbn=view&gp=7&ix=111147",
@@ -46431,7 +46183,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3571138967479025115",
+    "id": "wevity-6438735842881166624",
     "boardType": "contests",
     "title": "뉴테이크 AI 영상 공모전 - NEW TAKE ON AI",
     "category": "contest_coding",
@@ -46448,7 +46200,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112589",
@@ -46462,38 +46214,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1453058320924751769",
-    "boardType": "contests",
-    "title": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON 참가팀 모집",
-    "category": "contest_coding",
-    "categoryName": "AI·코딩·SW대회",
-    "badge": "💻 AI·코딩대회",
-    "organizer": "(재)운당나눔재단, (재)울산창조경제혁신센터",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "ulsan",
-    "regionName": "울산광역시",
-    "location": "울산광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112474",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261119190819_99c7d75d.jpg",
-    "description": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON 참가팀 모집 - (재)운당나눔재단, (재)울산창조경제혁신센터 주최 전국 공모전 및 경진대회입니다. 분야 : 게임/소프트웨어",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "SW",
-      "울산광역시"
-    ]
-  },
-  {
-    "id": "wevity-1570078828260251259",
+    "id": "wevity-1255395309901219470",
     "boardType": "contests",
     "title": "2026 제천시장배 전국 e-스포츠 대회",
     "category": "contest_coding",
@@ -46510,7 +46231,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112329",
@@ -46524,7 +46245,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5501825841653976537",
+    "id": "wevity-6369584147016507554",
     "boardType": "contests",
     "title": "2026 saaskr 게임 어워드 - AI로 만든 웹게임 연말 시상",
     "category": "contest_coding",
@@ -46541,7 +46262,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112277",
@@ -46555,7 +46276,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4068059701932852774",
+    "id": "wevity-4788525521498159669",
     "boardType": "contests",
     "title": "제1회 한아전 게임 시나리오·그래픽 공모전",
     "category": "contest_coding",
@@ -46572,7 +46293,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=110305",
@@ -46586,7 +46307,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6369428655887757504",
+    "id": "wevity-4447853581934341718",
+    "boardType": "contests",
+    "title": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON 참가팀 모집",
+    "category": "contest_coding",
+    "categoryName": "AI·코딩·SW대회",
+    "badge": "💻 AI·코딩대회",
+    "organizer": "(재)운당나눔재단, (재)울산창조경제혁신센터",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "ulsan",
+    "regionName": "울산광역시",
+    "location": "울산광역시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112474",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261119190819_99c7d75d.jpg",
+    "description": "일상 속 아이디어를 AI로 웹·앱 서비스로! INNO-CODER AI HACKATHON 참가팀 모집 - (재)운당나눔재단, (재)울산창조경제혁신센터 주최 전국 공모전 및 경진대회입니다. 분야 : 게임/소프트웨어",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "SW",
+      "울산광역시"
+    ]
+  },
+  {
+    "id": "wevity-1320460011518649917",
     "boardType": "contests",
     "title": "디어비 글로벌 런칭 공모전",
     "category": "contest_coding",
@@ -46603,7 +46355,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112313",
@@ -46617,7 +46369,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8456130447471818879",
+    "id": "wevity-6215326795907137320",
     "boardType": "contests",
     "title": "[코리아 인디게임 쇼케이스] 2026 인디게임 서포터즈 모집",
     "category": "contest_coding",
@@ -46634,7 +46386,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=112015",
@@ -46648,7 +46400,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-454632555606937547",
+    "id": "wevity-5016702271743679807",
     "boardType": "contests",
     "title": "2026 청도 바이브코딩 해커톤 with 해커그라운드",
     "category": "contest_coding",
@@ -46665,7 +46417,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111884",
@@ -46679,7 +46431,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1516558917400089844",
+    "id": "wevity-295280210787690780",
     "boardType": "contests",
     "title": "2026 대경권 캠퍼스 IR 챔피언십 (창업 공모전)",
     "category": "contest_coding",
@@ -46696,7 +46448,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111768",
@@ -46710,7 +46462,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-101129005135307938",
+    "id": "wevity-1815889228709904732",
     "boardType": "contests",
     "title": "2026 충북글로벌게임센터 AI 게임 개발 공모전",
     "category": "contest_coding",
@@ -46727,7 +46479,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111767",
@@ -46741,7 +46493,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-14807888360226056",
+    "id": "wevity-557379137624655229",
     "boardType": "contests",
     "title": "2026 제8회 TS 보안 허점을 찾아라 공모전",
     "category": "contest_coding",
@@ -46758,7 +46510,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111685",
@@ -46772,7 +46524,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9068204143298880768",
+    "id": "wevity-3319570735337761189",
     "boardType": "contests",
     "title": "2026 조달청 AI 게임·콘텐츠 공모전",
     "category": "contest_coding",
@@ -46789,7 +46541,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111628",
@@ -46803,7 +46555,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7440153458717416462",
+    "id": "wevity-8726462356948883339",
     "boardType": "contests",
     "title": "2026 대전 콘텐츠페어 이스포츠 대전 브롤스타즈 참가자 모집",
     "category": "contest_coding",
@@ -46820,7 +46572,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111359",
@@ -46834,7 +46586,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6712894427482388460",
+    "id": "wevity-2975698638445076862",
     "boardType": "contests",
     "title": "2026 CWNU SW-DNA² 챌린지 대학생 AI·SW 경진대회",
     "category": "contest_coding",
@@ -46851,7 +46603,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111346",
@@ -46865,7 +46617,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1339572949885506468",
+    "id": "wevity-2104857316857510764",
     "boardType": "contests",
     "title": "제4회 경남 AI·SW 경진대회",
     "category": "contest_coding",
@@ -46882,7 +46634,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=1&ix=111062",
@@ -46896,7 +46648,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7199092346766926756",
+    "id": "wevity-4855401731505594628",
     "boardType": "contests",
     "title": "2026 제5회 오픈소스 SW개발 경진대회",
     "category": "contest_coding",
@@ -46913,7 +46665,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110981",
@@ -46927,7 +46679,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5334200506199770968",
+    "id": "wevity-4379294488413265313",
     "boardType": "contests",
     "title": "2026년 충청권 인디게임 공모전 인디유(indie·U)",
     "category": "contest_coding",
@@ -46944,7 +46696,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110962",
@@ -46958,7 +46710,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3774360030119598351",
+    "id": "wevity-6183562511815590677",
     "boardType": "contests",
     "title": "쿵야 IP를 활용한 로블록스(Roblox) 게임 콘텐츠 제작 공모전",
     "category": "contest_coding",
@@ -46975,7 +46727,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110895",
@@ -46989,7 +46741,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3175430201444686195",
+    "id": "wevity-1563176539669804186",
     "boardType": "contests",
     "title": "2026 대학생 프로그래밍 경시대회",
     "category": "contest_coding",
@@ -47006,7 +46758,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110767",
@@ -47020,7 +46772,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6533586760989129819",
+    "id": "wevity-6935358702774467035",
     "boardType": "contests",
     "title": "[과학기술정보통신부] 제3회 미래융합인재 발굴 소프트웨어 챌린지",
     "category": "contest_coding",
@@ -47037,7 +46789,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110675",
@@ -47051,7 +46803,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3482897727387255803",
+    "id": "wevity-6221634008005700732",
     "boardType": "contests",
     "title": "[무계로 세계로 블루마블] 리그 오브 레전드 무작위 총력전 : 아수라장 - 선수 모집",
     "category": "contest_coding",
@@ -47068,7 +46820,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110653",
@@ -47082,7 +46834,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8739595445656796151",
+    "id": "wevity-2329854968535073298",
     "boardType": "contests",
     "title": "[무료] [CJ올리브네트웍스] AI 서비스 기획자 교육 과정 참여자 모집 (L.L.M. 아카데미)",
     "category": "contest_coding",
@@ -47099,7 +46851,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110623",
@@ -47113,7 +46865,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1595155121302637697",
+    "id": "wevity-1684430666733221305",
     "boardType": "contests",
     "title": "2026년 제6회 K-인공지능(AI) 제조데이터 분석 경진대회",
     "category": "contest_coding",
@@ -47130,7 +46882,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110622",
@@ -47144,7 +46896,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-592247004478445667",
+    "id": "wevity-1457102777773244000",
     "boardType": "contests",
     "title": "[ZEP School] 메타버스 교과 콘텐츠 제작 공모전",
     "category": "contest_coding",
@@ -47161,7 +46913,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110498",
@@ -47175,7 +46927,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4949323730290721563",
+    "id": "wevity-1565927208812106977",
     "boardType": "contests",
     "title": "제6회 경북 대학생 e스포츠 대회",
     "category": "contest_coding",
@@ -47192,7 +46944,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110419",
@@ -47206,7 +46958,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6512921327678236089",
+    "id": "wevity-3247456202239651840",
     "boardType": "contests",
     "title": "제5회 세명컴퓨터고 중학생 SW 아이디어 공모전",
     "category": "contest_coding",
@@ -47223,7 +46975,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110223",
@@ -47237,7 +46989,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3841352739995730351",
+    "id": "wevity-8111808057329264753",
     "boardType": "contests",
     "title": "오픈AI 게임 빌더스 서울",
     "category": "contest_coding",
@@ -47254,7 +47006,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110121",
@@ -47268,7 +47020,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8031235994243479555",
+    "id": "wevity-2653994621995659889",
     "boardType": "contests",
     "title": "제5회 2026 대한민국 고등학생 AI·SW 개발 공모전",
     "category": "contest_coding",
@@ -47285,7 +47037,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=110065",
@@ -47299,7 +47051,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-352918248887543987",
+    "id": "wevity-2151514579782917608",
     "boardType": "contests",
     "title": "제17회 LH 국토기술대전",
     "category": "contest_coding",
@@ -47316,7 +47068,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=109568",
@@ -47330,7 +47082,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2721619072852609978",
+    "id": "wevity-5474683841273382871",
     "boardType": "contests",
     "title": "2026년 국립서울현충원 제6회 나라사랑 보드게임 대회",
     "category": "contest_coding",
@@ -47347,7 +47099,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=2&ix=109315",
@@ -47361,7 +47113,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5432255525725144121",
+    "id": "wevity-2997025071118268853",
     "boardType": "contests",
     "title": "2026 서든어택 무기 스킨 아이디어 공모전",
     "category": "contest_coding",
@@ -47378,7 +47130,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=109265",
@@ -47392,7 +47144,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-705595462210636541",
+    "id": "wevity-3411983473857475984",
     "boardType": "contests",
     "title": "[KB국민은행] 제 8회 KB A.I Challenge",
     "category": "contest_coding",
@@ -47409,7 +47161,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=109141",
@@ -47423,7 +47175,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8680800628090943809",
+    "id": "wevity-713769185673909616",
     "boardType": "contests",
     "title": "제5회 게임제너레이션 게임비평공모전",
     "category": "contest_coding",
@@ -47440,7 +47192,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=109003",
@@ -47454,7 +47206,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4155804230605148916",
+    "id": "wevity-2558763026657516739",
     "boardType": "contests",
     "title": "제19회 경상북도 아마추어 e스포츠 대회 참가 모집",
     "category": "contest_coding",
@@ -47471,7 +47223,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108981",
@@ -47485,7 +47237,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5423504831557269688",
+    "id": "wevity-5815432221942695965",
     "boardType": "contests",
     "title": "화성상공회의소 2026 컴활 2급 경시대회",
     "category": "contest_coding",
@@ -47502,7 +47254,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108733",
@@ -47516,7 +47268,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5461710177252246379",
+    "id": "wevity-5636934314682856280",
     "boardType": "contests",
     "title": "2026년 장애인 분야 해커톤 대회 (장애 플러스 기술)",
     "category": "contest_coding",
@@ -47533,7 +47285,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108707",
@@ -47547,7 +47299,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6227894604033502604",
+    "id": "wevity-5915589741159828406",
     "boardType": "contests",
     "title": "2026년 제4회 전북 청년 AI·빅데이터 경진대회",
     "category": "contest_coding",
@@ -47564,7 +47316,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108495",
@@ -47578,7 +47330,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4666029538465403071",
+    "id": "wevity-6400055793537967176",
     "boardType": "contests",
     "title": "2026 큐챔스 CUBE CHAMPIONS LEAGUE",
     "category": "contest_coding",
@@ -47595,7 +47347,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108415",
@@ -47609,7 +47361,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2719376643916310685",
+    "id": "wevity-7855698895303647116",
     "boardType": "contests",
     "title": "2026년 임업통계 활용 경진대회",
     "category": "contest_coding",
@@ -47626,7 +47378,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108288",
@@ -47640,7 +47392,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-774922510926744844",
+    "id": "wevity-8037858613504988460",
     "boardType": "contests",
     "title": "제4회 대한민국 청년 인재양성 프로젝트 참가자 모집",
     "category": "contest_coding",
@@ -47657,7 +47409,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108287",
@@ -47671,7 +47423,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4803815754841301009",
+    "id": "wevity-7520788616219570039",
     "boardType": "contests",
     "title": "2026 강원 콘텐츠 페스타 - 강원 중·고교 e-스포츠 대항전",
     "category": "contest_coding",
@@ -47688,7 +47440,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108263",
@@ -47702,7 +47454,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3040119930625307719",
+    "id": "wevity-6723262269440575962",
     "boardType": "contests",
     "title": "[SCPC2026] 제12회 삼성전자 대학생 프로그래밍 챌린지 (내용 수정)",
     "category": "contest_coding",
@@ -47719,7 +47471,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108225",
@@ -47733,7 +47485,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-493943583374886844",
+    "id": "wevity-9036937189569545165",
     "boardType": "contests",
     "title": "2026 동남권 정보보호 사이버공방전 (SECTOR) 참가자 모집",
     "category": "contest_coding",
@@ -47750,7 +47502,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108224",
@@ -47764,7 +47516,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2883724195169297499",
+    "id": "wevity-4112434074197078265",
     "boardType": "contests",
     "title": "2026 글로벌 인디 게임제작 경진대회(GIGDC2026)",
     "category": "contest_coding",
@@ -47781,7 +47533,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=3&ix=108154",
@@ -47795,7 +47547,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1063891913258229906",
+    "id": "wevity-7490007862119989849",
     "boardType": "contests",
     "title": "2026 GNGC GAME JAM",
     "category": "contest_coding",
@@ -47812,7 +47564,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=108067",
@@ -47826,7 +47578,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8475215660313740705",
+    "id": "wevity-9156646182368718731",
     "boardType": "contests",
     "title": "제 1회 일상뒤집기 ai 어플 개발 공모전",
     "category": "contest_coding",
@@ -47843,7 +47595,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=108046",
@@ -47857,7 +47609,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-477895962030103925",
+    "id": "wevity-1011679491099795080",
     "boardType": "contests",
     "title": "[넥슨] 메이플스토리 글로벌 개발 콘테스트 (MapleStory Global Creator Challenge)",
     "category": "contest_coding",
@@ -47874,7 +47626,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107956",
@@ -47888,7 +47640,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9011982459608012205",
+    "id": "wevity-4952191930496524932",
     "boardType": "contests",
     "title": "넥슨 영 프로그래머스 컵 (NEXON Young Programmers Cup)",
     "category": "contest_coding",
@@ -47905,7 +47657,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107947",
@@ -47919,7 +47671,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4190356131290149023",
+    "id": "wevity-1815117961611487544",
     "boardType": "contests",
     "title": "2026 인천 e스포츠 챌린지 (리그 오브 레전드, 발로란트, 이터널 리턴, FC 온라인, 브롤스타즈)",
     "category": "contest_coding",
@@ -47936,7 +47688,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107818",
@@ -47950,7 +47702,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3940565595449216123",
+    "id": "wevity-6923007603340595038",
     "boardType": "contests",
     "title": "서울 디자인 AI 영상 공모전",
     "category": "contest_coding",
@@ -47967,7 +47719,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107650",
@@ -47981,7 +47733,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2536052231447228345",
+    "id": "wevity-6909609382560751560",
     "boardType": "contests",
     "title": "2026 전국 청소년 AI에이전트 코딩 경진대회 (참가비 있음)",
     "category": "contest_coding",
@@ -47998,7 +47750,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107632",
@@ -48012,7 +47764,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1078581214940870984",
+    "id": "wevity-5189785681001788132",
     "boardType": "contests",
     "title": "스마일게이트멤버십 인디게임 부문 18기 모집",
     "category": "contest_coding",
@@ -48029,7 +47781,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107466",
@@ -48043,7 +47795,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-845634496525977264",
+    "id": "wevity-7444718714498494520",
     "boardType": "contests",
     "title": "[국립아시아문화전당] 2026 ACC 민주·인권·평화 영상(+AI) 콘텐츠 공모전",
     "category": "contest_coding",
@@ -48060,7 +47812,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107427",
@@ -48074,7 +47826,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3436496093081252237",
+    "id": "wevity-7212498057533729239",
     "boardType": "contests",
     "title": "2026 부산광역시 공공데이터•AI 활용 창업경진대회",
     "category": "contest_coding",
@@ -48091,7 +47843,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107424",
@@ -48105,7 +47857,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1952642375279572608",
+    "id": "wevity-3183890321664846713",
     "boardType": "contests",
     "title": "2026 SW미래채움 고교 AI·SW 챌린지 대회",
     "category": "contest_coding",
@@ -48122,7 +47874,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107260",
@@ -48136,7 +47888,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3756561470449853696",
+    "id": "wevity-1279196038095743851",
     "boardType": "contests",
     "title": "2026년 AI·가상융합(XR) 서비스 개발자 경진대회",
     "category": "contest_coding",
@@ -48153,7 +47905,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107244",
@@ -48167,7 +47919,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7783440160399599093",
+    "id": "wevity-374366137397141090",
     "boardType": "contests",
     "title": "2026년 제4회 AI프로그래밍(무인이동체제어) 민간기능경기대회",
     "category": "contest_coding",
@@ -48184,7 +47936,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107195",
@@ -48198,7 +47950,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-455044006258653918",
+    "id": "wevity-5231037297464393134",
     "boardType": "contests",
     "title": "2026 우주항공·제조 산업 현장 AI 적용 아이디어 공모전",
     "category": "contest_coding",
@@ -48215,7 +47967,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107157",
@@ -48229,7 +47981,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5972499622756672693",
+    "id": "wevity-6816477712728636022",
     "boardType": "contests",
     "title": "2026 제조AI 경진대회",
     "category": "contest_coding",
@@ -48246,7 +47998,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=4&ix=107156",
@@ -48260,7 +48012,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6034362736483020856",
+    "id": "wevity-816386284819325246",
     "boardType": "contests",
     "title": "제24회 임베디드SW경진대회",
     "category": "contest_coding",
@@ -48277,7 +48029,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=107135",
@@ -48291,7 +48043,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-338757299619446018",
+    "id": "wevity-6557923367767310021",
     "boardType": "contests",
     "title": "제4회 문화체육관광 인공지능·데이터 활용 공모전",
     "category": "contest_coding",
@@ -48308,7 +48060,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106965",
@@ -48322,7 +48074,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-745533539246271948",
+    "id": "wevity-3272359000595557370",
     "boardType": "contests",
     "title": "[넥슨] 메이플스토리 해커톤, 2026 메커톤",
     "category": "contest_coding",
@@ -48339,7 +48091,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106801",
@@ -48353,7 +48105,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1234015046255459670",
+    "id": "wevity-5378862831828907283",
     "boardType": "contests",
     "title": "2026 현대오토에버 배리어프리 앱 개발 콘테스트 공모전",
     "category": "contest_coding",
@@ -48370,7 +48122,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106687",
@@ -48384,7 +48136,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1100341876381863985",
+    "id": "wevity-6094739775118163659",
     "boardType": "contests",
     "title": "2026년 전주MBC K-하이테크 플랫폼 제2회 가상현실 공간 창작 공모전",
     "category": "contest_coding",
@@ -48401,7 +48153,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106656",
@@ -48415,7 +48167,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-519704643512906111",
+    "id": "wevity-1789745240700116316",
     "boardType": "contests",
     "title": "제 1회 서울 플레이업 AI 게임 챌린지",
     "category": "contest_coding",
@@ -48432,7 +48184,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106572",
@@ -48446,7 +48198,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-780301727751112774",
+    "id": "wevity-7359603021899964680",
     "boardType": "contests",
     "title": "크래프톤 X 넵튠 글로벌 캐주얼 게임 공모전",
     "category": "contest_coding",
@@ -48463,7 +48215,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106570",
@@ -48477,7 +48229,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-615044792196211514",
+    "id": "wevity-5256885001495383029",
     "boardType": "contests",
     "title": "제16회 e-ICON 세계대회 참가자 모집",
     "category": "contest_coding",
@@ -48494,7 +48246,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106562",
@@ -48508,7 +48260,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-950656325032487412",
+    "id": "wevity-7614610778135914995",
     "boardType": "contests",
     "title": "대한민국 대표 인디게임 축제 2026 인디크래프트 출품작 모집",
     "category": "contest_coding",
@@ -48525,7 +48277,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106359",
@@ -48539,7 +48291,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2658837884953864420",
+    "id": "wevity-4566303912370842088",
     "boardType": "contests",
     "title": "[LoL/리그오브레전드] 제2회 국제 아마추어 E-스포츠 대회 (인제대 총장배) 참가자 모집",
     "category": "contest_coding",
@@ -48556,7 +48308,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106357",
@@ -48570,7 +48322,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4979748495035288709",
+    "id": "wevity-377318271054629298",
     "boardType": "contests",
     "title": "유니티 스튜디오 챌린지",
     "category": "contest_coding",
@@ -48587,7 +48339,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106353",
@@ -48601,7 +48353,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4662799316292595071",
+    "id": "wevity-7709092250524684381",
     "boardType": "contests",
     "title": "[과학기술정보통신부] 2026 글로벌 피우다프로젝트 (SW개발 경진대회)",
     "category": "contest_coding",
@@ -48618,7 +48370,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106194",
@@ -48632,7 +48384,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7795534595459469230",
+    "id": "wevity-6014159164929109278",
     "boardType": "contests",
     "title": "2026. 독립운동GO! 모바일게임 제작 기획단 모집",
     "category": "contest_coding",
@@ -48649,7 +48401,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106152",
@@ -48663,7 +48415,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7864423797356974141",
+    "id": "wevity-1908422597751356810",
     "boardType": "contests",
     "title": "제2회 올담 데이터 활용 해커톤 모집",
     "category": "contest_coding",
@@ -48680,7 +48432,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=5&ix=106069",
@@ -48694,7 +48446,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1333483997959309341",
+    "id": "wevity-1920982422107788270",
     "boardType": "contests",
     "title": "Verse8 × YGG Play | Casual Degen Game Hackathon",
     "category": "contest_coding",
@@ -48711,7 +48463,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105926",
@@ -48725,7 +48477,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2313127708700324509",
+    "id": "wevity-1137944561253088472",
     "boardType": "contests",
     "title": "2026 스마일게이트 인디게임 창작 공모전 (IndieGo)",
     "category": "contest_coding",
@@ -48742,7 +48494,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105914",
@@ -48756,7 +48508,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2488930008907357154",
+    "id": "wevity-4822307517657360174",
     "boardType": "contests",
     "title": "​[하나금융그룹] 하나 청년 금융인재 양성 프로젝트 참가자 모집",
     "category": "contest_coding",
@@ -48773,7 +48525,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105706",
@@ -48787,7 +48539,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4523205017849494872",
+    "id": "wevity-5163582052515669863",
     "boardType": "contests",
     "title": "2026 생활 속 목재이용 국민참여 공모전 (목재 공감(共感) 키트)",
     "category": "contest_coding",
@@ -48804,7 +48556,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105705",
@@ -48818,7 +48570,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8723604499589447020",
+    "id": "wevity-2698418608194588868",
     "boardType": "contests",
     "title": "파주슈필 2026 어린이 보드게임 작가 모집",
     "category": "contest_coding",
@@ -48835,7 +48587,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105255",
@@ -48849,7 +48601,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7386898139815926889",
+    "id": "wevity-8275715907435366163",
     "boardType": "contests",
     "title": "퀄컴 AI 이노베이터 프로그램 (QAIPI) 2026-APAC",
     "category": "contest_coding",
@@ -48866,7 +48618,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105067",
@@ -48880,7 +48632,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5505426228477281806",
+    "id": "wevity-775443295522010426",
     "boardType": "contests",
     "title": "2026 충남글로벌게임센터 인디게임파크 인큐베이팅 사업 인디게임팀 모집",
     "category": "contest_coding",
@@ -48897,7 +48649,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=105066",
@@ -48911,7 +48663,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5836047566981608382",
+    "id": "wevity-5689663758838429651",
     "boardType": "contests",
     "title": "2026년 제4회 IT 코딩 발명 아이디어 및 에세이 경진대회",
     "category": "contest_coding",
@@ -48928,7 +48680,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=104997",
@@ -48942,7 +48694,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8924779291462322398",
+    "id": "wevity-2481466199758297587",
     "boardType": "contests",
     "title": "제2회 히트 게임즈 보드게임 공모전",
     "category": "contest_coding",
@@ -48959,7 +48711,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=104952",
@@ -48973,7 +48725,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7131714046490568873",
+    "id": "wevity-9085728474972515370",
     "boardType": "contests",
     "title": "2026 제6회 청소년 IT경시대회",
     "category": "contest_coding",
@@ -48990,7 +48742,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=104916",
@@ -49004,7 +48756,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8977960764829286206",
+    "id": "wevity-4074563300474912740",
     "boardType": "contests",
     "title": "제1회 메가스터디 게임 개발 공모전",
     "category": "contest_coding",
@@ -49021,7 +48773,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=104817",
@@ -49035,7 +48787,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2150221420268550436",
+    "id": "wevity-3814385440130963730",
     "boardType": "contests",
     "title": "제3회 잼S 메이커스 코딩 페스티발",
     "category": "contest_robot",
@@ -49052,7 +48804,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=104221",
@@ -49066,7 +48818,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7993391581263888211",
+    "id": "wevity-6894190888055759109",
     "boardType": "contests",
     "title": "AI 에이전트 서비스 개발 공모전 참가자 모집",
     "category": "contest_coding",
@@ -49083,7 +48835,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=104025",
@@ -49097,7 +48849,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2403424352470744818",
+    "id": "wevity-717931623579336804",
     "boardType": "contests",
     "title": "카카오 PlayMCP 개발 공모전 (MCP Player 10)",
     "category": "contest_coding",
@@ -49114,7 +48866,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=103990",
@@ -49128,7 +48880,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3165006166906391884",
+    "id": "wevity-2937464740758615367",
     "boardType": "contests",
     "title": "[CONX x 컴투스홀딩스] 놈 아레나 : 글로벌 게임 개발 공모전",
     "category": "contest_coding",
@@ -49145,7 +48897,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=6&ix=103973",
@@ -49159,7 +48911,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8340954710362608076",
+    "id": "wevity-5315725896709149558",
     "boardType": "contests",
     "title": "BIPAxVerse8 AI 게임 창작 콘테스트",
     "category": "contest_coding",
@@ -49176,7 +48928,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103883",
@@ -49190,7 +48942,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-859556329125778158",
+    "id": "wevity-9144006945403706409",
     "boardType": "contests",
     "title": "SEMO 챌린지",
     "category": "contest_coding",
@@ -49207,7 +48959,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103706",
@@ -49221,7 +48973,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3559286281625444841",
+    "id": "wevity-4010654705371005886",
     "boardType": "contests",
     "title": "2025 제천시장배 전국 e스포츠 대회 (리그 오브 레전드, 발로란트, 이터널 리턴)",
     "category": "contest_coding",
@@ -49238,7 +48990,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103666",
@@ -49252,7 +49004,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1698778193581283886",
+    "id": "wevity-3216736590079433566",
     "boardType": "contests",
     "title": "춘천MBC 2025 강원도내 직장인 FC온라인 대회",
     "category": "contest_coding",
@@ -49269,7 +49021,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103608",
@@ -49283,7 +49035,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2553473186751938063",
+    "id": "wevity-6829245607708477598",
     "boardType": "contests",
     "title": "제 2회 NC AI VARCO Vocie 활용 게임 제작 공모전",
     "category": "contest_coding",
@@ -49300,7 +49052,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103547",
@@ -49314,7 +49066,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1314162442575022269",
+    "id": "wevity-1633108747789370074",
     "boardType": "contests",
     "title": "2025 화성특례시장배 전국 E스포츠 대회 (리그 오브 레전드, FC 온라인)",
     "category": "contest_coding",
@@ -49331,7 +49083,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103528",
@@ -49345,7 +49097,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2982416028959202570",
+    "id": "wevity-5658016068060005487",
     "boardType": "contests",
     "title": "[울산정보산업진흥원] 2025년 울산 게임 기획 공모전",
     "category": "contest_coding",
@@ -49362,7 +49114,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103393",
@@ -49376,7 +49128,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8116858360934879119",
+    "id": "wevity-6813801965470894745",
     "boardType": "contests",
     "title": "[Supercent] AI Creator Challenge",
     "category": "contest_coding",
@@ -49393,7 +49145,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103112",
@@ -49407,7 +49159,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5555208965425500757",
+    "id": "wevity-4118406332906235511",
     "boardType": "contests",
     "title": "코리아 인디게임 쇼케이스 인디게임 서포터즈 모집",
     "category": "contest_coding",
@@ -49424,7 +49176,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=103039",
@@ -49438,7 +49190,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5623176351037548243",
+    "id": "wevity-7772050131550179674",
     "boardType": "contests",
     "title": "엔카닷컴 2025 AI 개발/기획 공모전",
     "category": "contest_coding",
@@ -49455,7 +49207,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=102950",
@@ -49469,7 +49221,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8220747720766168573",
+    "id": "wevity-7901649666009515705",
     "boardType": "contests",
     "title": "2025 이스포츠 대학리그 결선진출전",
     "category": "contest_coding",
@@ -49486,7 +49238,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=102931",
@@ -49500,7 +49252,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6390921510637555022",
+    "id": "wevity-4113385463091317703",
     "boardType": "contests",
     "title": "루키 게임 콘테스트",
     "category": "contest_coding",
@@ -49517,7 +49269,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=102920",
@@ -49531,7 +49283,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7212716315100782557",
+    "id": "wevity-8866138730425544260",
     "boardType": "contests",
     "title": "2025 강원콘텐츠페스타 - 강원고교 e스포츠 발로란트 대항전",
     "category": "contest_coding",
@@ -49548,7 +49300,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=102906",
@@ -49562,7 +49314,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6910798837580487812",
+    "id": "wevity-6814962977657082286",
     "boardType": "contests",
     "title": "부산광역시장배 2025 브레나 베스트 플레이어 직장부 최강자전",
     "category": "contest_coding",
@@ -49579,7 +49331,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=102864",
@@ -49593,7 +49345,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3035924110080474155",
+    "id": "wevity-1416141939004014272",
     "boardType": "contests",
     "title": "제7회 TS 보안 허점을 찾아라 공모전",
     "category": "contest_coding",
@@ -49610,7 +49362,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=21&gbn=view&gp=7&ix=102754",
@@ -49624,7 +49376,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6286493960930867864",
+    "id": "wevity-6644370660579541646",
     "boardType": "contests",
     "title": "농업가치 확산을 위한 농심천심 대학(원)생 논문 공모전",
     "category": "contest_music",
@@ -49641,7 +49393,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111899",
@@ -49655,7 +49407,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-616861364419441496",
+    "id": "wevity-4939301397432027465",
     "boardType": "contests",
     "title": "제6회 WONDERCHILD 창의발명대회",
     "category": "contest_stem",
@@ -49672,7 +49424,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112607",
@@ -49686,7 +49438,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5380723052689727992",
+    "id": "wevity-4726690729010988581",
     "boardType": "contests",
     "title": "2026 강원 차세대 과학전문가상 공모전",
     "category": "contest_coding",
@@ -49703,7 +49455,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112430",
@@ -49717,7 +49469,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6243007840692621296",
+    "id": "wevity-8091833321193334048",
     "boardType": "contests",
     "title": "2027 MOBIS Robotics Challenge - 현대모비스 로보틱스 경진대회",
     "category": "contest_stem",
@@ -49734,7 +49486,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112318",
@@ -49748,7 +49500,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7605478839897344077",
+    "id": "wevity-5482650798299245041",
     "boardType": "contests",
     "title": "2026 국가시범도시 AI 아이디어 · 기술 공모전",
     "category": "contest_stem",
@@ -49765,7 +49517,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=112299",
@@ -49779,7 +49531,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3811461655884349824",
+    "id": "wevity-5490643917286705614",
     "boardType": "contests",
     "title": "한국공학한림원 공학의 가치 숏폼 콘테스트",
     "category": "contest_stem",
@@ -49796,7 +49548,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111941",
@@ -49810,7 +49562,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6070902106685742020",
+    "id": "wevity-6407404023391668162",
     "boardType": "contests",
     "title": "2026 신한 스퀘어브릿지 대학생 창업 공모전 HERO IR",
     "category": "contest_music",
@@ -49827,7 +49579,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111647",
@@ -49841,7 +49593,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7635954007437747122",
+    "id": "wevity-7871793261232957021",
     "boardType": "contests",
     "title": "2026 로보틱스 작품공모전",
     "category": "contest_stem",
@@ -49858,7 +49610,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111592",
@@ -49872,7 +49624,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1226818419978876156",
+    "id": "wevity-1817248308397725304",
     "boardType": "contests",
     "title": "우리 모두의 R&D 공모전",
     "category": "contest_stem",
@@ -49889,7 +49641,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111493",
@@ -49903,7 +49655,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2887456748502784480",
+    "id": "wevity-1549292733941271421",
     "boardType": "contests",
     "title": "2026 양자내성암호 전환 경진대회·해커톤",
     "category": "contest_coding",
@@ -49920,7 +49672,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111368",
@@ -49934,7 +49686,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2811608997100463110",
+    "id": "wevity-1521623162236865910",
     "boardType": "contests",
     "title": "2026 POSTECH OIBC 빅데이터 경진대회",
     "category": "contest_stem",
@@ -49951,7 +49703,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111314",
@@ -49965,7 +49717,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2593331129305210270",
+    "id": "wevity-181265617968624263",
     "boardType": "contests",
     "title": "제 4회 청소년과학오디션",
     "category": "contest_stem",
@@ -49982,7 +49734,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111231",
@@ -49996,7 +49748,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2482220976177847385",
+    "id": "wevity-6089177283263794086",
     "boardType": "contests",
     "title": "2027 전국 대학생 자작 미래자동차 경진대회",
     "category": "contest_stem",
@@ -50013,7 +49765,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111192",
@@ -50027,7 +49779,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-792884096738429166",
+    "id": "wevity-8320604008497850336",
     "boardType": "contests",
     "title": "N.O.V.A. 2026 대화형 의료 진단 AI 에이전트 대회",
     "category": "contest_stem",
@@ -50044,7 +49796,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=1&ix=111155",
@@ -50058,7 +49810,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7408671753471873835",
+    "id": "wevity-7420240391288627997",
     "boardType": "contests",
     "title": "[SK에코플랜트] 2026년 ConTech Meet-up Day",
     "category": "contest_stem",
@@ -50075,7 +49827,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=111045",
@@ -50089,7 +49841,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1744796114531966977",
+    "id": "wevity-4257783783202656275",
     "boardType": "contests",
     "title": "2026 스페이스 해커톤",
     "category": "contest_coding",
@@ -50106,7 +49858,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=111009",
@@ -50120,7 +49872,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3721253386031292707",
+    "id": "wevity-5853467047792035185",
     "boardType": "contests",
     "title": "청소년 로봇대회 제2회 유스올림피아드",
     "category": "contest_robot",
@@ -50137,7 +49889,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110995",
@@ -50151,7 +49903,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1964194864693970413",
+    "id": "wevity-984803391484025242",
     "boardType": "contests",
     "title": "2026 수성구 로보틱스컵 대회",
     "category": "contest_stem",
@@ -50168,7 +49920,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110978",
@@ -50182,7 +49934,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3563449805116920601",
+    "id": "wevity-4121301892645637634",
     "boardType": "contests",
     "title": "2026 충남권역 모빌리티 자율주행 경진대회",
     "category": "contest_stem",
@@ -50199,7 +49951,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110929",
@@ -50213,7 +49965,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5855609793049535083",
+    "id": "wevity-3204175332580499064",
     "boardType": "contests",
     "title": "[2026년 J-STEM Challenge] 전북 청소년 미래공학 경진대회",
     "category": "contest_stem",
@@ -50230,7 +49982,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110691",
@@ -50244,7 +49996,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-501517228619045260",
+    "id": "wevity-7085621187813670247",
     "boardType": "contests",
     "title": "2026 연암대학교 스마트원예 전공 경진대회 (전국 고등학생)",
     "category": "contest_music",
@@ -50261,7 +50013,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110655",
@@ -50275,7 +50027,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-311821331321331919",
+    "id": "wevity-5552493567316204985",
     "boardType": "contests",
     "title": "2026 전북지역 중·고등학교여학생 공학탐구 경진대회",
     "category": "contest_stem",
@@ -50292,7 +50044,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110646",
@@ -50306,7 +50058,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8849832631175729636",
+    "id": "wevity-680628913449246069",
     "boardType": "contests",
     "title": "International ICT Innovative Services Awards 2026",
     "category": "contest_stem",
@@ -50323,7 +50075,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110342",
@@ -50337,7 +50089,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1754496013227767938",
+    "id": "wevity-7024458203971227547",
     "boardType": "contests",
     "title": "2026 DATA·AI 분석 경진대회",
     "category": "contest_stem",
@@ -50354,7 +50106,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110023",
@@ -50368,7 +50120,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8577198228418309162",
+    "id": "wevity-5197183109912025855",
     "boardType": "contests",
     "title": "2026년 지능형 과학실 ON 연계 공동탐구 전국대회",
     "category": "contest_stem",
@@ -50385,7 +50137,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=110005",
@@ -50399,7 +50151,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8314199966378024680",
+    "id": "wevity-6340308632775693567",
     "boardType": "contests",
     "title": "[NST] 대한민국 AI Native R&D를 함께 만드는 NAIS AI 해커톤",
     "category": "contest_coding",
@@ -50416,7 +50168,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=2&ix=109953",
@@ -50430,7 +50182,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3522297006214431474",
+    "id": "wevity-8762715024052854596",
     "boardType": "contests",
     "title": "2026 전국 중학생 바이오안전성·바이오산업 탐구력 캠프",
     "category": "contest_stem",
@@ -50447,7 +50199,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109695",
@@ -50461,7 +50213,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5709161463889330419",
+    "id": "wevity-1862806006098211095",
     "boardType": "contests",
     "title": "제8회 안양시 학생 창의과학 경진대회",
     "category": "contest_stem",
@@ -50478,7 +50230,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109649",
@@ -50492,7 +50244,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5890873113874085018",
+    "id": "wevity-903739098865810483",
     "boardType": "contests",
     "title": "2026 KOMIPO 혁신 50대 과제 대국민 아이디어 공모",
     "category": "contest_stem",
@@ -50509,7 +50261,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109527",
@@ -50523,7 +50275,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8754719347577643662",
+    "id": "wevity-7540359149757293688",
     "boardType": "contests",
     "title": "[삼성E&A, 삼성물산 건설부문, 삼성중공업] 2026 콘테크 공모전",
     "category": "contest_stem",
@@ -50540,7 +50292,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109263",
@@ -50554,7 +50306,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3954164040388003405",
+    "id": "wevity-9176456390349662682",
     "boardType": "contests",
     "title": "2026년 고양특례시 빅데이터 공모전",
     "category": "contest_stem",
@@ -50571,7 +50323,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109155",
@@ -50585,7 +50337,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-770116442744111142",
+    "id": "wevity-169233971163980390",
     "boardType": "contests",
     "title": "2026 COSS 차세대반도체 Microcontroller(MCU) 응용경진대회",
     "category": "contest_stem",
@@ -50602,7 +50354,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109050",
@@ -50616,7 +50368,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5015675777925667937",
+    "id": "wevity-8030656871030191268",
     "boardType": "contests",
     "title": "2026 제5회 청소년 메이커 경진대회",
     "category": "contest_robot",
@@ -50633,7 +50385,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109030",
@@ -50647,7 +50399,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3727331498228341261",
+    "id": "wevity-4263693039852665562",
     "boardType": "contests",
     "title": "제7회 국립재활원 보조기기 해커톤 참가자 모집",
     "category": "contest_coding",
@@ -50664,7 +50416,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=109010",
@@ -50678,7 +50430,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9013386578933757379",
+    "id": "wevity-5192175743954579978",
     "boardType": "contests",
     "title": "2026년 보훈 공공데이터·AI 활용 아이디어 공모전",
     "category": "contest_stem",
@@ -50695,7 +50447,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=108932",
@@ -50709,7 +50461,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4839372755059260415",
+    "id": "wevity-4783086362691958712",
     "boardType": "contests",
     "title": "제7회 초소형(큐브) 위성 경연대회",
     "category": "contest_stem",
@@ -50726,7 +50478,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=108646",
@@ -50740,7 +50492,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5967718985525697572",
+    "id": "wevity-8027972703028391755",
     "boardType": "contests",
     "title": "2026년 미래여성경제인육성사업 창업아이디어 멘토링•IP권리화 프로그램 참가자 모집",
     "category": "contest_stem",
@@ -50757,7 +50509,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=108592",
@@ -50771,7 +50523,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3968091057664426335",
+    "id": "wevity-1637277224518008677",
     "boardType": "contests",
     "title": "2026 호남IS해커톤",
     "category": "contest_coding",
@@ -50788,7 +50540,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=3&ix=108513",
@@ -50802,7 +50554,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7663740344649072129",
+    "id": "wevity-969246544398374104",
     "boardType": "contests",
     "title": "2026 스마트농업 AI 경진대회",
     "category": "contest_stem",
@@ -50819,7 +50571,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=108329",
@@ -50833,7 +50585,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7520027271043751623",
+    "id": "wevity-1512233168044478250",
     "boardType": "contests",
     "title": "2026년 전국 고교생 기술대회",
     "category": "contest_stem",
@@ -50850,7 +50602,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=108307",
@@ -50864,7 +50616,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6284352130870644481",
+    "id": "wevity-5511519641566754438",
     "boardType": "contests",
     "title": "2026년 국민체육진흥공단 공공데이터 활용 경진대회",
     "category": "contest_stem",
@@ -50881,7 +50633,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=108240",
@@ -50895,7 +50647,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2494753616288949953",
+    "id": "wevity-4281783374654554654",
     "boardType": "contests",
     "title": "[과학대회] 제13회 전국 무한상상 과학탐구 서바이벌 대전",
     "category": "contest_stem",
@@ -50912,7 +50664,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=108140",
@@ -50926,7 +50678,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3487779453525928659",
+    "id": "wevity-6397021142183465497",
     "boardType": "contests",
     "title": "2026년 3d 디자인 공모전",
     "category": "contest_stem",
@@ -50943,7 +50695,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=108117",
@@ -50957,7 +50709,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2682307435851864532",
+    "id": "wevity-1170443952820184022",
     "boardType": "contests",
     "title": "기상·기후 AI 해커톤 경진대회",
     "category": "contest_coding",
@@ -50974,7 +50726,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=108093",
@@ -50988,7 +50740,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4851877464408827929",
+    "id": "wevity-6604833538150391661",
     "boardType": "contests",
     "title": "제 4회 청소년 과학 오디션",
     "category": "contest_stem",
@@ -51005,7 +50757,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=107871",
@@ -51019,7 +50771,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-78003494637050736",
+    "id": "wevity-6453269832854114117",
     "boardType": "contests",
     "title": "AI·네트워크 응용분야 아이디어 공모 K-디지털 챌린지 : 넷 챌린지 캠프 시즌13",
     "category": "contest_stem",
@@ -51036,7 +50788,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=107754",
@@ -51050,7 +50802,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8273396173725878508",
+    "id": "wevity-323849402644378042",
     "boardType": "contests",
     "title": "2026 가명정보 활용 경진대회",
     "category": "contest_stem",
@@ -51067,7 +50819,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=107702",
@@ -51081,7 +50833,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2830858489909266229",
+    "id": "wevity-6342317498905672712",
     "boardType": "contests",
     "title": "2026 룬샷 경진대회 난제 해결방안 제안서 공모",
     "category": "contest_stem",
@@ -51098,7 +50850,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=107544",
@@ -51112,7 +50864,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3306973442029541611",
+    "id": "wevity-4022998438185480384",
     "boardType": "contests",
     "title": "제4회 방사선 기술 활용 창의ㆍ융합 아이디어 경진대회",
     "category": "contest_stem",
@@ -51129,7 +50881,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=107443",
@@ -51143,7 +50895,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1137735227068866280",
+    "id": "wevity-3314255435200730327",
     "boardType": "contests",
     "title": "Y-MAS Project 오프라인 경진대회",
     "category": "contest_stem",
@@ -51160,7 +50912,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=4&ix=107435",
@@ -51174,7 +50926,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7728389350819563804",
+    "id": "wevity-5840431880064344498",
     "boardType": "contests",
     "title": "2026 한국수력원자력 기업이미지 공모전",
     "category": "contest_music",
@@ -51191,7 +50943,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107426",
@@ -51205,7 +50957,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1804033481452777144",
+    "id": "wevity-2595303263313490156",
     "boardType": "contests",
     "title": "2026 한국수력원자력 유튜브 짧은영상 공모전",
     "category": "contest_music",
@@ -51222,7 +50974,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107425",
@@ -51236,7 +50988,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2706586645503896369",
+    "id": "wevity-2319179289972704875",
     "boardType": "contests",
     "title": "2026 데이터+AI 크리에이터 캠프",
     "category": "contest_stem",
@@ -51253,7 +51005,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107323",
@@ -51267,7 +51019,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4132119711480671342",
+    "id": "wevity-2914746768436078898",
     "boardType": "contests",
     "title": "제4회 업사이클링 해양과학 메이커톤 발명대회",
     "category": "contest_robot",
@@ -51284,7 +51036,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107294",
@@ -51298,7 +51050,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2230079232769408221",
+    "id": "wevity-2712290576314351736",
     "boardType": "contests",
     "title": "2026 제10회 DfAM 경진대회",
     "category": "contest_stem",
@@ -51315,7 +51067,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107290",
@@ -51329,7 +51081,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-79912036679684768",
+    "id": "wevity-8331369878173358178",
     "boardType": "contests",
     "title": "SK이노베이션 AI 임팩트 솔루션 공모전",
     "category": "contest_stem",
@@ -51346,7 +51098,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107256",
@@ -51360,7 +51112,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-366280423941619527",
+    "id": "wevity-5817269393542969331",
     "boardType": "contests",
     "title": "2026년 제9회 프로토타입모델링(항공드론제작) 민간기능경기대회",
     "category": "contest_stem",
@@ -51377,7 +51129,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=107194",
@@ -51391,7 +51143,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8460348020481608147",
+    "id": "wevity-388643330342723941",
     "boardType": "contests",
     "title": "2026 DRB Space Challenge",
     "category": "contest_stem",
@@ -51408,7 +51160,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=106936",
@@ -51422,7 +51174,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8143598541518979633",
+    "id": "wevity-5515625246463502358",
     "boardType": "contests",
     "title": "Ansys Simulation Challenge 2026 참가자 모집",
     "category": "contest_stem",
@@ -51439,7 +51191,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=106880",
@@ -51453,7 +51205,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8270955583334983667",
+    "id": "wevity-1239513196334679945",
     "boardType": "contests",
     "title": "2026 대학생 논문경진대회 장애의 재해석 공모전",
     "category": "contest_writing",
@@ -51470,7 +51222,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=106850",
@@ -51484,7 +51236,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-30849716614882519",
+    "id": "wevity-4946875129773139831",
     "boardType": "contests",
     "title": "2026 제2회 스마트양식 도전해(海) AI 경진대회",
     "category": "contest_stem",
@@ -51501,7 +51253,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=106849",
@@ -51515,7 +51267,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9084686726876130513",
+    "id": "wevity-159829884526217521",
     "boardType": "contests",
     "title": "2026 날씨 빅데이터 콘테스트",
     "category": "contest_stem",
@@ -51532,7 +51284,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=5&ix=106844",
@@ -51546,7 +51298,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6097691155331334122",
+    "id": "wevity-7175042476864045461",
     "boardType": "contests",
     "title": "2026 전국 대학생 UAM 올림피아드 공모전",
     "category": "contest_math",
@@ -51563,7 +51315,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106623",
@@ -51577,7 +51329,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5764095424156003198",
+    "id": "wevity-1368210922820313739",
     "boardType": "contests",
     "title": "2026년 청소년 우주과학 경진대회 HIS Youth 참가자 모집",
     "category": "contest_stem",
@@ -51594,7 +51346,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106576",
@@ -51608,7 +51360,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-300680060200508662",
+    "id": "wevity-6735960981937059682",
     "boardType": "contests",
     "title": "제1회 튜닝 아이디어 경진대회",
     "category": "contest_stem",
@@ -51625,7 +51377,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106563",
@@ -51639,7 +51391,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6289109283507422903",
+    "id": "wevity-7221420157467034517",
     "boardType": "contests",
     "title": "[HD건설기계] 퓨처 건설기계 챌린지 - 2026 대학생 공모전",
     "category": "contest_stem",
@@ -51656,7 +51408,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106442",
@@ -51670,7 +51422,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9111630845922791068",
+    "id": "wevity-4430397994337058198",
     "boardType": "contests",
     "title": "2026년 캠퍼스 특허 유니버시아드 대회",
     "category": "contest_stem",
@@ -51687,7 +51439,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106387",
@@ -51701,7 +51453,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5217290313035110099",
+    "id": "wevity-2628429927439771582",
     "boardType": "contests",
     "title": "대전사이언스 페스티벌 흑백과학자2",
     "category": "contest_stem",
@@ -51718,7 +51470,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106328",
@@ -51732,7 +51484,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3578396774617666942",
+    "id": "wevity-263383381748824707",
     "boardType": "contests",
     "title": "[국가데이터처] 2026년 국가데이터 활용대회",
     "category": "contest_stem",
@@ -51749,7 +51501,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106304",
@@ -51763,7 +51515,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8369139191194780299",
+    "id": "wevity-1128520005962002671",
     "boardType": "contests",
     "title": "2026 전국기능경기대회 대국민 과제 공모전",
     "category": "contest_stem",
@@ -51780,7 +51532,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106249",
@@ -51794,7 +51546,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-156282978798156365",
+    "id": "wevity-3811690506004988212",
     "boardType": "contests",
     "title": "2026년 인공지능 루키 대회",
     "category": "contest_stem",
@@ -51811,7 +51563,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106091",
@@ -51825,7 +51577,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3432234816966447933",
+    "id": "wevity-7065045988455618752",
     "boardType": "contests",
     "title": "인공지능 챔피언 대회",
     "category": "contest_stem",
@@ -51842,7 +51594,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=106089",
@@ -51856,7 +51608,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5918570235785441440",
+    "id": "wevity-514599057464916352",
     "boardType": "contests",
     "title": "2026년도 제31회 경기도 건축문화상 공모전 (계획작품 부문 / 사용승인 건축물 부문)",
     "category": "contest_music",
@@ -51873,7 +51625,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=105948",
@@ -51887,7 +51639,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2007720842919057787",
+    "id": "wevity-5685301436313610516",
     "boardType": "contests",
     "title": "대학생 나노기술 공모전 나노영챌린지(Nano Young Challenge) 2026",
     "category": "contest_stem",
@@ -51904,7 +51656,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=6&ix=105790",
@@ -51918,7 +51670,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5410247124118781210",
+    "id": "wevity-6411386645735082517",
     "boardType": "contests",
     "title": "[국립중앙과학관] AI Hack Camp 2026 참가자 모집",
     "category": "contest_stem",
@@ -51935,7 +51687,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105766",
@@ -51949,7 +51701,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6319191247640226675",
+    "id": "wevity-3581908674686936155",
     "boardType": "contests",
     "title": "2026 Esri Map Contest",
     "category": "contest_stem",
@@ -51966,7 +51718,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105707",
@@ -51980,7 +51732,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-493385899093435360",
+    "id": "wevity-4597182616416917197",
     "boardType": "contests",
     "title": "제13회 산업안전보건 조사자료 논문 경진대회",
     "category": "contest_stem",
@@ -51997,7 +51749,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105566",
@@ -52011,7 +51763,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-893746408843330620",
+    "id": "wevity-8604770541331492040",
     "boardType": "contests",
     "title": "2026년 제13회 광융합 기술사업화 아이디어 및 제품디자인 공모전",
     "category": "contest_stem",
@@ -52028,7 +51780,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105561",
@@ -52042,7 +51794,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3660949245589701830",
+    "id": "wevity-5685814595604521523",
     "boardType": "contests",
     "title": "제7기 과기정통부 LMO SAFETY 기자단 모집",
     "category": "contest_stem",
@@ -52059,7 +51811,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105517",
@@ -52073,7 +51825,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9171088180574917528",
+    "id": "wevity-2509045285398146265",
     "boardType": "contests",
     "title": "제43회 《문명 그 화려한 역설》 69개의 표지비밀 풀기 프로젝트 공모 (1억고료 문학상 수상작)",
     "category": "contest_writing",
@@ -52090,7 +51842,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105410",
@@ -52104,7 +51856,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5079328890834835871",
+    "id": "wevity-691734158552076560",
     "boardType": "contests",
     "title": "2026 대한민국 드론 공방전 대회",
     "category": "contest_stem",
@@ -52121,7 +51873,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105384",
@@ -52135,7 +51887,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3608057560316633132",
+    "id": "wevity-3467157662014788989",
     "boardType": "contests",
     "title": "[산업통상부] 2026 엔지니어링산업 경진대회",
     "category": "contest_stem",
@@ -52152,7 +51904,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105361",
@@ -52166,7 +51918,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7059235427661402862",
+    "id": "wevity-265199514564750793",
     "boardType": "contests",
     "title": "제15회 에너지·환경 탐구대회",
     "category": "contest_stem",
@@ -52183,7 +51935,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=105231",
@@ -52197,7 +51949,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-800109141531124333",
+    "id": "wevity-4139597184617044450",
     "boardType": "contests",
     "title": "2026 대한토목학회 Civil Talks - 미래 토목인이 들려주는 새로운 상상",
     "category": "contest_stem",
@@ -52214,7 +51966,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=104735",
@@ -52228,7 +51980,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-569658294423502267",
+    "id": "wevity-5018263793065501597",
     "boardType": "contests",
     "title": "2026 대한토목학회 토목구조물 모형 경진대회",
     "category": "contest_stem",
@@ -52245,7 +51997,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=104731",
@@ -52259,7 +52011,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5828397868613833158",
+    "id": "wevity-4575229006900411706",
     "boardType": "contests",
     "title": "대웅그룹 이노베어 공모전 5기 모집",
     "category": "contest_stem",
@@ -52276,7 +52028,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=104322",
@@ -52290,7 +52042,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7812762850370288365",
+    "id": "wevity-1846845207872330134",
     "boardType": "contests",
     "title": "2026년 제1회 물리대회",
     "category": "contest_stem",
@@ -52307,7 +52059,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=104056",
@@ -52321,7 +52073,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7417224883126261145",
+    "id": "wevity-6366336435279944605",
     "boardType": "contests",
     "title": "K-문샷 프로젝트 대국민 공모전",
     "category": "contest_stem",
@@ -52338,7 +52090,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=22&gbn=view&gp=7&ix=103888",
@@ -52352,7 +52104,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-175530350404227420",
+    "id": "wevity-7185027078527854121",
     "boardType": "contests",
     "title": "2027 Sunny Scholar 6기 모집 - Deep Dive into Social Problems",
     "category": "contest_music",
@@ -52369,7 +52121,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=112374",
@@ -52383,7 +52135,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6496947243164614490",
+    "id": "wevity-5804761141104152817",
     "boardType": "contests",
     "title": "VIVID RE:PLAY 6개 IP로 만드는 AI영상 공모전",
     "category": "contest_music",
@@ -52400,7 +52152,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=112343",
@@ -52414,7 +52166,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-871597672821194867",
+    "id": "wevity-1292050595473203381",
     "boardType": "contests",
     "title": "[제3회] 매경 AI 광고 공모전 대한민국 AI 광고대상",
     "category": "contest_music",
@@ -52431,7 +52183,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=112073",
@@ -52445,7 +52197,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5716124070891643958",
+    "id": "wevity-2142057213566671396",
     "boardType": "contests",
     "title": "2026 대한건축사협회 대학(원)생 모듈러건축 공모전",
     "category": "contest_music",
@@ -52462,7 +52214,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=110885",
@@ -52476,7 +52228,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7241907671386075200",
+    "id": "wevity-5475389923915507266",
     "boardType": "contests",
     "title": "2026 제1회 KIBE 융합디자인 공모전",
     "category": "contest_music",
@@ -52493,7 +52245,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=110826",
@@ -52507,7 +52259,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8953983876566008710",
+    "id": "wevity-3399624995673946987",
     "boardType": "contests",
     "title": "7th Da-Ho Award Asian International Short Film Competition(단편영화 공모전)",
     "category": "contest_music",
@@ -52524,7 +52276,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=110179",
@@ -52538,7 +52290,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1557911328353556748",
+    "id": "wevity-2447882963793407318",
     "boardType": "contests",
     "title": "효사랑 가족하모니 노래자랑",
     "category": "contest_music",
@@ -52555,7 +52307,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=1&ix=112614",
@@ -52569,7 +52321,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3177599521135697580",
+    "id": "wevity-3576477210679035148",
     "boardType": "contests",
     "title": "2026 통일미래준비사업 통일공감 창작노래 공모전",
     "category": "contest_music",
@@ -52586,7 +52338,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112564",
@@ -52600,7 +52352,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4352899153439160059",
+    "id": "wevity-6165464515138506250",
     "boardType": "contests",
     "title": "국립공원 60주년 기념 제1회 국립공원 디자인 대전(기념품 부분)",
     "category": "contest_music",
@@ -52617,7 +52369,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112559",
@@ -52631,7 +52383,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5897992306850319614",
+    "id": "wevity-3002173198841891491",
     "boardType": "contests",
     "title": "2027 핀업컨셉디자인어워드",
     "category": "contest_music",
@@ -52648,7 +52400,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112556",
@@ -52662,7 +52414,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7960350855456788227",
+    "id": "wevity-4728397020074834731",
     "boardType": "contests",
     "title": "제6회 하나금융그룹 하나아트버스 발달장애인 미술공모전",
     "category": "contest_music",
@@ -52679,7 +52431,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112548",
@@ -52693,7 +52445,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7696212261680401693",
+    "id": "wevity-8697863337167245800",
     "boardType": "contests",
     "title": "제1회 아트파이즈 아트토이 공모전",
     "category": "contest_music",
@@ -52710,7 +52462,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112500",
@@ -52724,7 +52476,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8830637554176583055",
+    "id": "wevity-1838196358510511253",
     "boardType": "contests",
     "title": "2026 원씬(One-Scene) 루키 페스티벌",
     "category": "contest_music",
@@ -52741,7 +52493,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112496",
@@ -52755,7 +52507,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5214304923125454966",
+    "id": "wevity-2845130661754899632",
     "boardType": "contests",
     "title": "2027년 서울장애예술창작센터 17기 입주작가 정기공모",
     "category": "contest_music",
@@ -52772,7 +52524,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112486",
@@ -52786,7 +52538,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7523463051958837926",
+    "id": "wevity-4589618448896302334",
     "boardType": "contests",
     "title": "2027 광석이 다시 만나기 경연 예선 모집 공고",
     "category": "contest_music",
@@ -52803,7 +52555,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112455",
@@ -52817,7 +52569,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2848345683521043115",
+    "id": "wevity-3481196987380502729",
     "boardType": "contests",
     "title": "2027 서울공예박물관 시민소통 공예프로그램 전시 작가 공모",
     "category": "contest_music",
@@ -52834,7 +52586,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112450",
@@ -52848,7 +52600,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1680349936759865080",
+    "id": "wevity-626373122054112552",
     "boardType": "contests",
     "title": "제27회 전국국악동요경연대회",
     "category": "contest_music",
@@ -52865,7 +52617,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112365",
@@ -52879,7 +52631,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6864595075843664318",
+    "id": "wevity-4657784176788741789",
     "boardType": "contests",
     "title": "2027 아티스타트 참여 작가 모집",
     "category": "contest_music",
@@ -52896,7 +52648,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112311",
@@ -52910,7 +52662,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7447197513785069640",
+    "id": "wevity-3912788912384447126",
     "boardType": "contests",
     "title": "WWF 판다 그림그리기 대회",
     "category": "contest_music",
@@ -52927,7 +52679,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112242",
@@ -52941,7 +52693,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5580903798940438837",
+    "id": "wevity-4626906119548629944",
     "boardType": "contests",
     "title": "2026년 제5회 석포마을 공모전",
     "category": "contest_music",
@@ -52958,7 +52710,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112214",
@@ -52972,7 +52724,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9108437145618433289",
+    "id": "wevity-1217559812766894877",
     "boardType": "contests",
     "title": "뚝닭 댄스 챌린지",
     "category": "contest_music",
@@ -52989,7 +52741,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=112192",
@@ -53003,7 +52755,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2493608120334721891",
+    "id": "wevity-7402081784777124224",
     "boardType": "contests",
     "title": "제57회 경상북도 산업디자인 전람회",
     "category": "contest_music",
@@ -53020,7 +52772,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=2&ix=111890",
@@ -53034,7 +52786,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1163030246366712769",
+    "id": "wevity-7788422579770901727",
     "boardType": "contests",
     "title": "2026년 전남자치경찰 홍보 콘텐츠 공모전",
     "category": "contest_music",
@@ -53051,7 +52803,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111846",
@@ -53065,7 +52817,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1969970998387470596",
+    "id": "wevity-6084442089428131399",
     "boardType": "contests",
     "title": "제3회 긍정의 힘 마라톤",
     "category": "contest_music",
@@ -53082,7 +52834,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=110362",
@@ -53096,7 +52848,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7113735410505786247",
+    "id": "wevity-3426906834098368907",
     "boardType": "contests",
     "title": "2026 코리아시즌 레이스",
     "category": "contest_music",
@@ -53113,7 +52865,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=110359",
@@ -53127,7 +52879,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8579130795888162297",
+    "id": "wevity-7394297427413628736",
     "boardType": "contests",
     "title": "[국제공모전] IN:SENSE Design Award 2027 (참가비 있음)",
     "category": "contest_music",
@@ -53144,7 +52896,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=109741",
@@ -53158,7 +52910,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-212582110991701923",
+    "id": "wevity-6735579208346684144",
     "boardType": "contests",
     "title": "2027 청주국제공예공모전",
     "category": "contest_music",
@@ -53175,7 +52927,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=109564",
@@ -53189,7 +52941,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1852587670164631442",
+    "id": "wevity-8891772836031148270",
     "boardType": "contests",
     "title": "[고양특례시, 고양시 탄소중립지원센터] 2026 정크아트 경진대회",
     "category": "contest_music",
@@ -53206,7 +52958,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112515",
@@ -53220,7 +52972,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1389194039925991644",
+    "id": "wevity-7193820039284565231",
     "boardType": "contests",
     "title": "2026 밀양 경남찻사발 및 차우림이 공모전",
     "category": "contest_music",
@@ -53237,7 +52989,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112323",
@@ -53251,7 +53003,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1762246073855911449",
+    "id": "wevity-8740929403692041999",
     "boardType": "contests",
     "title": "2026 뮤직텔링 부산 공모전",
     "category": "contest_music",
@@ -53268,7 +53020,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112321",
@@ -53282,7 +53034,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-933090646902497449",
+    "id": "wevity-9136083164270018472",
     "boardType": "contests",
     "title": "제10회 해봉 국악 경연대회",
     "category": "contest_music",
@@ -53299,7 +53051,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112256",
@@ -53313,7 +53065,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2954567174783730837",
+    "id": "wevity-6969700532505493209",
     "boardType": "contests",
     "title": "2026 대한민국 국제음악콩쿠르",
     "category": "contest_music",
@@ -53330,7 +53082,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112139",
@@ -53344,7 +53096,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5301787897317241386",
+    "id": "wevity-4794868385223534392",
     "boardType": "contests",
     "title": "2026 체리블라썸 뮤직콘서트 인 윈터 BAND IN BLOOM 전국 밴드 경연대회",
     "category": "contest_music",
@@ -53361,7 +53113,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112085",
@@ -53375,7 +53127,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2390619248275267457",
+    "id": "wevity-3539159372498527038",
     "boardType": "contests",
     "title": "건강보험심사평가원 광고 온에어 기념 이벤트",
     "category": "contest_music",
@@ -53392,7 +53144,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=112063",
@@ -53406,7 +53158,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2513659523325339162",
+    "id": "wevity-7352982709338395879",
     "boardType": "contests",
     "title": "제7회 KMA 시니어모델선발대회",
     "category": "contest_music",
@@ -53423,7 +53175,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111969",
@@ -53437,7 +53189,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7194754064915962368",
+    "id": "wevity-6423549090594045366",
     "boardType": "contests",
     "title": "2026년 횡성 숨은 매력 찾기 공모전",
     "category": "contest_music",
@@ -53454,7 +53206,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=3&ix=111948",
@@ -53468,7 +53220,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8930757388551994202",
+    "id": "wevity-380590384466678047",
     "boardType": "contests",
     "title": "2026 힐로웨이브 아트 프로젝트 (결을 읽는 사람들) 참여 작가 공모",
     "category": "contest_music",
@@ -53485,7 +53237,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111937",
@@ -53499,7 +53251,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4557339893455662078",
+    "id": "wevity-2853053899729845069",
     "boardType": "contests",
     "title": "귀 쫑긋! 우리 활용 공모전",
     "category": "contest_music",
@@ -53516,7 +53268,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111931",
@@ -53530,7 +53282,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-390333221992147883",
+    "id": "wevity-3731273619924939682",
     "boardType": "contests",
     "title": "2026 강동문화재단 GAC Creative Bridge (아트 굿즈 창작지원 프로젝트)",
     "category": "contest_music",
@@ -53547,7 +53299,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111923",
@@ -53561,7 +53313,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4915406003881579463",
+    "id": "wevity-7457661089872685023",
     "boardType": "contests",
     "title": "모두의 KISA 공모 - KISA에게 바란다 모두의 KISA",
     "category": "contest_music",
@@ -53578,7 +53330,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111918",
@@ -53592,7 +53344,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-799557548316277123",
+    "id": "wevity-8981998164935803566",
     "boardType": "contests",
     "title": "2026 순창 코리아 떡볶이 페스타 – 전국 떡볶이 플래시몹 경연대회 참가자 모집",
     "category": "contest_music",
@@ -53609,7 +53361,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111911",
@@ -53623,7 +53375,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3567818140683845820",
+    "id": "wevity-101117699824963790",
     "boardType": "contests",
     "title": "제 4회 산업기술 R&D 어린이 그림 그리기 공모전",
     "category": "contest_music",
@@ -53640,7 +53392,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111907",
@@ -53654,7 +53406,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3925762081713112127",
+    "id": "wevity-2509187202082378396",
     "boardType": "contests",
     "title": "2026 모두의 노동 손그림 공모전",
     "category": "contest_music",
@@ -53671,7 +53423,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111878",
@@ -53685,7 +53437,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7490067665646957795",
+    "id": "wevity-6920358032600652509",
     "boardType": "contests",
     "title": "2026 서울시여성가족재단 다목적라운지 전시 작품 공모",
     "category": "contest_music",
@@ -53702,7 +53454,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111876",
@@ -53716,7 +53468,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6794234688625531892",
+    "id": "wevity-83717220400857467",
     "boardType": "contests",
     "title": "2026 주얼리 예술제 참가자 모집",
     "category": "contest_music",
@@ -53733,7 +53485,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111858",
@@ -53747,7 +53499,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2479350336642388327",
+    "id": "wevity-84261076100034005",
     "boardType": "contests",
     "title": "2026년 희귀질환 극복수기·사진 공모전",
     "category": "contest_music",
@@ -53764,7 +53516,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111836",
@@ -53778,7 +53530,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1255095313889165998",
+    "id": "wevity-5591140799677120973",
     "boardType": "contests",
     "title": "제2회 손상예방의날 기념 경북권 손상 예방 포스터 공모전",
     "category": "contest_music",
@@ -53795,7 +53547,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111835",
@@ -53809,7 +53561,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-731258112456576483",
+    "id": "wevity-7738487890766855050",
     "boardType": "contests",
     "title": "우리집 아침밥 레시피 SNS 공모전",
     "category": "contest_music",
@@ -53826,7 +53578,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111832",
@@ -53840,7 +53592,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7489108998647392155",
+    "id": "wevity-2257005365703354728",
     "boardType": "contests",
     "title": "제1회 스포츠가치센터 청소년동아리축제 스포츠로 다 같이, 다(多) 가치 참여 청소년동아리 스포츠 경연대회 참가자 모집",
     "category": "contest_music",
@@ -53857,7 +53609,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111831",
@@ -53871,7 +53623,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7665380530662095677",
+    "id": "wevity-6093838977026092889",
     "boardType": "contests",
     "title": "제1회 스포츠가치센터 청소년동아리축제 스포츠로 다 같이, 다(多) 가치 참여 청소년동아리 예술 경연대회 참가자 모집",
     "category": "contest_music",
@@ -53888,7 +53640,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=4&ix=111830",
@@ -53902,7 +53654,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5450969681172295695",
+    "id": "wevity-6791016930484380521",
     "boardType": "contests",
     "title": "[곽재선문화재단x할리스 제5회 아트공모전] 몽실 아트공모전",
     "category": "contest_music",
@@ -53919,7 +53671,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111827",
@@ -53933,7 +53685,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3099188888438426469",
+    "id": "wevity-4902500595580266751",
     "boardType": "contests",
     "title": "제10회 동아뮤지컬콩쿠르",
     "category": "contest_music",
@@ -53950,7 +53702,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111824",
@@ -53964,7 +53716,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5220604403280563756",
+    "id": "wevity-3675753860798112736",
     "boardType": "contests",
     "title": "2026 이스타항공 기내식 레시피 공모전",
     "category": "contest_music",
@@ -53981,7 +53733,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111820",
@@ -53995,7 +53747,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2698967161555230124",
+    "id": "wevity-4999013741418828780",
     "boardType": "contests",
     "title": "[서천군지속가능발전협의회] 2026 내가 꿈꾸는 서천의 미래 K-SDGs 포스터 공모전",
     "category": "contest_music",
@@ -54012,7 +53764,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111817",
@@ -54026,7 +53778,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8081877173464713940",
+    "id": "wevity-6962973977994935508",
     "boardType": "contests",
     "title": "제1회 스크린인쇄어워즈",
     "category": "contest_music",
@@ -54043,7 +53795,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111816",
@@ -54057,7 +53809,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5596784219885720661",
+    "id": "wevity-3860922988044235544",
     "boardType": "contests",
     "title": "[산사람 x AI-Kive] 진짜 오타쿠 AI MV 챌린지",
     "category": "contest_music",
@@ -54074,7 +53826,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111810",
@@ -54088,7 +53840,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4358483604327682722",
+    "id": "wevity-1699676543178623222",
     "boardType": "contests",
     "title": "광안리 M 드론라이트쇼 너의 꿈을 그려봐 그림 공모전",
     "category": "contest_music",
@@ -54105,7 +53857,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111803",
@@ -54119,7 +53871,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-617598026995426895",
+    "id": "wevity-9123926095031516505",
     "boardType": "contests",
     "title": "2026 별빛미술관 신진작가 공모전시 참여작가 모집",
     "category": "contest_music",
@@ -54136,7 +53888,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111801",
@@ -54150,7 +53902,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3408479695102097143",
+    "id": "wevity-2320681730165694846",
     "boardType": "contests",
     "title": "플랫폼 미묘(mimio) 인천아트쇼2026 참여 작가 공모",
     "category": "contest_music",
@@ -54167,7 +53919,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111780",
@@ -54181,7 +53933,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3168555366219412346",
+    "id": "wevity-6235036407846922932",
     "boardType": "contests",
     "title": "2026 영암 월출산 달빛뮤직페스티벌 달빛가요제 참가자 모집",
     "category": "contest_music",
@@ -54198,7 +53950,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111753",
@@ -54212,7 +53964,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5036105827802780172",
+    "id": "wevity-4597784094044436708",
     "boardType": "contests",
     "title": "선샤인 TIME TRAVEL 숏폼 영상 공모전",
     "category": "contest_music",
@@ -54229,7 +53981,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111750",
@@ -54243,7 +53995,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3945790394901873642",
+    "id": "wevity-4512507893809569478",
     "boardType": "contests",
     "title": "2026 경북 영양군 밤하늘 사진·음원 공모전",
     "category": "contest_music",
@@ -54260,7 +54012,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111727",
@@ -54274,7 +54026,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7336430640378708951",
+    "id": "wevity-3335187532506964983",
     "boardType": "contests",
     "title": "2026년 단양 유네스코 세계지질공원 학생 홍보콘텐츠 공모전",
     "category": "contest_music",
@@ -54291,7 +54043,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111720",
@@ -54305,7 +54057,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6767712680628161102",
+    "id": "wevity-6397879569414539193",
     "boardType": "contests",
     "title": "﻿[2026서울한국춤페스티벌] 춤을 그리는 젊은이들 청년 안무가 작품 공모전",
     "category": "contest_music",
@@ -54322,7 +54074,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111719",
@@ -54336,7 +54088,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1037800562661751894",
+    "id": "wevity-6402302061661189119",
     "boardType": "contests",
     "title": "[통영시] 고양이섬 조각공모전",
     "category": "contest_music",
@@ -54353,7 +54105,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=5&ix=111711",
@@ -54367,7 +54119,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-805477392721012577",
+    "id": "wevity-3052823445830738286",
     "boardType": "contests",
     "title": "2026 고립·은둔청년 인식개선 공모전",
     "category": "contest_music",
@@ -54384,7 +54136,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111691",
@@ -54398,7 +54150,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7922169231389689802",
+    "id": "wevity-8659085153812585093",
     "boardType": "contests",
     "title": "2026 화성특례시 AI CF 공모전 - 제6회 별별화성 Awards",
     "category": "contest_music",
@@ -54415,7 +54167,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111674",
@@ -54429,7 +54181,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-338690326336421379",
+    "id": "wevity-7381702661037538071",
     "boardType": "contests",
     "title": "2026 광주비엔날레 미디어파사드 신진 미디어아트 공모전",
     "category": "contest_music",
@@ -54446,7 +54198,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111671",
@@ -54460,7 +54212,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4465832348279848493",
+    "id": "wevity-4689925363955273195",
     "boardType": "contests",
     "title": "경상남도교통문화연수원 2026 어린이 교통안전 포스터 공모전",
     "category": "contest_music",
@@ -54477,7 +54229,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111661",
@@ -54491,7 +54243,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7764177655242989291",
+    "id": "wevity-6792227377338574929",
     "boardType": "contests",
     "title": "2026년 세종사이버대 한국어학과 한글날 기념 공모전 (AI를 활용한 한국어 교육용 노래 만들기)",
     "category": "contest_music",
@@ -54508,7 +54260,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111646",
@@ -54522,7 +54274,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8733533091787112580",
+    "id": "wevity-6094570343930939182",
     "boardType": "contests",
     "title": "2026년 제3회 소무의도 그림 그리기 대회",
     "category": "contest_music",
@@ -54539,7 +54291,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111635",
@@ -54553,7 +54305,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2349161892848944985",
+    "id": "wevity-2051437808935332246",
     "boardType": "contests",
     "title": "2026 아티코드 그림 공모전 - 당신의 마음이 쉬어가는 곳",
     "category": "contest_music",
@@ -54570,7 +54322,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111633",
@@ -54584,7 +54336,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-512656624022571061",
+    "id": "wevity-5051818135258693514",
     "boardType": "contests",
     "title": "2026 우리과일 요리경연대회",
     "category": "contest_music",
@@ -54601,7 +54353,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111632",
@@ -54615,7 +54367,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4826270605327289159",
+    "id": "wevity-9023081588356215628",
     "boardType": "contests",
     "title": "2026 제주 다문화 미래세대 SDGs 드림챌린지",
     "category": "contest_coding",
@@ -54632,7 +54384,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111619",
@@ -54646,7 +54398,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-480668844799042730",
+    "id": "wevity-963062940007048592",
     "boardType": "contests",
     "title": "2026년 양산시 인구정책 콘텐츠 공모전",
     "category": "contest_music",
@@ -54663,7 +54415,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111598",
@@ -54677,7 +54429,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1737831035391776424",
+    "id": "wevity-6088436143765471161",
     "boardType": "contests",
     "title": "2026 울산시립미술관 미디어 스크린 시민 공모 프로젝트",
     "category": "contest_music",
@@ -54694,7 +54446,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111596",
@@ -54708,7 +54460,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-345212820119446168",
+    "id": "wevity-8973958589413747714",
     "boardType": "contests",
     "title": "2026년 제2회 AMT AI 작곡대회",
     "category": "contest_music",
@@ -54725,7 +54477,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111593",
@@ -54739,7 +54491,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4801511674801004517",
+    "id": "wevity-6628955010155050564",
     "boardType": "contests",
     "title": "[서울특별시] 2026 서울라이트 광화문 미디어파사드 작품 공모전",
     "category": "contest_music",
@@ -54756,7 +54508,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=6&ix=111591",
@@ -54770,7 +54522,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3448859096498661021",
+    "id": "wevity-5040159184061072853",
     "boardType": "contests",
     "title": "2026 영등포 어린이 미술대전",
     "category": "contest_music",
@@ -54787,7 +54539,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111590",
@@ -54801,7 +54553,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2998410743064564615",
+    "id": "wevity-2870876429774039506",
     "boardType": "contests",
     "title": "2026 연연지회 청소년 문화 경연대회 참가자 모집",
     "category": "contest_music",
@@ -54818,7 +54570,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111578",
@@ -54832,7 +54584,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9210667249523199648",
+    "id": "wevity-8644106375054307543",
     "boardType": "contests",
     "title": "2026 우리 임산물 숲푸드 콘텐츠 공모전",
     "category": "contest_music",
@@ -54849,11 +54601,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111572",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261014014227_0ac4c76b.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&auto=format&fit=crop&q=80",
     "description": "2026 우리 임산물 숲푸드 콘텐츠 공모전 - 한국임업진흥원 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -54863,7 +54615,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3471523823323129505",
+    "id": "wevity-5760055424712061331",
     "boardType": "contests",
     "title": "용인어린이상상의숲 상상 아트마켓 참여 예술가 공모",
     "category": "contest_music",
@@ -54880,11 +54632,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111563",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261010215552_497e8672.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&auto=format&fit=crop&q=80",
     "description": "용인어린이상상의숲 상상 아트마켓 참여 예술가 공모 - 용인문화재단 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -54894,7 +54646,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-301714751565242700",
+    "id": "wevity-7463088292327349748",
     "boardType": "contests",
     "title": "2026 제14회 계란요리경연대회 & 제2회 알&닭 펫푸드경연대회",
     "category": "contest_music",
@@ -54911,11 +54663,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111549",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261008172407_aa6e0655.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&auto=format&fit=crop&q=80",
     "description": "2026 제14회 계란요리경연대회 & 제2회 알&닭 펫푸드경연대회 - 계란자조금관리위원회 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -54925,7 +54677,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4744592084826987184",
+    "id": "wevity-3721473473663869754",
     "boardType": "contests",
     "title": "전국 한미 버거 콘테스트 송탄의 버거 맛을 찾아라 참가자 모집",
     "category": "contest_music",
@@ -54942,11 +54694,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111519",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261007165939_a4437aae.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=600&auto=format&fit=crop&q=80",
     "description": "전국 한미 버거 콘테스트 송탄의 버거 맛을 찾아라 참가자 모집 - 평택시국제교류재단 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -54956,7 +54708,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5603171715589167128",
+    "id": "wevity-4770022760148532350",
     "boardType": "contests",
     "title": "2026 화성 루나빛축제 어린이 드론 그림 공모전",
     "category": "contest_music",
@@ -54973,11 +54725,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111480",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261012103717_1b2d9e9e.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
     "description": "2026 화성 루나빛축제 어린이 드론 그림 공모전 - 화성시문화관광재단 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -54987,7 +54739,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7774078814215212120",
+    "id": "wevity-7796381675226112417",
     "boardType": "contests",
     "title": "2026년 장애인 권리증진 콘텐츠 공모전",
     "category": "contest_music",
@@ -55004,11 +54756,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111474",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261009015219_f114e18a.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=600&auto=format&fit=crop&q=80",
     "description": "2026년 장애인 권리증진 콘텐츠 공모전 - 성남시장애인권리증진센터 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55018,7 +54770,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7647315619062004893",
+    "id": "wevity-8548604075565234132",
     "boardType": "contests",
     "title": "제1회 KEA FOUNDATION 신진작가 공모",
     "category": "contest_music",
@@ -55035,11 +54787,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111469",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261009002633_9c5622f1.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600&auto=format&fit=crop&q=80",
     "description": "제1회 KEA FOUNDATION 신진작가 공모 - KEA FOUNDATION 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55049,7 +54801,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5303372733303290178",
+    "id": "wevity-6751403218345840511",
     "boardType": "contests",
     "title": "4.16생명안전비엔날레 생명안전 그림그리기 대회",
     "category": "contest_music",
@@ -55066,11 +54818,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111462",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261005144806_a4a60d5a.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&auto=format&fit=crop&q=80",
     "description": "4.16생명안전비엔날레 생명안전 그림그리기 대회 - 4.16재단 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55080,7 +54832,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4908809410355309587",
+    "id": "wevity-4007486022086618865",
     "boardType": "contests",
     "title": "롯데몰 벨리타운 청량리 - AI 뮤직 공모전",
     "category": "contest_music",
@@ -55097,11 +54849,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111455",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261002212446_02f534a3.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&auto=format&fit=crop&q=80",
     "description": "롯데몰 벨리타운 청량리 - AI 뮤직 공모전 - 롯데백화점 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55111,7 +54863,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5321816116422328273",
+    "id": "wevity-7719343030660344752",
     "boardType": "contests",
     "title": "제 2회 롯데몰 동부산점 어린이 미술대회",
     "category": "contest_music",
@@ -55128,11 +54880,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111453",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261008003446_e60671bc.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&auto=format&fit=crop&q=80",
     "description": "제 2회 롯데몰 동부산점 어린이 미술대회 - 롯데몰 동부산점 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55142,7 +54894,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8054270609005868590",
+    "id": "wevity-3439405019487685259",
     "boardType": "contests",
     "title": "2026 효성과 함께하는 제4회 올해의 작가상 공모",
     "category": "contest_music",
@@ -55159,11 +54911,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111434",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261002144851_717fc272.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&auto=format&fit=crop&q=80",
     "description": "2026 효성과 함께하는 제4회 올해의 작가상 공모 - 서울문화재단 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55173,7 +54925,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4323064547893153645",
+    "id": "wevity-1710498076941108226",
     "boardType": "contests",
     "title": "2026 벨리곰 SPIN-OFF 디자인 공모전 (내용 및 일정 수정)",
     "category": "contest_music",
@@ -55190,11 +54942,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111432",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261007025148_7509408f.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&auto=format&fit=crop&q=80",
     "description": "2026 벨리곰 SPIN-OFF 디자인 공모전 (내용 및 일정 수정) - 롯데홈쇼핑 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55204,7 +54956,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3326150966275800278",
+    "id": "wevity-4725697550793646670",
     "boardType": "contests",
     "title": "제30회 우암문화제 우암전통예술경연대회",
     "category": "contest_music",
@@ -55221,11 +54973,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=26&gbn=view&gp=7&ix=111424",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261006201426_cf382d13.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1547891654-e66ed7ebb968?w=600&auto=format&fit=crop&q=80",
     "description": "제30회 우암문화제 우암전통예술경연대회 - 대전동구문화원 주최 전국 공모전 및 경진대회입니다. 분야 : 예체능/미술/음악",
     "tags": [
       "전국대회",
@@ -55235,7 +54987,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1420670110468122201",
+    "id": "wevity-7845137938870035620",
     "boardType": "contests",
     "title": "[전남대학교 창업중심대학사업단] 2026 지역사회 아이디어 문제해결 경진대회 참가자 모집",
     "category": "contest_general",
@@ -55252,11 +55004,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112592",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261126181348_ae5eb898.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&auto=format&fit=crop&q=80",
     "description": "[전남대학교 창업중심대학사업단] 2026 지역사회 아이디어 문제해결 경진대회 참가자 모집 - 전남대 창업중심대학사업 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55266,7 +55018,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4028983475403973183",
+    "id": "wevity-3104392427229240205",
     "boardType": "contests",
     "title": "2026 학생과 함께하는 충북교육(WITH STUDENTS) 학생 정책 아이디어 공모전",
     "category": "contest_general",
@@ -55283,11 +55035,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112570",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261129014908_770c9251.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=600&auto=format&fit=crop&q=80",
     "description": "2026 학생과 함께하는 충북교육(WITH STUDENTS) 학생 정책 아이디어 공모전 - 충청북도교육청 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55297,7 +55049,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5457841558553958205",
+    "id": "wevity-5277643743449808433",
     "boardType": "contests",
     "title": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전",
     "category": "contest_general",
@@ -55314,11 +55066,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112567",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261129003017_245b345f.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=600&auto=format&fit=crop&q=80",
     "description": "[울산항만공사] 울산항 해상 벙커링 솔루션 아이디어 공모전 - 울산항만공사 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55328,13 +55080,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3179111069715017194",
+    "id": "wevity-1942133308462930686",
     "boardType": "contests",
-    "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
-    "category": "contest_coding",
-    "categoryName": "AI·코딩·SW대회",
-    "badge": "💻 AI·코딩대회",
-    "organizer": "한국과학기술정보연구원 외",
+    "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "한전KPS",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "incheon",
@@ -55345,12 +55097,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112562",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261128235920_dc845a6e.jpg",
-    "description": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전 - 한국과학기술정보연구원 외 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112519",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
+    "description": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 - 한전KPS 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55359,9 +55111,9 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4407250875178944683",
+    "id": "wevity-6379401988485870678",
     "boardType": "contests",
-    "title": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전",
+    "title": "한전KPS 대국민 교육기부 프로그램 아이디어 공모",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
@@ -55376,12 +55128,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112519",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261125203810_de9f7ef9.jpg",
-    "description": "한전KPS AI 활용 전력설비 정비 및 안전지원 서비스 아이디어 공모전 - 한전KPS 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112517",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
+    "description": "한전KPS 대국민 교육기부 프로그램 아이디어 공모 - 한전KPS 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55390,9 +55142,9 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8097918321267987763",
+    "id": "wevity-7041129482861125151",
     "boardType": "contests",
-    "title": "한전KPS 대국민 교육기부 프로그램 아이디어 공모",
+    "title": "2026 한전KPS 국민안전제안 공모",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
@@ -55407,12 +55159,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112517",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261125201941_93245417.jpg",
-    "description": "한전KPS 대국민 교육기부 프로그램 아이디어 공모 - 한전KPS 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112516",
+    "imageUrl": "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&auto=format&fit=crop&q=80",
+    "description": "2026 한전KPS 국민안전제안 공모 - 한전KPS 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55421,13 +55173,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6379071218633648428",
+    "id": "wevity-4969463150523198166",
     "boardType": "contests",
-    "title": "2026 한전KPS 국민안전제안 공모",
+    "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "한전KPS",
+    "organizer": "포스텍 산업경영공학과",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "sejong",
@@ -55438,12 +55190,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112516",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261125201049_dbd42e68.jpg",
-    "description": "2026 한전KPS 국민안전제안 공모 - 한전KPS 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112493",
+    "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&auto=format&fit=crop&q=80",
+    "description": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전 - 포스텍 산업경영공학과 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55452,13 +55204,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3017575195882794415",
+    "id": "wevity-6697112773402602400",
     "boardType": "contests",
-    "title": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전",
+    "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "은평구시설관리공단",
+    "organizer": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "chungbuk",
@@ -55469,12 +55221,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112506",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261125190112_a432b03a.jpg",
-    "description": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전 - 은평구시설관리공단 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112488",
+    "imageUrl": "https://images.unsplash.com/photo-1560421683-6856ea585c78?w=600&auto=format&fit=crop&q=80",
+    "description": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전 - 주한유럽연합대표부 (EU 공공·문화외교 프로젝트) 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55483,13 +55235,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6668078913118569372",
+    "id": "wevity-7644823841636187034",
     "boardType": "contests",
-    "title": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "포스텍 산업경영공학과",
+    "title": "제3.5회 올해의 미술 수업 공모전",
+    "category": "contest_art",
+    "categoryName": "사생대회·미술공모",
+    "badge": "🎨 사생·미술공모",
+    "organizer": "(주)해냄에듀",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "chungnam",
@@ -55500,12 +55252,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112493",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261124204526_754f1b62.jpg",
-    "description": "2026 AI·데이터 기반 융복합 기업가정신 아이디어 공모전 - 포스텍 산업경영공학과 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112487",
+    "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&auto=format&fit=crop&q=80",
+    "description": "제3.5회 올해의 미술 수업 공모전 - (주)해냄에듀 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55514,13 +55266,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-671365509854547491",
+    "id": "wevity-2027475719142663481",
     "boardType": "contests",
-    "title": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전",
+    "title": "한국세라믹기술원 대국민 안전제안 공모전",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "주한유럽연합대표부 (EU 공공·문화외교 프로젝트)",
+    "organizer": "한국세라믹기술원",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "busan",
@@ -55531,12 +55283,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112488",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261124192456_d383ba57.jpg",
-    "description": "2026 슈만 챌린지: EU-한 파트너십 강화를 위한 정책 아이디어 공모전 - 주한유럽연합대표부 (EU 공공·문화외교 프로젝트) 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112451",
+    "imageUrl": "https://images.unsplash.com/photo-1460661419201-fd4cecdf8a8b?w=600&auto=format&fit=crop&q=80",
+    "description": "한국세라믹기술원 대국민 안전제안 공모전 - 한국세라믹기술원 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55545,13 +55297,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7968268637853248049",
+    "id": "wevity-5095064508220806736",
     "boardType": "contests",
-    "title": "제3.5회 올해의 미술 수업 공모전",
-    "category": "contest_art",
-    "categoryName": "사생대회·미술공모",
-    "badge": "🎨 사생·미술공모",
-    "organizer": "(주)해냄에듀",
+    "title": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전",
+    "category": "contest_stem",
+    "categoryName": "과학탐구·창의발명",
+    "badge": "💡 과학·창의발명",
+    "organizer": "과학기술정보통신부",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "daegu",
@@ -55562,12 +55314,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112487",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261120172614_33052976.jpg",
-    "description": "제3.5회 올해의 미술 수업 공모전 - (주)해냄에듀 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=1&ix=112449",
+    "imageUrl": "https://images.unsplash.com/photo-1560421683-6856ea585c78?w=600&auto=format&fit=crop&q=80",
+    "description": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전 - 과학기술정보통신부 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55576,13 +55328,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7759755557036822438",
+    "id": "wevity-6635430293756146181",
     "boardType": "contests",
-    "title": "한국세라믹기술원 대국민 안전제안 공모전",
+    "title": "제 3회 스마트그리드 아이디어 공모전",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "한국세라믹기술원",
+    "organizer": "한국스마트그리드협회",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "ulsan",
@@ -55593,12 +55345,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112451",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261120191942_9cab4b48.jpg",
-    "description": "한국세라믹기술원 대국민 안전제안 공모전 - 한국세라믹기술원 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112445",
+    "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&auto=format&fit=crop&q=80",
+    "description": "제 3회 스마트그리드 아이디어 공모전 - 한국스마트그리드협회 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55607,13 +55359,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6402228629079751431",
+    "id": "wevity-5203943439707238741",
     "boardType": "contests",
-    "title": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전",
-    "category": "contest_stem",
-    "categoryName": "과학탐구·창의발명",
-    "badge": "💡 과학·창의발명",
-    "organizer": "과학기술정보통신부",
+    "title": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "한국어촌어항공단",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gyeongnam",
@@ -55624,12 +55376,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112449",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261120175120_507fbba6.jpg",
-    "description": "제1회 통합데이터플랫폼(원-윈도우) 활용 아이디어 공모전 - 과학기술정보통신부 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112433",
+    "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&auto=format&fit=crop&q=80",
+    "description": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전 - 한국어촌어항공단 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
@@ -55638,69 +55390,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3622931174830674446",
-    "boardType": "contests",
-    "title": "제 3회 스마트그리드 아이디어 공모전",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "한국스마트그리드협회",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gyeongbuk",
-    "regionName": "경상북도",
-    "location": "경상북도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112445",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261119210535_b2ce9759.jpg",
-    "description": "제 3회 스마트그리드 아이디어 공모전 - 한국스마트그리드협회 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "기획",
-      "경상북도"
-    ]
-  },
-  {
-    "id": "wevity-3182370612204818199",
-    "boardType": "contests",
-    "title": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "한국어촌어항공단",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gwangju",
-    "regionName": "광주광역시",
-    "location": "광주광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112433",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261119155017_7351580b.jpg",
-    "description": "한국어촌어항공단 2026년 FiPA 3S 아이디어 공모전 - 한국어촌어항공단 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "기획",
-      "광주광역시"
-    ]
-  },
-  {
-    "id": "wevity-3889542575567518153",
+    "id": "wevity-6350008081786466715",
     "boardType": "contests",
     "title": "2027년 울산광역시 중구 고향사랑기부제 고향사랑기금 사업 아이디어 공모",
     "category": "contest_general",
@@ -55717,11 +55407,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112407",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261118194720_864cb7df.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?w=600&auto=format&fit=crop&q=80",
     "description": "2027년 울산광역시 중구 고향사랑기부제 고향사랑기금 사업 아이디어 공모 - 울산광역시 중구 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55731,7 +55421,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-979581630560504772",
+    "id": "wevity-7851403794979135318",
     "boardType": "contests",
     "title": "2026 힐링충남 관광 정책 아이디어 공모전",
     "category": "contest_general",
@@ -55748,11 +55438,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112387",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261116164809_d177f0d6.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=600&auto=format&fit=crop&q=80",
     "description": "2026 힐링충남 관광 정책 아이디어 공모전 - 충청남도 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55762,7 +55452,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9044910316013818416",
+    "id": "wevity-2715860959235384219",
     "boardType": "contests",
     "title": "2026년 산림복지 국민제안 공모전",
     "category": "contest_general",
@@ -55771,29 +55461,29 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "organizer": "한국산림복지진흥원",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "jeonbuk",
-    "regionName": "전북특별자치도",
-    "location": "전북특별자치도 및 전국 온라인 접수",
+    "region": "gyeongbuk",
+    "regionName": "경상북도",
+    "location": "경상북도 및 전국 온라인 접수",
     "startDate": "2026-10-15",
     "endDate": "2026-12-15",
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112363",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261114005718_23cf1284.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1567427017947-545c5f8d16ad?w=600&auto=format&fit=crop&q=80",
     "description": "2026년 산림복지 국민제안 공모전 - 한국산림복지진흥원 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
       "기획",
-      "전북특별자치도"
+      "경상북도"
     ]
   },
   {
-    "id": "wevity-1698032712497782560",
+    "id": "wevity-4023052430258466954",
     "boardType": "contests",
     "title": "2026년 지속가능한 기본소득 추진을 위한 제안 아이디어 공모",
     "category": "contest_general",
@@ -55810,11 +55500,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112326",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261118100229_297bb4f1.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600&auto=format&fit=crop&q=80",
     "description": "2026년 지속가능한 기본소득 추진을 위한 제안 아이디어 공모 - 철원군 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55824,7 +55514,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5582152093396716072",
+    "id": "wevity-5718427709191169717",
     "boardType": "contests",
     "title": "부천도시공사 2026 ESG 아이디어 공모전",
     "category": "contest_general",
@@ -55841,11 +55531,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112308",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261116204631_5855229d.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600&auto=format&fit=crop&q=80",
     "description": "부천도시공사 2026 ESG 아이디어 공모전 - 부천도시공사 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -55855,7 +55545,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-533812311018683186",
+    "id": "wevity-2461390111321206093",
     "boardType": "contests",
     "title": "제1회 하나증권 청년 금융 아이디어 공모전",
     "category": "contest_general",
@@ -55864,60 +55554,29 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "organizer": "하나증권",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "jeonnam",
-    "regionName": "전라남도",
-    "location": "전라남도 및 전국 온라인 접수",
+    "region": "gwangju",
+    "regionName": "광주광역시",
+    "location": "광주광역시 및 전국 온라인 접수",
     "startDate": "2026-10-15",
     "endDate": "2026-12-15",
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112195",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261110052804_5229e468.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=600&auto=format&fit=crop&q=80",
     "description": "제1회 하나증권 청년 금융 아이디어 공모전 - 하나증권 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
       "기획",
-      "전라남도"
+      "광주광역시"
     ]
   },
   {
-    "id": "wevity-4145480385410622948",
-    "boardType": "contests",
-    "title": "대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "대전교통공사",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "daejeon",
-    "regionName": "대전광역시",
-    "location": "대전광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112147",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261106190640_6945503f.jpg",
-    "description": "대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전 - 대전교통공사 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "기획",
-      "대전광역시"
-    ]
-  },
-  {
-    "id": "wevity-2287533461281771864",
+    "id": "wevity-4110559970990626792",
     "boardType": "contests",
     "title": "제2회 Nitto Open Innovation Challenge",
     "category": "contest_general",
@@ -55926,60 +55585,29 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "organizer": "Nitto",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "jeju",
-    "regionName": "제주특별자치도",
-    "location": "제주특별자치도 및 전국 온라인 접수",
+    "region": "jeonbuk",
+    "regionName": "전북특별자치도",
+    "location": "전북특별자치도 및 전국 온라인 접수",
     "startDate": "2026-10-15",
     "endDate": "2026-12-15",
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112082",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261102160707_9a912943.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1560421683-6856ea585c78?w=600&auto=format&fit=crop&q=80",
     "description": "제2회 Nitto Open Innovation Challenge - Nitto 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
       "공모전",
       "기획",
-      "제주특별자치도"
+      "전북특별자치도"
     ]
   },
   {
-    "id": "wevity-8236423414701434250",
-    "boardType": "contests",
-    "title": "제6회 인천공항 여행 공모전 (내가 만드는 한국여행)",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "인천국제공항공사",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "incheon",
-    "regionName": "인천광역시",
-    "location": "인천광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=111863",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261027224950_8d3adf4a.jpg",
-    "description": "제6회 인천공항 여행 공모전 (내가 만드는 한국여행) - 인천국제공항공사 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "기획",
-      "인천광역시"
-    ]
-  },
-  {
-    "id": "wevity-7648676338149291740",
+    "id": "wevity-4574945811383297168",
     "boardType": "contests",
     "title": "상주시 대표축제 대국민 아이디어 공모전",
     "category": "contest_general",
@@ -55996,11 +55624,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=110750",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260907223536_1c2c9eb0.jpg",
+    "imageUrl": "https://images.unsplash.com/photo-1532094349884-543bc11b234d?w=600&auto=format&fit=crop&q=80",
     "description": "상주시 대표축제 대국민 아이디어 공모전 - 상주시 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
       "전국대회",
@@ -56010,7 +55638,69 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1364311278502005575",
+    "id": "wevity-3312038304472089807",
+    "boardType": "contests",
+    "title": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전",
+    "category": "contest_coding",
+    "categoryName": "AI·코딩·SW대회",
+    "badge": "💻 AI·코딩대회",
+    "organizer": "한국과학기술정보연구원 외",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "jeonnam",
+    "regionName": "전라남도",
+    "location": "전라남도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112562",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261128235920_dc845a6e.jpg",
+    "description": "2026년 제2회 충청권 SW중심대학 인공지능 활용 아이디어 공모전 - 한국과학기술정보연구원 외 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "기획",
+      "전라남도"
+    ]
+  },
+  {
+    "id": "wevity-1408258557533955397",
+    "boardType": "contests",
+    "title": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "은평구시설관리공단",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "jeju",
+    "regionName": "제주특별자치도",
+    "location": "제주특별자치도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112506",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261125190112_a432b03a.jpg",
+    "description": "은평구시설관리공단 2026년 고객 혁신 아이디어 공모전 - 은평구시설관리공단 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "기획",
+      "제주특별자치도"
+    ]
+  },
+  {
+    "id": "wevity-6216758242241176635",
     "boardType": "contests",
     "title": "2026년 홍성군 제안 아이디어 공모전",
     "category": "contest_general",
@@ -56027,7 +55717,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112469",
@@ -56041,7 +55731,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1622183904555942404",
+    "id": "wevity-8172847235775545149",
     "boardType": "contests",
     "title": "2026년 수목원·정원분야 제도개선 아이디어 공모",
     "category": "contest_general",
@@ -56058,10 +55748,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112452",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112452",
     "imageUrl": "https://www.wevity.com/upload/contest/20261120193243_339a0818.jpg",
     "description": "2026년 수목원·정원분야 제도개선 아이디어 공모 - 산림청 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
@@ -56072,7 +55762,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-888267817881870924",
+    "id": "wevity-4043490466583245564",
     "boardType": "contests",
     "title": "[한남대학교 창업지원단] 2026년 지역문제 해결 아이디어 경진대회",
     "category": "contest_general",
@@ -56089,10 +55779,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112400",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=2&ix=112400",
     "imageUrl": "https://www.wevity.com/upload/contest/20261118163749_81ee2cce.jpg",
     "description": "[한남대학교 창업지원단] 2026년 지역문제 해결 아이디어 경진대회 - 한남대학교 창업지원단 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
@@ -56103,7 +55793,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2123775209841228960",
+    "id": "wevity-4411422877960578303",
     "boardType": "contests",
     "title": "2026 충북지역 상권 혁신 경진대회",
     "category": "contest_general",
@@ -56120,7 +55810,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112373",
@@ -56134,7 +55824,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9034150842943812780",
+    "id": "wevity-3888504815093467897",
     "boardType": "contests",
     "title": "국민의 상상 KPS의 실천 대국민 아이디어 공모전",
     "category": "contest_general",
@@ -56151,7 +55841,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112340",
@@ -56165,7 +55855,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-403172289999466700",
+    "id": "wevity-83983091809138690",
     "boardType": "contests",
     "title": "2026년 ESG경영·경영혁신 시민 아이디어 공모전",
     "category": "contest_general",
@@ -56182,7 +55872,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112337",
@@ -56196,7 +55886,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2175594809586488453",
+    "id": "wevity-3737283564171765972",
     "boardType": "contests",
     "title": "포항시 지역사회 문제 해결을 위한 AI 솔루션 아이디어 경진대회",
     "category": "contest_general",
@@ -56213,7 +55903,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112316",
@@ -56227,7 +55917,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-847492541801589986",
+    "id": "wevity-7380054942032820538",
     "boardType": "contests",
     "title": "전남광주통합특별시의회 정책아이디어 공모전",
     "category": "contest_general",
@@ -56244,7 +55934,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112270",
@@ -56258,7 +55948,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4572499904093982320",
+    "id": "wevity-8422487184712600644",
     "boardType": "contests",
     "title": "2040 여수혁신제안 공모전",
     "category": "contest_general",
@@ -56275,7 +55965,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112250",
@@ -56289,7 +55979,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1297443468023354397",
+    "id": "wevity-2634746849440308590",
     "boardType": "contests",
     "title": "2026년 제2회 구리시 정책제안 공모전",
     "category": "contest_general",
@@ -56306,7 +55996,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112220",
@@ -56320,7 +56010,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5595719747175150708",
+    "id": "wevity-6917346252707893888",
     "boardType": "contests",
     "title": "[포천도시공사] 2026년 저출생·인구감소 대응 아이디어 공모전",
     "category": "contest_general",
@@ -56337,7 +56027,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112217",
@@ -56351,7 +56041,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1887136690402733652",
+    "id": "wevity-3020302723014899179",
     "boardType": "contests",
     "title": "LG 어나더 캠퍼스 아이디어 콘테스트",
     "category": "contest_general",
@@ -56368,7 +56058,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112206",
@@ -56382,7 +56072,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7018649520049364976",
+    "id": "wevity-7889893205041780375",
     "boardType": "contests",
     "title": "2026년 K-Petro 대국민 혁신 아이디어 공모전",
     "category": "contest_general",
@@ -56399,7 +56089,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112194",
@@ -56413,7 +56103,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7589627795930282589",
+    "id": "wevity-6281657902059665281",
     "boardType": "contests",
     "title": "2026년 경상북도 도민 대상 규제개선 공모전",
     "category": "contest_general",
@@ -56430,7 +56120,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112193",
@@ -56444,7 +56134,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5245189691808116932",
+    "id": "wevity-3955054302595760513",
     "boardType": "contests",
     "title": "2026 청년의 시간(성남 청년 참여 예산제) 참가팀 모집",
     "category": "contest_general",
@@ -56461,7 +56151,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112181",
@@ -56475,7 +56165,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-564704401290813803",
+    "id": "wevity-5910907837709188194",
+    "boardType": "contests",
+    "title": "대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "대전교통공사",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "daejeon",
+    "regionName": "대전광역시",
+    "location": "대전광역시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112147",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261106190640_6945503f.jpg",
+    "description": "대전지역 대학생과 함께하는 시민체감 교통 아이디어 공모전 - 대전교통공사 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "기획",
+      "대전광역시"
+    ]
+  },
+  {
+    "id": "wevity-7662424406207874002",
     "boardType": "contests",
     "title": "[강원특별자치도] 2026년 톡톡 Idea 공모전",
     "category": "contest_general",
@@ -56492,7 +56213,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112084",
@@ -56506,7 +56227,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6616467387256513278",
+    "id": "wevity-2204044253161977279",
     "boardType": "contests",
     "title": "국회 미래세대 미래의제 공모전",
     "category": "contest_general",
@@ -56523,10 +56244,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=112078",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=3&ix=112078",
     "imageUrl": "https://www.wevity.com/upload/contest/20261104215013_8c58d64b.jpg",
     "description": "국회 미래세대 미래의제 공모전 - 국회미래연구원 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
@@ -56537,7 +56258,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7369735630164615892",
+    "id": "wevity-6897437330764318380",
     "boardType": "contests",
     "title": "[한국산업기술기획평가원] 2026 KEIT 대국민 혁신 아이디어 공모전",
     "category": "contest_general",
@@ -56554,7 +56275,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=112076",
@@ -56568,7 +56289,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-583284227066928379",
+    "id": "wevity-6775863745112938083",
     "boardType": "contests",
     "title": "제1회 메치니코프 신제품 공모전",
     "category": "contest_general",
@@ -56585,7 +56306,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=112072",
@@ -56599,7 +56320,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7521880171752269059",
+    "id": "wevity-7290376304029878368",
     "boardType": "contests",
     "title": "제1회 홍제천 상상더하기 공모전",
     "category": "contest_general",
@@ -56616,7 +56337,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=112055",
@@ -56630,7 +56351,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7618544698972746506",
+    "id": "wevity-2431994132781884513",
     "boardType": "contests",
     "title": "2026 스마트시티(지식서비스산업) 아이디어 경진대회",
     "category": "contest_general",
@@ -56647,7 +56368,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=112054",
@@ -56661,7 +56382,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2766878880356388676",
+    "id": "wevity-6699917416765561547",
     "boardType": "contests",
     "title": "2026년 대국민 재정교육 아이디어 공모전",
     "category": "contest_general",
@@ -56678,7 +56399,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=112031",
@@ -56692,7 +56413,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3151662463813844325",
+    "id": "wevity-73249257645095427",
     "boardType": "contests",
     "title": "2026 AI 활용 전국 대학생 창업 해커톤 참가자 모집",
     "category": "contest_coding",
@@ -56709,7 +56430,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111965",
@@ -56723,7 +56444,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-351391494637044259",
+    "id": "wevity-8030658278765165523",
     "boardType": "contests",
     "title": "2026 해양 창업아이디어 공모전 Spark-up 1876",
     "category": "contest_general",
@@ -56740,7 +56461,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111964",
@@ -56754,7 +56475,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8822204192937023215",
+    "id": "wevity-6715387540794320898",
     "boardType": "contests",
     "title": "[완도군] 2026년 지방소멸 대응 아이디어 공모전",
     "category": "contest_general",
@@ -56771,7 +56492,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111935",
@@ -56785,7 +56506,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3181752573792663492",
+    "id": "wevity-2864784455139064443",
     "boardType": "contests",
     "title": "국가무형유산 상설공연 창작 콘텐츠 개발을 위한 대국민 아이디어 발굴대회",
     "category": "contest_coding",
@@ -56802,7 +56523,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111934",
@@ -56816,7 +56537,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5233963259809505459",
+    "id": "wevity-2048955517303374789",
     "boardType": "contests",
     "title": "2026 부여 솔버톤 - 지역문제해결 아이디어 발굴 참가자 모집",
     "category": "contest_general",
@@ -56833,7 +56554,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111933",
@@ -56847,7 +56568,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6510297483424132596",
+    "id": "wevity-2278907231020677719",
     "boardType": "contests",
     "title": "2026년 한국전력기술 미래사업 과제 발굴을 위한 혁신 아이디어 공모전",
     "category": "contest_general",
@@ -56864,7 +56585,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111932",
@@ -56878,7 +56599,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-922970882155880033",
+    "id": "wevity-2169035867878163407",
     "boardType": "contests",
     "title": "국가생명윤리정책원 2026년 ESG 대국민 아이디어 공모전",
     "category": "contest_general",
@@ -56895,7 +56616,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111905",
@@ -56909,7 +56630,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7067787350287385882",
+    "id": "wevity-6416838693367756685",
     "boardType": "contests",
     "title": "제1회 배경데이터 활용 콘텐츠개발 아이디어 공모전",
     "category": "contest_coding",
@@ -56926,7 +56647,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111885",
@@ -56940,7 +56661,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-342875042269169775",
+    "id": "wevity-1474510481453496749",
     "boardType": "contests",
     "title": "2026년 서울중구시설관리공단 ESG혁신 아이디어 공모전",
     "category": "contest_general",
@@ -56957,10 +56678,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111877",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=4&ix=111877",
     "imageUrl": "https://www.wevity.com/upload/contest/20261028003845_9385228b.jpg",
     "description": "2026년 서울중구시설관리공단 ESG혁신 아이디어 공모전 - 서울중구시설관리공단 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
     "tags": [
@@ -56971,7 +56692,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-321893112756417075",
+    "id": "wevity-8863186938457741945",
     "boardType": "contests",
     "title": "현대모비스 창립 50주년 굿즈 아이디어 공모전",
     "category": "contest_general",
@@ -56988,7 +56709,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111865",
@@ -57002,7 +56723,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5485492298692017342",
+    "id": "wevity-5809754505824423765",
+    "boardType": "contests",
+    "title": "제6회 인천공항 여행 공모전 (내가 만드는 한국여행)",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "인천국제공항공사",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "incheon",
+    "regionName": "인천광역시",
+    "location": "인천광역시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111863",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261027224950_8d3adf4a.jpg",
+    "description": "제6회 인천공항 여행 공모전 (내가 만드는 한국여행) - 인천국제공항공사 주최 전국 공모전 및 경진대회입니다. 분야 : 기획/아이디어",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "기획",
+      "인천광역시"
+    ]
+  },
+  {
+    "id": "wevity-1409437699664887650",
     "boardType": "contests",
     "title": "2026년 체육관련 규제개선 대국민 아이디어 공모전",
     "category": "contest_general",
@@ -57019,7 +56771,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111861",
@@ -57033,7 +56785,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-38260167539629912",
+    "id": "wevity-1000233160995648244",
     "boardType": "contests",
     "title": "[해양수산과학기술진흥원] 2026년도 KIMST ESG경영·혁신 아이디어 공모전",
     "category": "contest_stem",
@@ -57050,7 +56802,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111855",
@@ -57064,7 +56816,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5665436015177457036",
+    "id": "wevity-661196872270221760",
     "boardType": "contests",
     "title": "2026 사회보장 데이터를 활용한 AI 혁신 아이디어 경진대회",
     "category": "contest_general",
@@ -57081,7 +56833,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111847",
@@ -57095,7 +56847,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3066150308958358786",
+    "id": "wevity-1554595279178021509",
     "boardType": "contests",
     "title": "텐퍼센트커피 커스텀 레시피 콘테스트",
     "category": "contest_general",
@@ -57112,7 +56864,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111844",
@@ -57126,7 +56878,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4957039688626860284",
+    "id": "wevity-315294822367194912",
     "boardType": "contests",
     "title": "2026 NIA 탄소중립 혁신 아이디어 공모전",
     "category": "contest_general",
@@ -57143,7 +56895,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111841",
@@ -57157,7 +56909,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-970557765140608840",
+    "id": "wevity-1983691613614397296",
     "boardType": "contests",
     "title": "2026 경북 로컬 관광자원 혁신 콘텐츠 공모전",
     "category": "contest_general",
@@ -57174,7 +56926,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111839",
@@ -57188,7 +56940,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7004942965899983069",
+    "id": "wevity-2971801724165505563",
     "boardType": "contests",
     "title": "보령시 웰니스 정책 제안 공모전",
     "category": "contest_general",
@@ -57205,7 +56957,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111805",
@@ -57219,7 +56971,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7789192417643043731",
+    "id": "wevity-2595381429964264778",
     "boardType": "contests",
     "title": "[노사발전재단] 취약노동자 지원 네트워크 이름짓기 공모전",
     "category": "contest_general",
@@ -57236,7 +56988,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111798",
@@ -57250,7 +57002,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2416624612294010142",
+    "id": "wevity-6343282738182448500",
     "boardType": "contests",
     "title": "[강릉시] 시민의 생각으로 여는 민선9기 강릉 2026년 시민 아이디어 공모전",
     "category": "contest_general",
@@ -57267,7 +57019,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111788",
@@ -57281,7 +57033,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4709637960316348651",
+    "id": "wevity-146882961179651057",
     "boardType": "contests",
     "title": "2026 세종 청년의 내일 일자리 아이디어 공모전",
     "category": "contest_general",
@@ -57298,7 +57050,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111777",
@@ -57312,7 +57064,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7421215524036278900",
+    "id": "wevity-2428070039254524945",
     "boardType": "contests",
     "title": "2026년 한국정책분석평가학회 대학생 정책아이디어공모전",
     "category": "contest_general",
@@ -57329,7 +57081,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111756",
@@ -57343,7 +57095,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6687038527232981125",
+    "id": "wevity-6531331521683081832",
     "boardType": "contests",
     "title": "초량천~산복도로 스토리텔링 공모전",
     "category": "contest_general",
@@ -57360,7 +57112,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=5&ix=111755",
@@ -57374,7 +57126,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1223849386964726114",
+    "id": "wevity-2492463153312070934",
     "boardType": "contests",
     "title": "[한국주택금융공사] 2026년도 HF 대국민 혁신 아이디어 공모전",
     "category": "contest_general",
@@ -57391,7 +57143,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111712",
@@ -57405,7 +57157,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7842671323484016456",
+    "id": "wevity-1874071281982200703",
     "boardType": "contests",
     "title": "2026 부산관광 아이디어 공모전",
     "category": "contest_general",
@@ -57422,7 +57174,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111709",
@@ -57436,7 +57188,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9193509210471499701",
+    "id": "wevity-6196300975087797331",
     "boardType": "contests",
     "title": "2026 종로구 아이디어 공모전",
     "category": "contest_general",
@@ -57453,7 +57205,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111701",
@@ -57467,7 +57219,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4502489281416638026",
+    "id": "wevity-3629372655144181081",
     "boardType": "contests",
     "title": "2026년 함안지방공사 ESG·혁신 경영 아이디어 공모전",
     "category": "contest_general",
@@ -57484,7 +57236,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111698",
@@ -57498,7 +57250,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1896653042602593776",
+    "id": "wevity-1315025089942904096",
     "boardType": "contests",
     "title": "천안 관광코스 공모전",
     "category": "contest_general",
@@ -57515,7 +57267,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111695",
@@ -57529,7 +57281,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3125284342187266523",
+    "id": "wevity-4561230530839481126",
     "boardType": "contests",
     "title": "2026년 한국산림복지진흥원 지식재산 아이디어 경진대회",
     "category": "contest_general",
@@ -57546,7 +57298,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111675",
@@ -57560,7 +57312,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2935786803454597432",
+    "id": "wevity-8844696049776480436",
     "boardType": "contests",
     "title": "2026년 안산시 시민 아이디어 공모전",
     "category": "contest_general",
@@ -57577,7 +57329,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111673",
@@ -57591,7 +57343,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2477522318936498245",
+    "id": "wevity-8682485993232508508",
     "boardType": "contests",
     "title": "2026년 영도구 정책제안 공모전",
     "category": "contest_general",
@@ -57608,7 +57360,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111668",
@@ -57622,7 +57374,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8531302441800747252",
+    "id": "wevity-1208636035806839421",
     "boardType": "contests",
     "title": "[국토안전관리원] 위험현장 사고조사를 위한 첨단기술 활용 아이디어 공모전",
     "category": "contest_general",
@@ -57639,7 +57391,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111667",
@@ -57653,7 +57405,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7230584578233334555",
+    "id": "wevity-4503854153889618454",
     "boardType": "contests",
     "title": "[한국도로공사] AI 활용 아이디어 공모전",
     "category": "contest_general",
@@ -57670,7 +57422,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111666",
@@ -57684,7 +57436,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-356823412754688085",
+    "id": "wevity-6676795950015272920",
     "boardType": "contests",
     "title": "2026년 함께학교 정책제안 공모전",
     "category": "contest_general",
@@ -57701,7 +57453,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111652",
@@ -57715,7 +57467,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2515798995098303584",
+    "id": "wevity-4046455208218855902",
     "boardType": "contests",
     "title": "도민과 함께 만드는 경남교육 비전 공모전",
     "category": "contest_general",
@@ -57732,7 +57484,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111641",
@@ -57746,7 +57498,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8641648536244350588",
+    "id": "wevity-1700476951573779796",
     "boardType": "contests",
     "title": "2026년 청년정책 공모전",
     "category": "contest_general",
@@ -57763,7 +57515,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=6&ix=111640",
@@ -57777,7 +57529,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5370711069553445175",
+    "id": "wevity-7663043276833506602",
     "boardType": "contests",
     "title": "2026 양천구 아이디어 공모전",
     "category": "contest_general",
@@ -57794,7 +57546,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111634",
@@ -57808,7 +57560,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2351803562951736061",
+    "id": "wevity-4058182663974162396",
     "boardType": "contests",
     "title": "한미일 미래협력 아이디어 챌린지 공모전",
     "category": "contest_general",
@@ -57825,7 +57577,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111624",
@@ -57839,7 +57591,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7842165454272949272",
+    "id": "wevity-983158779251235739",
     "boardType": "contests",
     "title": "2027년도 새만금 정책연구과제 아이디어 공모",
     "category": "contest_coding",
@@ -57856,7 +57608,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111620",
@@ -57870,7 +57622,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-269342298161488178",
+    "id": "wevity-356538956626036016",
     "boardType": "contests",
     "title": "2026 충남 로컬메이드 제품개발 공모전",
     "category": "contest_coding",
@@ -57887,7 +57639,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111614",
@@ -57901,7 +57653,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9132000446033246605",
+    "id": "wevity-1503864830828358244",
     "boardType": "contests",
     "title": "[건강보험심사평가원] 우리 동네 병원과 가까워지는 한마디 슬로건 공모전",
     "category": "contest_general",
@@ -57918,7 +57670,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111612",
@@ -57932,7 +57684,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5644022196848471562",
+    "id": "wevity-3065340591514792598",
     "boardType": "contests",
     "title": "[의성군] AI활용 서비스 개선 공모제안 경진대회",
     "category": "contest_general",
@@ -57949,7 +57701,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111611",
@@ -57963,7 +57715,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8480748344399220416",
+    "id": "wevity-2270877392025578853",
     "boardType": "contests",
     "title": "2026년 신규 MICE 행사 아이디어 공모전",
     "category": "contest_general",
@@ -57980,7 +57732,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111597",
@@ -57994,7 +57746,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4441316377405916920",
+    "id": "wevity-4543776206435360687",
     "boardType": "contests",
     "title": "서울특별시 행정서식, 뚝딱뚝딱! 개선 아이디어 공모전",
     "category": "contest_general",
@@ -58011,7 +57763,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111574",
@@ -58025,7 +57777,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2131448957957859568",
+    "id": "wevity-6258599714627317222",
     "boardType": "contests",
     "title": "[대전광역시 사회혁신센터] 시민생활·관계 개선 아이디어 공모전",
     "category": "contest_general",
@@ -58042,7 +57794,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111573",
@@ -58056,7 +57808,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6714900283836715343",
+    "id": "wevity-1890617633426596108",
     "boardType": "contests",
     "title": "2026 초·중·고 AI 디지털콘텐츠 경진대회",
     "category": "contest_general",
@@ -58073,7 +57825,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111550",
@@ -58087,7 +57839,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7802926888912298221",
+    "id": "wevity-7921528691876688244",
     "boardType": "contests",
     "title": "2026 글로컬 부산관광 트래블톤 공모전",
     "category": "contest_general",
@@ -58104,7 +57856,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111518",
@@ -58118,7 +57870,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2955629645791405943",
+    "id": "wevity-2615111825346694079",
     "boardType": "contests",
     "title": "2026년 2차 외국발 허위정보 대응 대학생 아이디어 공모전",
     "category": "contest_stem",
@@ -58135,7 +57887,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111506",
@@ -58149,7 +57901,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7596999994551694049",
+    "id": "wevity-7991313544083867002",
     "boardType": "contests",
     "title": "2026년 경산시 시정발전 아이디어 공모전",
     "category": "contest_general",
@@ -58166,7 +57918,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111499",
@@ -58180,7 +57932,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7503169636743040203",
+    "id": "wevity-5244532952856592461",
     "boardType": "contests",
     "title": "2026 충남이라 누리는 정책체험·생활수기 공모전",
     "category": "contest_general",
@@ -58197,7 +57949,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111491",
@@ -58211,7 +57963,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3828373814456353340",
+    "id": "wevity-3992703123516072815",
     "boardType": "contests",
     "title": "[한국장애인고용공단] 2026 KEAD 기업 규제개선 아이디어 공모전",
     "category": "contest_general",
@@ -58228,7 +57980,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=1&gbn=view&gp=7&ix=111484",
@@ -58242,7 +57994,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2318325606986728595",
+    "id": "wevity-4261765987575856209",
     "boardType": "contests",
     "title": "2027 서울국제정원박람회 작가정원 국제공모",
     "category": "contest_general",
@@ -58259,7 +58011,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=112219",
@@ -58273,7 +58025,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1098471628476069587",
+    "id": "wevity-8494304281450342192",
     "boardType": "contests",
     "title": "2026 제43회 골든스케일디자인어워드",
     "category": "contest_art",
@@ -58290,7 +58042,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111166",
@@ -58304,7 +58056,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2488055009511066424",
+    "id": "wevity-7192108486243829953",
     "boardType": "contests",
     "title": "2026 (다시, 다리다) 유휴공간 활성화 아이디어 공모전",
     "category": "contest_general",
@@ -58321,7 +58073,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111976",
@@ -58335,7 +58087,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4771810739033150955",
+    "id": "wevity-5312989220228717705",
     "boardType": "contests",
     "title": "양천구 건축공간디자인상 공모",
     "category": "contest_art",
@@ -58352,7 +58104,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111887",
@@ -58366,7 +58118,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5515596091985474345",
+    "id": "wevity-8927602021479422961",
     "boardType": "contests",
     "title": "제5회 LH가든(수원당수) 주민참여정원 아이디어공모",
     "category": "contest_general",
@@ -58383,7 +58135,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111853",
@@ -58397,7 +58149,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6468616530641315042",
+    "id": "wevity-2516877582292457108",
     "boardType": "contests",
     "title": "제5회 LH가든(수원당수) 학생참여정원 아이디어공모",
     "category": "contest_general",
@@ -58414,7 +58166,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111851",
@@ -58428,7 +58180,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6717597789638657732",
+    "id": "wevity-3356469225928836513",
     "boardType": "contests",
     "title": "용산국제업무지구 AI 스마트도시 아이디어 공모",
     "category": "contest_general",
@@ -58445,7 +58197,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111726",
@@ -58459,7 +58211,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2363657699740078248",
+    "id": "wevity-3544450518996088844",
     "boardType": "contests",
     "title": "제21회 2026년 한국공간디자인 전국공모전",
     "category": "contest_art",
@@ -58476,7 +58228,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111703",
@@ -58490,7 +58242,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5206726841146786665",
+    "id": "wevity-2011926450095131409",
     "boardType": "contests",
     "title": "2026년 도시정책 시민계획단 및 청소년계획단 모집",
     "category": "contest_general",
@@ -58507,7 +58259,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111464",
@@ -58521,7 +58273,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2607886060480182749",
+    "id": "wevity-3737404636021075465",
     "boardType": "contests",
     "title": "2026 시민참여 건축콘텐츠 전 사진, 영상 공모전",
     "category": "contest_general",
@@ -58538,7 +58290,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111443",
@@ -58552,7 +58304,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5689388746538103834",
+    "id": "wevity-6890966251405367796",
     "boardType": "contests",
     "title": "2026 제주국제건축문화제 건축문화대상 건축사진 공모전",
     "category": "contest_general",
@@ -58569,7 +58321,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=111360",
@@ -58583,7 +58335,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-979827335892334844",
+    "id": "wevity-7671556896474345064",
     "boardType": "contests",
     "title": "2026년 제24회 김해 건축대상제 작품공모",
     "category": "contest_general",
@@ -58600,7 +58352,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=1&ix=110968",
@@ -58614,7 +58366,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4306047411696309114",
+    "id": "wevity-7182865299136604002",
     "boardType": "contests",
     "title": "혹한기(겨울철) 현장근로자 안전사고 예방에 대한 슬로건 공모전",
     "category": "contest_general",
@@ -58631,7 +58383,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110936",
@@ -58645,7 +58397,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5554834975535578876",
+    "id": "wevity-6915206034005320362",
     "boardType": "contests",
     "title": "제2회 양평군 건축문화상",
     "category": "contest_general",
@@ -58662,7 +58414,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110839",
@@ -58676,7 +58428,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4041451238020076001",
+    "id": "wevity-9196793056903839905",
     "boardType": "contests",
     "title": "2026년 고양시 좋은 간판 공모전",
     "category": "contest_general",
@@ -58693,7 +58445,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110838",
@@ -58707,7 +58459,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1660699313841059455",
+    "id": "wevity-8353986905795413290",
     "boardType": "contests",
     "title": "NEXT SPACE DESIGN AWARD 2026",
     "category": "contest_general",
@@ -58724,7 +58476,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110815",
@@ -58738,7 +58490,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4664034240918335879",
+    "id": "wevity-6872867161714189978",
     "boardType": "contests",
     "title": "제2회 직스캐드 AX 경진대회 - 설계 및 영상 공모전 (건축, 인테리어, 제조, 영상, CAD)",
     "category": "contest_general",
@@ -58755,7 +58507,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110589",
@@ -58769,7 +58521,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2258236806606343530",
+    "id": "wevity-671293961268103285",
     "boardType": "contests",
     "title": "2026년 제2회 건축 동아리(개인) 공모전",
     "category": "contest_general",
@@ -58786,7 +58538,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110513",
@@ -58800,7 +58552,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8894404281727596178",
+    "id": "wevity-7820687326188050995",
     "boardType": "contests",
     "title": "2026 에어-비트 시티 건축디자인 공모전",
     "category": "contest_art",
@@ -58817,7 +58569,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110383",
@@ -58831,7 +58583,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6224017289418208527",
+    "id": "wevity-6376423769867991472",
     "boardType": "contests",
     "title": "2026 LOWCA 건축 아이디어 공모전",
     "category": "contest_general",
@@ -58848,7 +58600,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110341",
@@ -58862,7 +58614,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2205581165401582348",
+    "id": "wevity-1101291562463822943",
     "boardType": "contests",
     "title": "제6회 그린리모델링 챌린지 대학생 해커톤",
     "category": "contest_coding",
@@ -58879,7 +58631,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110319",
@@ -58893,7 +58645,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2960308071546834861",
+    "id": "wevity-3515951601685642668",
     "boardType": "contests",
     "title": "2026 남도K-가든 페스티벌 시민참여정원 공모",
     "category": "contest_general",
@@ -58910,7 +58662,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110238",
@@ -58924,7 +58676,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5119757742532774668",
+    "id": "wevity-755510497671125676",
     "boardType": "contests",
     "title": "화명 야이수영장 국제 디자인 경쟁공모",
     "category": "contest_art",
@@ -58941,7 +58693,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110105",
@@ -58955,7 +58707,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7464637703303398428",
+    "id": "wevity-5867690164098850035",
     "boardType": "contests",
     "title": "제3회 제주 그린스팟 혼디해요 공모전",
     "category": "contest_general",
@@ -58972,7 +58724,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110092",
@@ -58986,7 +58738,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4585339474943957650",
+    "id": "wevity-5002702906938257032",
     "boardType": "contests",
     "title": "2026 영산강 가족정원 페스티벌 시민 참여정원 공모",
     "category": "contest_general",
@@ -59003,7 +58755,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110088",
@@ -59017,7 +58769,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3635900771749684764",
+    "id": "wevity-6890513167134707877",
     "boardType": "contests",
     "title": "국토안전관리원 2026년 국토안전 AI 콘텐츠 공모전",
     "category": "contest_general",
@@ -59034,7 +58786,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=2&ix=110081",
@@ -59048,7 +58800,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-793732033521996191",
+    "id": "wevity-9206609998686918972",
     "boardType": "contests",
     "title": "2026 강남구 아름다운 감성경관 공모전",
     "category": "contest_general",
@@ -59065,7 +58817,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109963",
@@ -59079,7 +58831,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1549317651057902429",
+    "id": "wevity-3909989901696264896",
     "boardType": "contests",
     "title": "2026년 부산 가든쇼 큰손바닥정원 공모전",
     "category": "contest_general",
@@ -59096,7 +58848,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109924",
@@ -59110,7 +58862,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8138509659846826988",
+    "id": "wevity-7059585305616138307",
     "boardType": "contests",
     "title": "2026 대한민국 국토대전",
     "category": "contest_general",
@@ -59127,7 +58879,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109894",
@@ -59141,7 +58893,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4821018711745304139",
+    "id": "wevity-1867012138091618700",
     "boardType": "contests",
     "title": "2026 제9회 세종건축문화제 대학생 공모전",
     "category": "contest_general",
@@ -59158,7 +58910,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109800",
@@ -59172,7 +58924,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4050178654601696613",
+    "id": "wevity-7834371681923504895",
     "boardType": "contests",
     "title": "2026 수성 건축·조경 시각작품 국제 공모전",
     "category": "contest_general",
@@ -59189,7 +58941,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109684",
@@ -59203,7 +58955,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8321865144576735418",
+    "id": "wevity-9106110196611739197",
     "boardType": "contests",
     "title": "제2회 AI HOME 인테리어 디자인 컨테스트",
     "category": "contest_art",
@@ -59220,7 +58972,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109647",
@@ -59234,7 +58986,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6676973132803272775",
+    "id": "wevity-9220763229217304559",
     "boardType": "contests",
     "title": "2026 제62회 경기건축대전",
     "category": "contest_general",
@@ -59251,7 +59003,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109613",
@@ -59265,7 +59017,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7152870362590528879",
+    "id": "wevity-5398985429675629937",
     "boardType": "contests",
     "title": "2026년 아산시 브랜드 자산활용 관·학 협력 공공디자인 공모전 참여대학 모집",
     "category": "contest_art",
@@ -59282,7 +59034,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109352",
@@ -59296,7 +59048,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7013953175612215951",
+    "id": "wevity-2930408988375115126",
     "boardType": "contests",
     "title": "2026년 KICOX 산단안전 제도개선 공모전",
     "category": "contest_general",
@@ -59313,7 +59065,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109165",
@@ -59327,7 +59079,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1598527786181204923",
+    "id": "wevity-7277559106732120522",
     "boardType": "contests",
     "title": "2026 서귀포시 아름다운 간판상 공모전",
     "category": "contest_general",
@@ -59344,7 +59096,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109084",
@@ -59358,7 +59110,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3003351110718801450",
+    "id": "wevity-4101678792921231366",
     "boardType": "contests",
     "title": "제15회 서울시 좋은빛상 공모전",
     "category": "contest_general",
@@ -59375,7 +59127,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=109019",
@@ -59389,7 +59141,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4691721429844780415",
+    "id": "wevity-4579671194436906474",
     "boardType": "contests",
     "title": "2026 동아시아문화도시 안동 정원문화교류전 시민 참여정원 작품 공모전",
     "category": "contest_writing",
@@ -59406,7 +59158,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=108988",
@@ -59420,7 +59172,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6441138175242088260",
+    "id": "wevity-2139341003527845457",
     "boardType": "contests",
     "title": "2026 SH 스마트 건설기술 경진대회",
     "category": "contest_coding",
@@ -59437,7 +59189,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=108925",
@@ -59451,7 +59203,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5507134769185149799",
+    "id": "wevity-135047370119232604",
     "boardType": "contests",
     "title": "서울출입국･외국인청 신축청사 건축물 미술작품 제작 및 설치 공모",
     "category": "contest_art",
@@ -59468,7 +59220,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=3&ix=108809",
@@ -59482,7 +59234,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8159092222734980603",
+    "id": "wevity-2201393060698809590",
     "boardType": "contests",
     "title": "LH미래 : 도시공원 학생공모전",
     "category": "contest_general",
@@ -59499,7 +59251,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108806",
@@ -59513,7 +59265,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6364038074217868376",
+    "id": "wevity-4615485590571628409",
     "boardType": "contests",
     "title": "2026 제2회 서울한옥 미래상(Future of Seoul Hanok) 디자인 아이디어 공모",
     "category": "contest_art",
@@ -59530,7 +59282,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108755",
@@ -59544,7 +59296,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5370803967992156825",
+    "id": "wevity-4712588534521936751",
     "boardType": "contests",
     "title": "LH 케이블타워 CT 디자인 아이디어 공모",
     "category": "contest_art",
@@ -59561,7 +59313,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108663",
@@ -59575,7 +59327,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-940269876717649391",
+    "id": "wevity-6815624723312859",
     "boardType": "contests",
     "title": "제38회 대한민국 실내건축대전",
     "category": "contest_general",
@@ -59592,7 +59344,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108562",
@@ -59606,7 +59358,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6271814298468478194",
+    "id": "wevity-2858832647143730996",
     "boardType": "contests",
     "title": "2026 한국도로공사 정원디자인 공모전",
     "category": "contest_art",
@@ -59623,7 +59375,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108499",
@@ -59637,7 +59389,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1978549084204929852",
+    "id": "wevity-9205487314290248978",
     "boardType": "contests",
     "title": "제7회 좋은데이 미술대전",
     "category": "contest_music",
@@ -59654,7 +59406,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108461",
@@ -59668,7 +59420,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3558836069122146983",
+    "id": "wevity-493269290421741517",
     "boardType": "contests",
     "title": "2026 대한민국 영월 정원산업박람회 학생참여정원 작품 공모",
     "category": "contest_general",
@@ -59685,7 +59437,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108448",
@@ -59699,7 +59451,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7672487031032095277",
+    "id": "wevity-2281107680686799875",
     "boardType": "contests",
     "title": "2026년 제2회 전주시 도시재생 공간디자인 공모전",
     "category": "contest_art",
@@ -59716,7 +59468,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108435",
@@ -59730,7 +59482,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9058032158427010528",
+    "id": "wevity-623917314460485416",
     "boardType": "contests",
     "title": "2026 경기도 도시재생 경진대회",
     "category": "contest_general",
@@ -59747,7 +59499,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108365",
@@ -59761,7 +59513,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2431929693669865077",
+    "id": "wevity-8192114845719217600",
     "boardType": "contests",
     "title": "제11회 우리동네 좋은집 찾기 공모전",
     "category": "contest_general",
@@ -59778,7 +59530,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108299",
@@ -59792,7 +59544,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6091447850423592506",
+    "id": "wevity-3191889630171923188",
     "boardType": "contests",
     "title": "2026년 제18회 충남 공공디자인 공모전",
     "category": "contest_art",
@@ -59809,7 +59561,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108250",
@@ -59823,7 +59575,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3606958397879668233",
+    "id": "wevity-3405756339739743705",
     "boardType": "contests",
     "title": "제10회 진주시 도시·공공디자인 작품공모전",
     "category": "contest_art",
@@ -59840,7 +59592,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=108052",
@@ -59854,7 +59606,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4979874426914810316",
+    "id": "wevity-2181073940062154657",
     "boardType": "contests",
     "title": "제8회 시흥시 도시·건축드로잉 공모전",
     "category": "contest_general",
@@ -59871,7 +59623,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=107965",
@@ -59885,7 +59637,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1211674431615641075",
+    "id": "wevity-4864850090874539269",
     "boardType": "contests",
     "title": "2026년 제20회 빛공해 공모전",
     "category": "contest_general",
@@ -59902,7 +59654,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=107928",
@@ -59916,7 +59668,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8446557690459813154",
+    "id": "wevity-7052430553849600271",
     "boardType": "contests",
     "title": "2026 제11회 전국대학생 CM 시공 · 경진대회",
     "category": "contest_general",
@@ -59933,7 +59685,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=4&ix=107924",
@@ -59947,7 +59699,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8775840935186097265",
+    "id": "wevity-7057875724200194360",
     "boardType": "contests",
     "title": "2026 울산조선해양축제 - 기발한 배 콘테스트 (참가비 있음)",
     "category": "contest_general",
@@ -59964,7 +59716,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107792",
@@ -59978,7 +59730,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-795953497594009768",
+    "id": "wevity-7329711691298760176",
     "boardType": "contests",
     "title": "2026 호반그룹×서울창업허브 오픈이노베이션_[2026 호반혁신기술공모전]",
     "category": "contest_general",
@@ -59995,7 +59747,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107788",
@@ -60009,7 +59761,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7193613029566647505",
+    "id": "wevity-7928597709685481821",
     "boardType": "contests",
     "title": "2026 HiKR MEDIA ART(하이커 미디어 아트) 공모전",
     "category": "contest_music",
@@ -60026,7 +59778,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107781",
@@ -60040,7 +59792,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7586530260836367687",
+    "id": "wevity-1510603636406463901",
     "boardType": "contests",
     "title": "BIGFIELDS STUDENTS PRIZE 2026 (참가비 있음)",
     "category": "contest_general",
@@ -60057,7 +59809,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107760",
@@ -60071,7 +59823,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8944382828587698407",
+    "id": "wevity-3046534333990183790",
     "boardType": "contests",
     "title": "2026 구조물 내진설계 경진대회",
     "category": "contest_general",
@@ -60088,7 +59840,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107723",
@@ -60102,7 +59854,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1321546093106313359",
+    "id": "wevity-1914290404081412106",
     "boardType": "contests",
     "title": "제7회 계룡장학재단 건축 아이디어 공모전",
     "category": "contest_music",
@@ -60119,7 +59871,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107651",
@@ -60133,7 +59885,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3102348255513696712",
+    "id": "wevity-3408766261644907681",
     "boardType": "contests",
     "title": "2026 경기정원문화박람회 작가정원 작품공모",
     "category": "contest_general",
@@ -60150,7 +59902,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107563",
@@ -60164,7 +59916,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3144792691216836862",
+    "id": "wevity-7948430792501056210",
     "boardType": "contests",
     "title": "2026 경기정원문화박람회 상상정원 작품공모",
     "category": "contest_general",
@@ -60181,7 +59933,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107557",
@@ -60195,7 +59947,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6120659335063583817",
+    "id": "wevity-6396282234528865387",
     "boardType": "contests",
     "title": "2026 충남 건축문화제 대학생 설계공모전",
     "category": "contest_general",
@@ -60212,7 +59964,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107522",
@@ -60226,7 +59978,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1537246311738838803",
+    "id": "wevity-7960225239803077129",
     "boardType": "contests",
     "title": "제11회 전라남도 친환경·범용디자인 공모전",
     "category": "contest_art",
@@ -60243,7 +59995,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107445",
@@ -60257,7 +60009,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1442955371628670008",
+    "id": "wevity-3752900023289581446",
     "boardType": "contests",
     "title": "2026년 제23회 김해시 도시경관디자인 작품공모전",
     "category": "contest_art",
@@ -60274,7 +60026,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107289",
@@ -60288,7 +60040,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-267181664219709253",
+    "id": "wevity-8470156058997142766",
     "boardType": "contests",
     "title": "2026년 함께 디자인하는 미래학교 공간 공모전",
     "category": "contest_art",
@@ -60305,7 +60057,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107272",
@@ -60319,7 +60071,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3387381601371608671",
+    "id": "wevity-4745431584239552448",
     "boardType": "contests",
     "title": "2026 제44회 서울특별시 건축상 공모",
     "category": "contest_general",
@@ -60336,7 +60088,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107204",
@@ -60350,7 +60102,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4938426962273222481",
+    "id": "wevity-4840384295411744114",
     "boardType": "contests",
     "title": "2026년 화성특례시 민간정원 공모전",
     "category": "contest_general",
@@ -60367,7 +60119,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107144",
@@ -60381,7 +60133,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3306145567018641245",
+    "id": "wevity-5282092208449867689",
     "boardType": "contests",
     "title": "2026 광주_아시아국제건축공모전",
     "category": "contest_general",
@@ -60398,7 +60150,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=5&ix=107086",
@@ -60412,7 +60164,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1257810412569166853",
+    "id": "wevity-1378107875928315546",
     "boardType": "contests",
     "title": "2026 안양시 건축문화상 작품 공모(아름다운 건축물 부문/계획작품 부문)",
     "category": "contest_general",
@@ -60429,7 +60181,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=107074",
@@ -60443,7 +60195,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-328587492051527809",
+    "id": "wevity-5132493140989408899",
     "boardType": "contests",
     "title": "2026 IPARK 기술제안 공모전",
     "category": "contest_coding",
@@ -60460,7 +60212,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=107009",
@@ -60474,7 +60226,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8749611920970428793",
+    "id": "wevity-3739244125794100960",
     "boardType": "contests",
     "title": "제16회 제주 공공디자인 공모전",
     "category": "contest_art",
@@ -60491,7 +60243,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106767",
@@ -60505,7 +60257,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6244980170108523241",
+    "id": "wevity-4632781536975953419",
     "boardType": "contests",
     "title": "2026년 스마트건설 얼라이언스 기술실증 지원사업 공고 안내",
     "category": "contest_general",
@@ -60522,7 +60274,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106622",
@@ -60536,7 +60288,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2139903553979703906",
+    "id": "wevity-3781085133587521323",
     "boardType": "contests",
     "title": "제7회 해양경찰 함정설계 공모전",
     "category": "contest_general",
@@ -60553,7 +60305,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106565",
@@ -60567,7 +60319,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8084962531736434050",
+    "id": "wevity-8350977829525918146",
     "boardType": "contests",
     "title": "2026 강원건축문화제 학생작품 전국 공모",
     "category": "contest_general",
@@ -60584,7 +60336,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106532",
@@ -60598,7 +60350,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3287221352325378119",
+    "id": "wevity-4420815884900001049",
     "boardType": "contests",
     "title": "제5회 우덕미래건축가상 공모전",
     "category": "contest_general",
@@ -60615,7 +60367,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106343",
@@ -60629,7 +60381,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1481033460325084105",
+    "id": "wevity-8925432955835190956",
     "boardType": "contests",
     "title": "제18회 대한민국 도시숲 설계공모대전",
     "category": "contest_general",
@@ -60646,7 +60398,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106294",
@@ -60660,7 +60412,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8090431709970305892",
+    "id": "wevity-3495842660641281916",
     "boardType": "contests",
     "title": "2026년 근현대건축 문화유산 활성화 공모전",
     "category": "contest_general",
@@ -60677,7 +60429,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106243",
@@ -60691,7 +60443,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6800564863874598109",
+    "id": "wevity-3166824539232751164",
     "boardType": "contests",
     "title": "2026 한국리모델링건축대전",
     "category": "contest_general",
@@ -60708,7 +60460,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106174",
@@ -60722,7 +60474,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5649758212174773018",
+    "id": "wevity-6185356332988252464",
     "boardType": "contests",
     "title": "2026 대구 도시디자인 공모전",
     "category": "contest_art",
@@ -60739,7 +60491,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106157",
@@ -60753,7 +60505,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7282154188211480857",
+    "id": "wevity-7828122919296181422",
     "boardType": "contests",
     "title": "제2회 국산목재이용기술 대상(大賞) 공모",
     "category": "contest_general",
@@ -60770,7 +60522,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106084",
@@ -60784,7 +60536,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3315640298328779791",
+    "id": "wevity-2028697007021379145",
     "boardType": "contests",
     "title": "2026 진주 정원박람회 시민참여정원 작품 공모",
     "category": "contest_general",
@@ -60801,7 +60553,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=106007",
@@ -60815,7 +60567,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8955688310105895244",
+    "id": "wevity-7779121989124472160",
     "boardType": "contests",
     "title": "2026 제6회 청주 파빌리온 아이디어 공모전",
     "category": "contest_general",
@@ -60832,7 +60584,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=6&ix=105969",
@@ -60846,7 +60598,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2038703980352013967",
+    "id": "wevity-8833315703076889805",
     "boardType": "contests",
     "title": "2026년 경기도 공공디자인 공모전",
     "category": "contest_art",
@@ -60863,7 +60615,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105881",
@@ -60877,7 +60629,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7787018872450691752",
+    "id": "wevity-8131918151381645268",
     "boardType": "contests",
     "title": "2026 제24회 대한민국목조건축대전 공모전",
     "category": "contest_general",
@@ -60894,7 +60646,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105822",
@@ -60908,7 +60660,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3500938856916009279",
+    "id": "wevity-8047573852870666428",
     "boardType": "contests",
     "title": "제23회 2026 인천건축학생공모전",
     "category": "contest_general",
@@ -60925,7 +60677,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105762",
@@ -60939,7 +60691,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8299581146323832917",
+    "id": "wevity-7093022942282900764",
     "boardType": "contests",
     "title": "제18회 대학생 공작기계 창의 아이디어 공모전",
     "category": "contest_general",
@@ -60956,7 +60708,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105600",
@@ -60970,7 +60722,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1362766998157675751",
+    "id": "wevity-4023321128538698357",
     "boardType": "contests",
     "title": "[공모전] 중간주택의 탐색-아파트단지와 다세대주택 사이",
     "category": "contest_general",
@@ -60987,7 +60739,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105567",
@@ -61001,7 +60753,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7181754042345811610",
+    "id": "wevity-6726718713479410796",
     "boardType": "contests",
     "title": "제3회 대구광역시 동구 공공디자인 공모전",
     "category": "contest_art",
@@ -61018,7 +60770,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105502",
@@ -61032,7 +60784,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-819425688998817867",
+    "id": "wevity-3423211381005261363",
     "boardType": "contests",
     "title": "2026 다육 가드닝 전국대회 참가자 모집",
     "category": "contest_general",
@@ -61049,7 +60801,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105427",
@@ -61063,7 +60815,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9011922469988392262",
+    "id": "wevity-1932561618325003603",
     "boardType": "contests",
     "title": "2026년 제13회 유닛로드시스템 창의성 공모전",
     "category": "contest_general",
@@ -61080,7 +60832,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105364",
@@ -61094,7 +60846,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4569997453314577550",
+    "id": "wevity-7900119301265670984",
     "boardType": "contests",
     "title": "제7회 서울식물원 식재설계(Planting Design) 공모전",
     "category": "contest_general",
@@ -61111,7 +60863,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105349",
@@ -61125,7 +60877,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6470875404744201598",
+    "id": "wevity-842551022883977741",
     "boardType": "contests",
     "title": "[서울특별시] 2026년 제5회 서울대공원 학생정원 작품공모",
     "category": "contest_general",
@@ -61142,7 +60894,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105235",
@@ -61156,7 +60908,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7351385081125725299",
+    "id": "wevity-1950473547383284249",
     "boardType": "contests",
     "title": "[서울특별시] 2026년 제5회 서울대공원 시민정원 작품공모",
     "category": "contest_general",
@@ -61173,7 +60925,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=24&gbn=view&gp=7&ix=105234",
@@ -61187,7 +60939,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-531203765763797989",
+    "id": "wevity-2983599751312150893",
     "boardType": "contests",
     "title": "식품진흥원 영문 명칭 대국민 공모전",
     "category": "contest_general",
@@ -61204,7 +60956,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112538",
@@ -61218,7 +60970,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5482639408856629161",
+    "id": "wevity-7754498110756723053",
     "boardType": "contests",
     "title": "1004섬 분재정원 새 이름 공모전",
     "category": "contest_general",
@@ -61235,7 +60987,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112490",
@@ -61249,7 +61001,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4575929983767757464",
+    "id": "wevity-4418426169675865531",
     "boardType": "contests",
     "title": "아산시 시민참여 온라인 플랫폼 명칭 제안 공모전",
     "category": "contest_general",
@@ -61266,7 +61018,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112476",
@@ -61280,7 +61032,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1490527657870968002",
+    "id": "wevity-1448758664364381265",
     "boardType": "contests",
     "title": "[(재)영월문화관광재단] 제60회 단종문화제 슬로건 공모전",
     "category": "contest_general",
@@ -61297,7 +61049,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112443",
@@ -61311,38 +61063,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6125034445852406275",
-    "boardType": "contests",
-    "title": "저상 좌석버스 네이밍·아이콘 공모전",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "(사)한국지체장애인협회",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gyeongnam",
-    "regionName": "경상남도",
-    "location": "경상남도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112362",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261113174858_670d9f3e.jpg",
-    "description": "저상 좌석버스 네이밍·아이콘 공모전 - (사)한국지체장애인협회 주최 전국 공모전 및 경진대회입니다. 분야 : 네이밍/슬로건",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "영상",
-      "경상남도"
-    ]
-  },
-  {
-    "id": "wevity-3725942308654462553",
+    "id": "wevity-5679560314749278359",
     "boardType": "contests",
     "title": "2026년 장애인식개선 표어공모전 (다름의 가치를 잇다)",
     "category": "contest_general",
@@ -61359,7 +61080,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112223",
@@ -61373,7 +61094,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5854232410059358169",
+    "id": "wevity-611488609375739554",
     "boardType": "contests",
     "title": "고령군 소식지 네이밍 공모",
     "category": "contest_general",
@@ -61390,7 +61111,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112189",
@@ -61404,7 +61125,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-397268098771701393",
+    "id": "wevity-92853966187358995",
     "boardType": "contests",
     "title": "전북특별자치도교육청 독서공간 이름짓기 공모전",
     "category": "contest_reading",
@@ -61421,7 +61142,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112441",
@@ -61435,7 +61156,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5291166036558588770",
+    "id": "wevity-3028471608315597490",
+    "boardType": "contests",
+    "title": "저상 좌석버스 네이밍·아이콘 공모전",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "(사)한국지체장애인협회",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "gyeongnam",
+    "regionName": "경상남도",
+    "location": "경상남도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112362",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261113174858_670d9f3e.jpg",
+    "description": "저상 좌석버스 네이밍·아이콘 공모전 - (사)한국지체장애인협회 주최 전국 공모전 및 경진대회입니다. 분야 : 네이밍/슬로건",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "영상",
+      "경상남도"
+    ]
+  },
+  {
+    "id": "wevity-4598103655034326191",
     "boardType": "contests",
     "title": "한전KPS 정보보안·개인정보보호 대국민 표어 공모전",
     "category": "contest_general",
@@ -61452,7 +61204,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112341",
@@ -61466,7 +61218,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2599742370243698748",
+    "id": "wevity-3195458612724090847",
     "boardType": "contests",
     "title": "스타트업 원스톱 지원센터 슬로건 공모전",
     "category": "contest_general",
@@ -61483,7 +61235,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112281",
@@ -61497,7 +61249,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7851746730708359934",
+    "id": "wevity-8478487443995196857",
     "boardType": "contests",
     "title": "2027년 도서관의 날 및 도서관주간 전국민 대상 공식주제 공모전",
     "category": "contest_reading",
@@ -61514,7 +61266,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112247",
@@ -61528,7 +61280,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2078235881091014336",
+    "id": "wevity-2173611936634249851",
     "boardType": "contests",
     "title": "우체국물류지원단 공식 캐릭터 네이밍 공모전",
     "category": "contest_art",
@@ -61545,7 +61297,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112235",
@@ -61559,7 +61311,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2645269139028708269",
+    "id": "wevity-4387880904502144761",
     "boardType": "contests",
     "title": "2027 KUSF 대학스포츠를 대표하는 U-리그 / 클럽챔피언십 슬로건 공모전",
     "category": "contest_general",
@@ -61576,7 +61328,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112196",
@@ -61590,7 +61342,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1482831274249594489",
+    "id": "wevity-1861941089675263727",
     "boardType": "contests",
     "title": "AI·융합교육 신규 통합 플랫폼 네이밍 공모전",
     "category": "contest_stem",
@@ -61607,7 +61359,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112155",
@@ -61621,7 +61373,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6819129574527024028",
+    "id": "wevity-7159251678323911835",
     "boardType": "contests",
     "title": "경남통합복지플랫폼 브랜드 네이밍 공모",
     "category": "contest_general",
@@ -61638,7 +61390,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=1&ix=112077",
@@ -61652,7 +61404,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6874451728416735250",
+    "id": "wevity-8195059004503295314",
     "boardType": "contests",
     "title": "안산 4·16세월호참사 추모시설 명칭 공모전",
     "category": "contest_general",
@@ -61669,7 +61421,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=112056",
@@ -61683,7 +61435,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5687889546544589704",
+    "id": "wevity-2725789584662723483",
     "boardType": "contests",
     "title": "한국해외인프라도시개발지원공사(KIND) 뉴 슬로건 공모전",
     "category": "contest_coding",
@@ -61700,7 +61452,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111992",
@@ -61714,7 +61466,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8261375774450550662",
+    "id": "wevity-8048272658498913195",
     "boardType": "contests",
     "title": "2027 KSPO 스포츠가치센터 슬로건 공모전",
     "category": "contest_general",
@@ -61731,7 +61483,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111945",
@@ -61745,7 +61497,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4712307972821668049",
+    "id": "wevity-6437487923780844142",
     "boardType": "contests",
     "title": "국립청주해양과학관 개관 기념 대국민 슬로건 공모전",
     "category": "contest_stem",
@@ -61762,7 +61514,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111940",
@@ -61776,7 +61528,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1626001849522795642",
+    "id": "wevity-5255668616871684132",
     "boardType": "contests",
     "title": "완주군 피지컬AI 실증단지 명칭 공모전",
     "category": "contest_robot",
@@ -61793,7 +61545,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111938",
@@ -61807,7 +61559,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3430275302739192844",
+    "id": "wevity-6028998397985776015",
     "boardType": "contests",
     "title": "한국노동연구원 캐릭터 네이밍 공모전",
     "category": "contest_art",
@@ -61824,7 +61576,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111866",
@@ -61838,7 +61590,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1446272984443159443",
+    "id": "wevity-714947193824082817",
     "boardType": "contests",
     "title": "2026년 한전KDN 슬로건 공모전",
     "category": "contest_general",
@@ -61855,7 +61607,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111748",
@@ -61869,7 +61621,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2160263358829848437",
+    "id": "wevity-5241909297814730318",
     "boardType": "contests",
     "title": "2026년 전북 경력단절예방 실천 한 줄 공모전",
     "category": "contest_general",
@@ -61886,7 +61638,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111512",
@@ -61900,7 +61652,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-390714858203211310",
+    "id": "wevity-920408803773849384",
     "boardType": "contests",
     "title": "경남교육의 가치를 담은 브랜드 슬로건 공모전",
     "category": "contest_general",
@@ -61917,7 +61669,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111509",
@@ -61931,7 +61683,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7305614166627177994",
+    "id": "wevity-5340017982951018590",
     "boardType": "contests",
     "title": "맑은물에 두유 네이밍 공모전",
     "category": "contest_general",
@@ -61948,7 +61700,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111507",
@@ -61962,7 +61714,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-271944639438469387",
+    "id": "wevity-306287679470759606",
     "boardType": "contests",
     "title": "(가칭) 트래디라운지 명칭 추가(연장) 공모",
     "category": "contest_general",
@@ -61979,7 +61731,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111504",
@@ -61993,7 +61745,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8890813442397701965",
+    "id": "wevity-4143775497043954256",
     "boardType": "contests",
     "title": "제21회 건설사업관리(CM) 표어 온라인 공모전",
     "category": "contest_general",
@@ -62010,7 +61762,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111452",
@@ -62024,7 +61776,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3199208933429317029",
+    "id": "wevity-7364924111271728168",
     "boardType": "contests",
     "title": "소상공인의 날 기념 N행시 대학생 공모전",
     "category": "contest_general",
@@ -62041,7 +61793,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111451",
@@ -62055,7 +61807,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-392005343644335032",
+    "id": "wevity-401057447630604575",
     "boardType": "contests",
     "title": "강릉시 청년센터 명칭 공모",
     "category": "contest_general",
@@ -62072,7 +61824,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=2&ix=111437",
@@ -62086,7 +61838,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6617347469426005436",
+    "id": "wevity-8743447126830473050",
     "boardType": "contests",
     "title": "완도 대표축제 명칭 공모전",
     "category": "contest_general",
@@ -62103,7 +61855,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111429",
@@ -62117,7 +61869,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-57534467631299105",
+    "id": "wevity-8551214175139599835",
     "boardType": "contests",
     "title": "국립군산대학교 개교80주년 기념 슬로건 공모전",
     "category": "contest_general",
@@ -62134,7 +61886,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111412",
@@ -62148,7 +61900,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-889082062940917715",
+    "id": "wevity-55730758812551024",
     "boardType": "contests",
     "title": "대국민 체육시설 안전 공동 슬로건 공모전",
     "category": "contest_general",
@@ -62165,7 +61917,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111387",
@@ -62179,7 +61931,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6453385299785121151",
+    "id": "wevity-492194206853674086",
     "boardType": "contests",
     "title": "강원특별자치도교육청 홍보브랜드 슬로건 공모전",
     "category": "contest_general",
@@ -62196,7 +61948,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111303",
@@ -62210,7 +61962,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6154084460665548780",
+    "id": "wevity-3650300157580778059",
     "boardType": "contests",
     "title": "쉐라톤 제주 호텔 마스코트 네이밍 공모전",
     "category": "contest_general",
@@ -62227,7 +61979,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111210",
@@ -62241,7 +61993,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1045832326399042531",
+    "id": "wevity-2851829708224660010",
     "boardType": "contests",
     "title": "정찰제 후불제상조 회사 이름 공모전",
     "category": "contest_general",
@@ -62258,7 +62010,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111207",
@@ -62272,7 +62024,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6675748667773693066",
+    "id": "wevity-9117052159343530216",
     "boardType": "contests",
     "title": "[경찰청] 제81주년 경찰의 날 기념식 슬로건(고정) 공모전",
     "category": "contest_general",
@@ -62289,7 +62041,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111187",
@@ -62303,7 +62055,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7454595896412688162",
+    "id": "wevity-2139266111474071700",
     "boardType": "contests",
     "title": "서울YWCA와 함께 하는 환대의 말 공모전",
     "category": "contest_general",
@@ -62320,7 +62072,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111154",
@@ -62334,7 +62086,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6854443851488051834",
+    "id": "wevity-2979441041922704186",
     "boardType": "contests",
     "title": "제63회 무역의 날 슬로건 공모전",
     "category": "contest_general",
@@ -62351,7 +62103,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111134",
@@ -62365,7 +62117,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4784279603910287372",
+    "id": "wevity-1952610585998097570",
     "boardType": "contests",
     "title": "전국민 AI 역량 강화 정책 브랜드 공모전",
     "category": "contest_stem",
@@ -62382,7 +62134,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=111006",
@@ -62396,7 +62148,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6984789496387504646",
+    "id": "wevity-2554498405472602697",
     "boardType": "contests",
     "title": "검단구 구정소식지 명칭 공모",
     "category": "contest_general",
@@ -62413,7 +62165,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=110997",
@@ -62427,7 +62179,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-635385417422175398",
+    "id": "wevity-4961925187873775429",
     "boardType": "contests",
     "title": "[화성시정신건강복지센터] 2026년 정신건강 슬로건 공모전",
     "category": "contest_general",
@@ -62444,7 +62196,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=110937",
@@ -62458,7 +62210,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8886646996307142105",
+    "id": "wevity-1950041791698407846",
     "boardType": "contests",
     "title": "[매머드커피] NEW! 브랜드 슬로건 공모전",
     "category": "contest_general",
@@ -62475,7 +62227,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=110808",
@@ -62489,7 +62241,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3911839914116077155",
+    "id": "wevity-641403516545419056",
     "boardType": "contests",
     "title": "2026 IFWF 인권주간 제2회 인권 표어 공모전",
     "category": "contest_general",
@@ -62506,7 +62258,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=110769",
@@ -62520,7 +62272,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7850545520669092933",
+    "id": "wevity-5490026844631778899",
     "boardType": "contests",
     "title": "솥밥 프랜차이즈 음식점 네이밍 공모전",
     "category": "contest_general",
@@ -62537,7 +62289,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=3&ix=110594",
@@ -62551,7 +62303,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6762091964467802465",
+    "id": "wevity-2026140486499129354",
     "boardType": "contests",
     "title": "함안군 제7회 함안애(愛)복지박람회 슬로건 공모전",
     "category": "contest_general",
@@ -62568,7 +62320,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110545",
@@ -62582,7 +62334,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8761788571980994503",
+    "id": "wevity-6216566771240426880",
     "boardType": "contests",
     "title": "파주 상생경제 플랫폼의 이름을 지어주세요! 명칭 공모전",
     "category": "contest_general",
@@ -62599,7 +62351,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110527",
@@ -62613,7 +62365,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3499735629152044865",
+    "id": "wevity-4874719162597393554",
     "boardType": "contests",
     "title": "여성경제활동 지원센터(새일센터) 새 이름 공모전",
     "category": "contest_general",
@@ -62630,7 +62382,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110523",
@@ -62644,7 +62396,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5869158971806681113",
+    "id": "wevity-6906421294471561139",
     "boardType": "contests",
     "title": "제주 디지털 통합 신원인증 앱 명칭 공모",
     "category": "contest_coding",
@@ -62661,7 +62413,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110505",
@@ -62675,7 +62427,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6376658151502466969",
+    "id": "wevity-3206541258824379901",
     "boardType": "contests",
     "title": "제6회 장애인 구강건강인식개선 캠페인 Smile Slogan! 모두의 미소를 위한 한 줄 슬로건 공모전",
     "category": "contest_general",
@@ -62692,7 +62444,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110444",
@@ -62706,7 +62458,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8859054301809967674",
+    "id": "wevity-2128172340582824844",
     "boardType": "contests",
     "title": "안산공동체복합시설 명칭 공모",
     "category": "contest_general",
@@ -62723,7 +62475,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110422",
@@ -62737,7 +62489,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2446132288939762551",
+    "id": "wevity-898013928412266878",
     "boardType": "contests",
     "title": "봉화군 농산물 공동브랜드 네이밍 공모전",
     "category": "contest_general",
@@ -62754,7 +62506,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110409",
@@ -62768,7 +62520,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2400733874717552132",
+    "id": "wevity-1722406060496805458",
     "boardType": "contests",
     "title": "봉화군 도시재생 거점시설 네이밍 공모전",
     "category": "contest_general",
@@ -62785,7 +62537,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110387",
@@ -62799,7 +62551,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3497741970297456304",
+    "id": "wevity-8287230718264589225",
     "boardType": "contests",
     "title": "2026년 청소년운영위원회 미소 청소년전용카페 애칭 공모전",
     "category": "contest_writing",
@@ -62816,7 +62568,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110385",
@@ -62830,7 +62582,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6606021015386563986",
+    "id": "wevity-6352768373784213226",
     "boardType": "contests",
     "title": "무주반디뮤지엄 일원 시설 명칭 공모",
     "category": "contest_general",
@@ -62847,7 +62599,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110240",
@@ -62861,7 +62613,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8763492110764161458",
+    "id": "wevity-5713272095337050819",
     "boardType": "contests",
     "title": "[전남광주통합특별시 광산구] 하남동 청소년 자율공간 명칭 공모",
     "category": "contest_general",
@@ -62878,7 +62630,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110213",
@@ -62892,7 +62644,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7384216257410889941",
+    "id": "wevity-2223839451990475759",
     "boardType": "contests",
     "title": "장성군 신규 공공체육시설(3개소) 명칭 공모전",
     "category": "contest_general",
@@ -62909,7 +62661,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110198",
@@ -62923,7 +62675,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5826064991326200860",
+    "id": "wevity-8422548293343621617",
     "boardType": "contests",
     "title": "﻿2026 경기도 청년참여기구 명칭 공모",
     "category": "contest_general",
@@ -62940,7 +62692,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110136",
@@ -62954,7 +62706,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1296582610822639669",
+    "id": "wevity-5064540030600685393",
     "boardType": "contests",
     "title": "2026년 한국해양수산연수원 개인정보보호 표어 공모전",
     "category": "contest_general",
@@ -62971,7 +62723,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110110",
@@ -62985,7 +62737,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3205295141183536381",
+    "id": "wevity-1473259626396307403",
     "boardType": "contests",
     "title": "충청권 운수종사자 대상 교통안전 슬로건 공모전",
     "category": "contest_general",
@@ -63002,7 +62754,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=4&ix=110086",
@@ -63016,7 +62768,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5814703945638046272",
+    "id": "wevity-578609644624810248",
     "boardType": "contests",
     "title": "김천시 시민운동 슬로건 리뉴얼 공모전",
     "category": "contest_general",
@@ -63033,7 +62785,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=110064",
@@ -63047,7 +62799,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4939225355577699640",
+    "id": "wevity-5898077582834213731",
     "boardType": "contests",
     "title": "가마지천 반려공존 하천문화공간 반려견 놀이터 명칭 공모",
     "category": "contest_general",
@@ -63064,7 +62816,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=110063",
@@ -63078,7 +62830,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8039527975932000694",
+    "id": "wevity-2779386517597152626",
     "boardType": "contests",
     "title": "(가칭)열린도서관 명칭 공모 공고",
     "category": "contest_reading",
@@ -63095,7 +62847,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109982",
@@ -63109,7 +62861,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5605346353128583667",
+    "id": "wevity-6331351419668538428",
     "boardType": "contests",
     "title": "동서트레일 명칭 및 숲길정책 국민 아이디어 공모",
     "category": "contest_general",
@@ -63126,7 +62878,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109981",
@@ -63140,7 +62892,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3687046215709338974",
+    "id": "wevity-2814047869331014594",
     "boardType": "contests",
     "title": "북항 프롬나드 코스 네이밍 공모전",
     "category": "contest_general",
@@ -63157,7 +62909,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109848",
@@ -63171,7 +62923,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5650059558944989701",
+    "id": "wevity-4267734551527398196",
     "boardType": "contests",
     "title": "하천계곡 관리시스템 명칭 공모",
     "category": "contest_general",
@@ -63188,7 +62940,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109598",
@@ -63202,7 +62954,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9099540059496510247",
+    "id": "wevity-4765162585855424050",
     "boardType": "contests",
     "title": "경기도 1인가구 지원 사업 명칭(네이밍) 공모",
     "category": "contest_general",
@@ -63219,7 +62971,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109410",
@@ -63233,7 +62985,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7977812686805652895",
+    "id": "wevity-2268483239790610942",
     "boardType": "contests",
     "title": "의왕시 부곡커뮤니티센터 내 공공도서관 명칭 공모",
     "category": "contest_reading",
@@ -63250,7 +63002,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109401",
@@ -63264,7 +63016,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6085861106326682322",
+    "id": "wevity-702301761393095915",
     "boardType": "contests",
     "title": "2026년 도로전광표지(VMS) 교통안전 표어 공모전",
     "category": "contest_general",
@@ -63281,7 +63033,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109362",
@@ -63295,7 +63047,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2923797205279626785",
+    "id": "wevity-9109624744921551634",
     "boardType": "contests",
     "title": "천하제일 영등포구 청렴 슬로건 공모전",
     "category": "contest_general",
@@ -63312,7 +63064,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109272",
@@ -63326,7 +63078,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2742946999907772446",
+    "id": "wevity-6095295455886610022",
     "boardType": "contests",
     "title": "[부산광역시 연제구] 구민과 함께하는 반부패·청렴 표어 공모전",
     "category": "contest_general",
@@ -63343,7 +63095,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109271",
@@ -63357,7 +63109,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7404259468729022953",
+    "id": "wevity-4481236903086374416",
     "boardType": "contests",
     "title": "마음대로(大路) 한 책 N행시 공모전",
     "category": "contest_reading",
@@ -63374,7 +63126,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109245",
@@ -63388,7 +63140,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8111652400495603933",
+    "id": "wevity-7512182896838875371",
     "boardType": "contests",
     "title": "순천시 민선9기 시정의 패러다임 大전환 시민주권 시대 슬로건 공모전",
     "category": "contest_general",
@@ -63405,7 +63157,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=109143",
@@ -63419,7 +63171,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8236564853215678455",
+    "id": "wevity-3567890619797294510",
     "boardType": "contests",
     "title": "2026 군인권보호관 슬로건 공모전",
     "category": "contest_general",
@@ -63436,7 +63188,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=108885",
@@ -63450,7 +63202,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5506022824876985310",
+    "id": "wevity-6307857920227896194",
     "boardType": "contests",
     "title": "한국농촌경제연구원 마스코트 네이밍 공모전",
     "category": "contest_general",
@@ -63467,7 +63219,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=5&ix=108749",
@@ -63481,7 +63233,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4475577946474007793",
+    "id": "wevity-8817609930134661582",
     "boardType": "contests",
     "title": "제10대 마포구의회 슬로건 공모전",
     "category": "contest_general",
@@ -63498,7 +63250,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108645",
@@ -63512,7 +63264,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6963516741844636644",
+    "id": "wevity-3894922272037223910",
     "boardType": "contests",
     "title": "조달청 BEST 혁신기업 현판 네이밍 공모전",
     "category": "contest_general",
@@ -63529,7 +63281,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108641",
@@ -63543,7 +63295,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-244736604996898290",
+    "id": "wevity-8156694480806261752",
     "boardType": "contests",
     "title": "2026 국내재취업 브랜드 네이밍 & 캐치프레이즈 공모전",
     "category": "contest_general",
@@ -63560,7 +63312,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108598",
@@ -63574,7 +63326,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3563978683732808399",
+    "id": "wevity-742085098686834897",
     "boardType": "contests",
     "title": "경산시 아동돌봄 통합 플랫폼 명칭 공모전",
     "category": "contest_general",
@@ -63591,7 +63343,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108555",
@@ -63605,7 +63357,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8571925719218214613",
+    "id": "wevity-6103694539659216422",
     "boardType": "contests",
     "title": "2027 청주독서대전 슬로건 공모전",
     "category": "contest_reading",
@@ -63622,7 +63374,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108500",
@@ -63636,7 +63388,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7357974509544026564",
+    "id": "wevity-2715194770489881973",
     "boardType": "contests",
     "title": "직업계고 채용연계형 직무교육과정 지원사업 브랜드 네이밍&슬로건 공모전",
     "category": "contest_general",
@@ -63653,7 +63405,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108494",
@@ -63667,7 +63419,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3315701738649404979",
+    "id": "wevity-8102493818850014991",
     "boardType": "contests",
     "title": "2026년 청렴 표어 공모전",
     "category": "contest_reading",
@@ -63684,7 +63436,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108324",
@@ -63698,7 +63450,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7718172539896631049",
+    "id": "wevity-5127760427814243700",
     "boardType": "contests",
     "title": "2026 국제종자박람회 10주년 기념 슬로건 대국민 공모전",
     "category": "contest_general",
@@ -63715,7 +63467,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108293",
@@ -63729,7 +63481,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8942749140551921162",
+    "id": "wevity-6197681154216515521",
     "boardType": "contests",
     "title": "우리가 만드는 청렴 교실 청렴 슬로건 공모전",
     "category": "contest_general",
@@ -63746,7 +63498,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108280",
@@ -63760,7 +63512,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3781867642974703241",
+    "id": "wevity-9132119409568228010",
     "boardType": "contests",
     "title": "광주ㆍ전남 통합 관광브랜드 슬로건 공모전",
     "category": "contest_general",
@@ -63777,7 +63529,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108215",
@@ -63791,7 +63543,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5255323677543091378",
+    "id": "wevity-6899214378558966762",
     "boardType": "contests",
     "title": "여수해양경찰서 함정 승조원 지원시설 명칭 공모",
     "category": "contest_general",
@@ -63808,7 +63560,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=108128",
@@ -63822,7 +63574,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1381522749795854804",
+    "id": "wevity-9061499360917087764",
     "boardType": "contests",
     "title": "[시흥시청소년수련관] 2026년 징검다리'와 함께하는 자율이용공간 네이밍 공모전",
     "category": "contest_general",
@@ -63839,7 +63591,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=107948",
@@ -63853,7 +63605,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-730244739534294634",
+    "id": "wevity-3935594326217349884",
     "boardType": "contests",
     "title": "전북특별자치도청년미래센터 위기청년(가족돌봄, 고립은둔) 응원 슬로건 공모전",
     "category": "contest_general",
@@ -63870,7 +63622,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=107926",
@@ -63884,7 +63636,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-66112567517885800",
+    "id": "wevity-7010152595729525338",
     "boardType": "contests",
     "title": "2026년 중앙사회서비스원 대국민 슬로건 공모전",
     "category": "contest_general",
@@ -63901,7 +63653,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=107873",
@@ -63915,7 +63667,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3060382655043623525",
+    "id": "wevity-8877258489353022971",
     "boardType": "contests",
     "title": "서울특별시교육청정독도서관 개관 50주년 기념 슬로건 공모전",
     "category": "contest_reading",
@@ -63932,7 +63684,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=6&ix=107812",
@@ -63946,7 +63698,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1572566847098562492",
+    "id": "wevity-1286441372389004192",
     "boardType": "contests",
     "title": "대구평생학습플랫폼 디지털 배지(Digital Badges) 명칭 공모전",
     "category": "contest_general",
@@ -63963,7 +63715,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107749",
@@ -63977,7 +63729,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7112855461231963554",
+    "id": "wevity-5219869945010311664",
     "boardType": "contests",
     "title": "[산업통상부/KIAT] K-Girls' Day 리브랜딩 네이밍 공모전",
     "category": "contest_general",
@@ -63994,7 +63746,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107691",
@@ -64008,7 +63760,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6825470687254448723",
+    "id": "wevity-3599976140471919183",
     "boardType": "contests",
     "title": "2026년 장애아동지원센터 별칭 공모전",
     "category": "contest_coding",
@@ -64025,7 +63777,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107639",
@@ -64039,7 +63791,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8499856590345473954",
+    "id": "wevity-5955840387291207533",
     "boardType": "contests",
     "title": "2026년 에너지절감 슬로건 공모전",
     "category": "contest_general",
@@ -64056,7 +63808,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107518",
@@ -64070,7 +63822,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8459629742628725733",
+    "id": "wevity-259260200918126290",
     "boardType": "contests",
     "title": "단양 다누리 어린이 실내놀이터 이름 공모전",
     "category": "contest_general",
@@ -64087,7 +63839,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107366",
@@ -64101,7 +63853,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-89096152677166748",
+    "id": "wevity-6884595261292480441",
     "boardType": "contests",
     "title": "2026 기본사회위원회 슬로건 국민 공모전",
     "category": "contest_general",
@@ -64118,7 +63870,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107251",
@@ -64132,7 +63884,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2774102828669387224",
+    "id": "wevity-6442695911867106819",
     "boardType": "contests",
     "title": "건강도시 안산 슬로건 공모전",
     "category": "contest_general",
@@ -64149,7 +63901,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107181",
@@ -64163,7 +63915,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6289285803165698448",
+    "id": "wevity-4082554588099470047",
     "boardType": "contests",
     "title": "2026년 관악 사회적경제 주민 어울림 한마당 브랜드 네이밍 공모전",
     "category": "contest_general",
@@ -64180,7 +63932,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107143",
@@ -64194,7 +63946,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3928747816022515338",
+    "id": "wevity-1423723316883277787",
     "boardType": "contests",
     "title": "(가칭) 원주 AI 교육센터 명칭 공모",
     "category": "contest_general",
@@ -64211,7 +63963,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=107140",
@@ -64225,7 +63977,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8878221313329191705",
+    "id": "wevity-1016810663730036244",
     "boardType": "contests",
     "title": "[식품의약품안전처] 의약외품 바로 알기 슬로건 공모전",
     "category": "contest_general",
@@ -64242,7 +63994,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=106945",
@@ -64256,7 +64008,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2540214738851319610",
+    "id": "wevity-4305470267797663323",
     "boardType": "contests",
     "title": "대한변리사회 창립 80주년 기념 슬로건 공모전",
     "category": "contest_general",
@@ -64273,7 +64025,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=106927",
@@ -64287,7 +64039,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5577292335931641498",
+    "id": "wevity-1332936719814111564",
     "boardType": "contests",
     "title": "2027학년도 신설 공립학교 교명 공모",
     "category": "contest_general",
@@ -64304,7 +64056,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=106919",
@@ -64318,7 +64070,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4148667692359257696",
+    "id": "wevity-4169827039794880994",
     "boardType": "contests",
     "title": "국립공주대-충남대 통합대학 교명 공모",
     "category": "contest_general",
@@ -64335,7 +64087,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=106898",
@@ -64349,7 +64101,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2071131875660965891",
+    "id": "wevity-5560456801327590846",
     "boardType": "contests",
     "title": "노모어피자 캐릭터 네이밍 공모전",
     "category": "contest_art",
@@ -64366,7 +64118,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=106864",
@@ -64380,7 +64132,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7594039975243641723",
+    "id": "wevity-3170232102106568010",
     "boardType": "contests",
     "title": "2026년 고성군 청렴 슬로건 공모전",
     "category": "contest_general",
@@ -64397,7 +64149,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=25&gbn=view&gp=7&ix=106819",
@@ -64411,7 +64163,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1797901387186348953",
+    "id": "wevity-750356860171815433",
     "boardType": "contests",
     "title": "[UNIQLO] GLOBAL MANAGEMENT PROGRAM 2027",
     "category": "contest_general",
@@ -64428,7 +64180,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112583",
@@ -64442,7 +64194,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6291015645507357842",
+    "id": "wevity-4070127777735106184",
     "boardType": "contests",
     "title": "2027년 제10기 포천시 SNS 서포터즈 모집",
     "category": "contest_general",
@@ -64459,7 +64211,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112580",
@@ -64473,7 +64225,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8734182154914404963",
+    "id": "wevity-2174548838165653066",
     "boardType": "contests",
     "title": "2027년 용인시처인장애인복지관 홍보서포터즈 7기 모집",
     "category": "contest_general",
@@ -64490,7 +64242,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112571",
@@ -64504,7 +64256,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-807178383512346059",
+    "id": "wevity-6181650804209129",
     "boardType": "contests",
     "title": "[데이즈온] 건강·뷰티 서포터즈 1기 모집",
     "category": "contest_general",
@@ -64521,7 +64273,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112566",
@@ -64535,7 +64287,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2812988448226468362",
+    "id": "wevity-3661729514909910977",
     "boardType": "contests",
     "title": "[아모레퍼시픽] 에스트라 대학생 콘텐츠 크리에이터 A마스터 9기 모집",
     "category": "contest_general",
@@ -64552,7 +64304,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112553",
@@ -64566,7 +64318,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3589610038725771133",
+    "id": "wevity-4652984966572961132",
     "boardType": "contests",
     "title": "2027 경상북도 SNS 서포터즈 모집",
     "category": "contest_general",
@@ -64583,7 +64335,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112543",
@@ -64597,7 +64349,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6212967055371975439",
+    "id": "wevity-5726157034851497010",
     "boardType": "contests",
     "title": "[유유제약] 유판씨 대학생 서포터즈 1기 모집",
     "category": "contest_general",
@@ -64614,7 +64366,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112524",
@@ -64628,38 +64380,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5981959604136282962",
-    "boardType": "contests",
-    "title": "TJ 서포터즈 티플즈 12기 모집",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "TJ미디어",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "daegu",
-    "regionName": "대구광역시",
-    "location": "대구광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112509",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261123101043_4b136c8b.jpg",
-    "description": "TJ 서포터즈 티플즈 12기 모집 - TJ미디어 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "학술",
-      "대구광역시"
-    ]
-  },
-  {
-    "id": "wevity-9046835019136049292",
+    "id": "wevity-6119609024744824201",
     "boardType": "contests",
     "title": "울릉울릉 뷰(view) 파인더 1기 모집",
     "category": "contest_general",
@@ -64676,7 +64397,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112498",
@@ -64690,13 +64411,44 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1424192422642582394",
+    "id": "wevity-4598418381276751726",
     "boardType": "contests",
     "title": "2027 공소청 국민기자단 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
     "organizer": "공소청",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "daegu",
+    "regionName": "대구광역시",
+    "location": "대구광역시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112485",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261120171610_0c8aceec.jpg",
+    "description": "2027 공소청 국민기자단 모집 - 공소청 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "학술",
+      "대구광역시"
+    ]
+  },
+  {
+    "id": "wevity-3784378316793340231",
+    "boardType": "contests",
+    "title": "다나와 AI다나와 에디터 모집",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "다나와",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "ulsan",
@@ -64707,38 +64459,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112485",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261120171610_0c8aceec.jpg",
-    "description": "2027 공소청 국민기자단 모집 - 공소청 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "학술",
-      "울산광역시"
-    ]
-  },
-  {
-    "id": "wevity-1102802930527915581",
-    "boardType": "contests",
-    "title": "다나와 AI다나와 에디터 모집",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "다나와",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gyeongnam",
-    "regionName": "경상남도",
-    "location": "경상남도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112471",
@@ -64748,11 +64469,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전국대회",
       "공모전",
       "학술",
-      "경상남도"
+      "울산광역시"
     ]
   },
   {
-    "id": "wevity-1619132269605887985",
+    "id": "wevity-1726370867424071789",
     "boardType": "contests",
     "title": "경기도 청년참여기구 6기 모집 공고",
     "category": "contest_general",
@@ -64769,10 +64490,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112454",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=1&ix=112454",
     "imageUrl": "https://www.wevity.com/upload/contest/20261119100706_6e672148.jpg",
     "description": "경기도 청년참여기구 6기 모집 공고 - 경기도미래세대재단 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
@@ -64783,13 +64504,44 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3847072459213848580",
+    "id": "wevity-4368400300896873116",
     "boardType": "contests",
     "title": "국회의원 김영환 청년명예보좌관 1기 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
     "organizer": "국회의원 김영환 의원실",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "gyeongnam",
+    "regionName": "경상남도",
+    "location": "경상남도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112434",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261118120930_0a050e85.jpg",
+    "description": "국회의원 김영환 청년명예보좌관 1기 모집 - 국회의원 김영환 의원실 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "학술",
+      "경상남도"
+    ]
+  },
+  {
+    "id": "wevity-5550539819125727915",
+    "boardType": "contests",
+    "title": "한국철강협회 대학생 철강 홍보 서포터즈 철크크(철강 크리에이터 크루) 1기 모집",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "한국철강협회",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gyeongbuk",
@@ -64800,12 +64552,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112434",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261118120930_0a050e85.jpg",
-    "description": "국회의원 김영환 청년명예보좌관 1기 모집 - 국회의원 김영환 의원실 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112426",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261117181326_f763f2c3.jpg",
+    "description": "한국철강협회 대학생 철강 홍보 서포터즈 철크크(철강 크리에이터 크루) 1기 모집 - 한국철강협회 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -64814,13 +64566,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1148574243770520405",
+    "id": "wevity-5087894362607911650",
     "boardType": "contests",
-    "title": "한국철강협회 대학생 철강 홍보 서포터즈 철크크(철강 크리에이터 크루) 1기 모집",
+    "title": "[한국건설기술인협회] 제2기 청년홍보대사 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "한국철강협회",
+    "organizer": "한국건설기술인협회",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gwangju",
@@ -64831,38 +64583,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112426",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261117181326_f763f2c3.jpg",
-    "description": "한국철강협회 대학생 철강 홍보 서포터즈 철크크(철강 크리에이터 크루) 1기 모집 - 한국철강협회 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "학술",
-      "광주광역시"
-    ]
-  },
-  {
-    "id": "wevity-1590726493547170959",
-    "boardType": "contests",
-    "title": "[한국건설기술인협회] 제2기 청년홍보대사 모집",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "한국건설기술인협회",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "jeonbuk",
-    "regionName": "전북특별자치도",
-    "location": "전북특별자치도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112312",
@@ -64872,11 +64593,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전국대회",
       "공모전",
       "학술",
-      "전북특별자치도"
+      "광주광역시"
     ]
   },
   {
-    "id": "wevity-7348848171446161590",
+    "id": "wevity-8751077413423580156",
     "boardType": "contests",
     "title": "수원시 2027 e수원뉴스 시민기자 모집",
     "category": "contest_general",
@@ -64893,7 +64614,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112309",
@@ -64907,13 +64628,44 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4166352521794847980",
+    "id": "wevity-9145316470858238659",
     "boardType": "contests",
     "title": "국회의원 주진우 청년 명예보좌관 4기 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
     "organizer": "국회 주진우 의원실",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "jeonbuk",
+    "regionName": "전북특별자치도",
+    "location": "전북특별자치도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112149",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261104172200_81a1aea2.jpg",
+    "description": "국회의원 주진우 청년 명예보좌관 4기 모집 - 국회 주진우 의원실 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "학술",
+      "전북특별자치도"
+    ]
+  },
+  {
+    "id": "wevity-5230039722546295305",
+    "boardType": "contests",
+    "title": "미래에셋금융서비스 TAMS 글로벌금융인양성과정 17기 모집",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "미래에셋금융서비스",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "jeonnam",
@@ -64924,12 +64676,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112149",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261104172200_81a1aea2.jpg",
-    "description": "국회의원 주진우 청년 명예보좌관 4기 모집 - 국회 주진우 의원실 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=111546",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261020174736_9a6698f1.jpg",
+    "description": "미래에셋금융서비스 TAMS 글로벌금융인양성과정 17기 모집 - 미래에셋금융서비스 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -64938,13 +64690,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1863979131292564989",
+    "id": "wevity-6202787949484893582",
     "boardType": "contests",
-    "title": "미래에셋금융서비스 TAMS 글로벌금융인양성과정 17기 모집",
+    "title": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "미래에셋금융서비스",
+    "organizer": "CCOMA",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "jeju",
@@ -64955,12 +64707,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=111546",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261020174736_9a6698f1.jpg",
-    "description": "미래에셋금융서비스 TAMS 글로벌금융인양성과정 17기 모집 - 미래에셋금융서비스 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=110894",
+    "imageUrl": "https://www.wevity.com/upload/contest/20260910152425_17f29f0e.jpg",
+    "description": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집 - CCOMA 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -64969,13 +64721,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9137645477455112425",
+    "id": "wevity-24129504068437638",
     "boardType": "contests",
-    "title": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집",
+    "title": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "CCOMA",
+    "organizer": "THUMB",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "seoul",
@@ -64986,12 +64738,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=110894",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260910152425_17f29f0e.jpg",
-    "description": "[CCOMA] 여성 패션 브랜드 꼼마 앰버서더·서포터즈 모집 - CCOMA 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=110893",
+    "imageUrl": "https://www.wevity.com/upload/contest/20260910150919_a1ffede8.jpg",
+    "description": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집 - THUMB 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -65000,13 +64752,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8440447761499625713",
+    "id": "wevity-9035349565520078666",
     "boardType": "contests",
-    "title": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집",
+    "title": "2026 더불어민주당 은평구(을) 대학생위원회 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "THUMB",
+    "organizer": "더불어민주당 은평구(을) 대학생위원회",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gyeonggi",
@@ -65017,38 +64769,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=110893",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260910150919_a1ffede8.jpg",
-    "description": "[THUMB] 남성 패션 브랜드 덤 앰버서더·서포터즈 모집 - THUMB 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "학술",
-      "경기도"
-    ]
-  },
-  {
-    "id": "wevity-7926103380328190621",
-    "boardType": "contests",
-    "title": "2026 더불어민주당 은평구(을) 대학생위원회 모집",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "더불어민주당 은평구(을) 대학생위원회",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "incheon",
-    "regionName": "인천광역시",
-    "location": "인천광역시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=110141",
@@ -65058,11 +64779,11 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전국대회",
       "공모전",
       "학술",
-      "인천광역시"
+      "경기도"
     ]
   },
   {
-    "id": "wevity-7779644647703762388",
+    "id": "wevity-7561741507903515831",
     "boardType": "contests",
     "title": "2026 도외 유튜버 대상 제주 장기체류 콘텐츠 제작 지원",
     "category": "contest_general",
@@ -65079,7 +64800,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=109446",
@@ -65093,13 +64814,44 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3812957033787196835",
+    "id": "wevity-5420678651561747904",
     "boardType": "contests",
     "title": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
     "organizer": "더불어민주당 노원구(갑) 대학생위원회",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "incheon",
+    "regionName": "인천광역시",
+    "location": "인천광역시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=109310",
+    "imageUrl": "https://www.wevity.com/upload/contest/20260716193345_ce6bc171.jpg",
+    "description": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집 - 더불어민주당 노원구(갑) 대학생위원회 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "학술",
+      "인천광역시"
+    ]
+  },
+  {
+    "id": "wevity-7780347275102851095",
+    "boardType": "contests",
+    "title": "2026 새마을운동 청년홍보단 새럽 6기 모집",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "새마을운동중앙회",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gangwon",
@@ -65110,12 +64862,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=109310",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260716193345_ce6bc171.jpg",
-    "description": "2026 더불어민주당 노원구(갑) 대학생위원회 신규위원 모집 - 더불어민주당 노원구(갑) 대학생위원회 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=108343",
+    "imageUrl": "https://www.wevity.com/upload/contest/20260616170941_8e9fda4c.jpg",
+    "description": "2026 새마을운동 청년홍보단 새럽 6기 모집 - 새마을운동중앙회 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -65124,13 +64876,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8455177566779025581",
+    "id": "wevity-2057992897172843949",
     "boardType": "contests",
-    "title": "2026 새마을운동 청년홍보단 새럽 6기 모집",
+    "title": "2026년 건설안전 국민감시단 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "새마을운동중앙회",
+    "organizer": "국토안전관리원",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "daejeon",
@@ -65141,12 +64893,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=108343",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260616170941_8e9fda4c.jpg",
-    "description": "2026 새마을운동 청년홍보단 새럽 6기 모집 - 새마을운동중앙회 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=106515",
+    "imageUrl": "https://www.wevity.com/upload/contest/20260415053515_c6b551b8.jpg",
+    "description": "2026년 건설안전 국민감시단 모집 - 국토안전관리원 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -65155,13 +64907,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2612933696402714625",
+    "id": "wevity-1225954750477783256",
     "boardType": "contests",
-    "title": "2026년 건설안전 국민감시단 모집",
+    "title": "TJ 서포터즈 티플즈 12기 모집",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "국토안전관리원",
+    "organizer": "TJ미디어",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "sejong",
@@ -65172,12 +64924,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=106515",
-    "imageUrl": "https://www.wevity.com/upload/contest/20260415053515_c6b551b8.jpg",
-    "description": "2026년 건설안전 국민감시단 모집 - 국토안전관리원 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112509",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261123101043_4b136c8b.jpg",
+    "description": "TJ 서포터즈 티플즈 12기 모집 - TJ미디어 주최 전국 공모전 및 경진대회입니다. 분야 : 대외활동/서포터즈",
     "tags": [
       "전국대회",
       "공모전",
@@ -65186,7 +64938,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7146107009625130623",
+    "id": "wevity-5428980291203025083",
     "boardType": "contests",
     "title": "26년 하반기 이랜드크루즈 Z세대 서포터즈 모집",
     "category": "contest_general",
@@ -65203,7 +64955,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=2&ix=112314",
@@ -65217,7 +64969,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4493547777449098184",
+    "id": "wevity-7497371222892291610",
     "boardType": "contests",
     "title": "2027 남이섬세계책나라축제 대학생 홍보 서포터즈 모집 (아임나미)",
     "category": "contest_general",
@@ -65234,7 +64986,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112301",
@@ -65248,7 +65000,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3470556710099902670",
+    "id": "wevity-3216501484142966440",
     "boardType": "contests",
     "title": "큐어소나 대학생 인스타그램 서포터즈 6기 모집",
     "category": "contest_general",
@@ -65265,7 +65017,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112298",
@@ -65279,7 +65031,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4679751519039645673",
+    "id": "wevity-8582083480884855179",
     "boardType": "contests",
     "title": "Show Your Charming 자민경 글로벌 서포터즈 1기 모집",
     "category": "contest_general",
@@ -65296,7 +65048,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112260",
@@ -65310,7 +65062,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4107884753428653482",
+    "id": "wevity-732568257448332291",
     "boardType": "contests",
     "title": "[부산과학기술대학교·KNN] 2026 B-LiFE 블로그 서포터즈 모집",
     "category": "contest_stem",
@@ -65327,7 +65079,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112165",
@@ -65341,7 +65093,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-75824673270972432",
+    "id": "wevity-342597626100723080",
     "boardType": "contests",
     "title": "2026 아라뱃길 시민 서포터즈 모집",
     "category": "contest_general",
@@ -65358,7 +65110,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112161",
@@ -65372,7 +65124,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4237829405248074560",
+    "id": "wevity-2496356324592543086",
     "boardType": "contests",
     "title": "[식품의약품안전처] 제15기 누리소통기자단 모집",
     "category": "contest_general",
@@ -65389,7 +65141,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112136",
@@ -65403,7 +65155,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1512824339241216639",
+    "id": "wevity-5979987287852171392",
     "boardType": "contests",
     "title": "SOOP프레스 8기 모집",
     "category": "contest_general",
@@ -65420,7 +65172,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112035",
@@ -65434,7 +65186,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2390316841396893788",
+    "id": "wevity-8568822264728943146",
     "boardType": "contests",
     "title": "SNS 홍보단 모집(상조+가전제품 결합상품 소비자 피해예방 캠페인)",
     "category": "contest_general",
@@ -65451,7 +65203,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=112025",
@@ -65465,7 +65217,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9065496975868994513",
+    "id": "wevity-3841397582512345257",
     "boardType": "contests",
     "title": "제 19기 기상청 국민정책기자단 모집",
     "category": "contest_general",
@@ -65482,7 +65234,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111953",
@@ -65496,7 +65248,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1707798981978667191",
+    "id": "wevity-6892114890018448747",
     "boardType": "contests",
     "title": "2026 사회적기업 국제포럼 대학생 서포터즈 모집",
     "category": "contest_general",
@@ -65513,7 +65265,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111927",
@@ -65527,7 +65279,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-254532329995174772",
+    "id": "wevity-6351303309178248735",
     "boardType": "contests",
     "title": "2026 농림식품기술기획평가원 iPET 농플루언서 모집",
     "category": "contest_general",
@@ -65544,7 +65296,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111922",
@@ -65558,7 +65310,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1893616741449264853",
+    "id": "wevity-2865364644168673912",
     "boardType": "contests",
     "title": "2026 농림식품기술기획평가원 iPET 서포터즈 5기 모집",
     "category": "contest_general",
@@ -65575,7 +65327,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111921",
@@ -65589,7 +65341,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5237930801119189631",
+    "id": "wevity-5407168303590911972",
     "boardType": "contests",
     "title": "2026년 KISA 제8기 국민소통 청년참여단 모집",
     "category": "contest_general",
@@ -65606,7 +65358,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111908",
@@ -65620,7 +65372,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5506328742598562978",
+    "id": "wevity-1668402629165259025",
     "boardType": "contests",
     "title": "2027년 공주시 SNS 서포터즈 모집",
     "category": "contest_general",
@@ -65637,7 +65389,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111904",
@@ -65651,7 +65403,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5945559326633409352",
+    "id": "wevity-2043029703999614372",
     "boardType": "contests",
     "title": "[강남 아이즈 윈터 크루] 2026 강남 아이즈 미디어 윈터 페스타 공식 서포터즈 모집 공고",
     "category": "contest_general",
@@ -65668,7 +65420,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=3&ix=111889",
@@ -65682,7 +65434,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4120633862011804226",
+    "id": "wevity-897316439439174399",
     "boardType": "contests",
     "title": "[한국관광공사] 공주·부여 C-투어버스 DRT 대학생 서포터즈 모집",
     "category": "contest_general",
@@ -65699,7 +65451,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111886",
@@ -65713,7 +65465,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5280627552264267456",
+    "id": "wevity-7648421828083551439",
     "boardType": "contests",
     "title": "비클 서포터즈 비클럽 9기 모집",
     "category": "contest_general",
@@ -65730,7 +65482,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111882",
@@ -65744,7 +65496,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-155380492482473144",
+    "id": "wevity-9133579805906278260",
     "boardType": "contests",
     "title": "누크커피, 이모생각(분식) 방문형 블로그 서포터즈 모집",
     "category": "contest_general",
@@ -65761,7 +65513,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111862",
@@ -65775,7 +65527,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3952406359640604237",
+    "id": "wevity-872048585489561441",
     "boardType": "contests",
     "title": "2026년 장애인 분야 해커톤 대회 (장애 플러스 기술) 시민평가단 모집",
     "category": "contest_coding",
@@ -65792,7 +65544,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111854",
@@ -65806,7 +65558,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7294826971212860199",
+    "id": "wevity-2973076939899102157",
     "boardType": "contests",
     "title": "글로벌 Youth 앰버서더 오디션 2026",
     "category": "contest_general",
@@ -65823,7 +65575,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111828",
@@ -65837,7 +65589,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5274206804434660484",
+    "id": "wevity-5749782089740958320",
     "boardType": "contests",
     "title": "제6기 북극케어 대학생 서포터즈 모집",
     "category": "contest_coding",
@@ -65854,7 +65606,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111807",
@@ -65868,7 +65620,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-526931695128495141",
+    "id": "wevity-121053591228053164",
     "boardType": "contests",
     "title": "2026년 11월 생활무전기 정책홍보단 모집",
     "category": "contest_general",
@@ -65885,7 +65637,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111783",
@@ -65899,7 +65651,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3353590011810985004",
+    "id": "wevity-7937513041926068119",
     "boardType": "contests",
     "title": "교촌치킨 서포터즈 K-스피커스 13기 모집",
     "category": "contest_general",
@@ -65916,7 +65668,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111771",
@@ -65930,7 +65682,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9127349137486697522",
+    "id": "wevity-1898312215064918049",
     "boardType": "contests",
     "title": "풀무원샘물 하루귀리 대학생 서포터즈 2기 모집",
     "category": "contest_general",
@@ -65947,7 +65699,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111766",
@@ -65961,7 +65713,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4862321567320719488",
+    "id": "wevity-6647010182382177483",
     "boardType": "contests",
     "title": "시슐랭 프렌즈 1기 모집",
     "category": "contest_general",
@@ -65978,7 +65730,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111757",
@@ -65992,7 +65744,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9139551365528275453",
+    "id": "wevity-2675866897602449804",
     "boardType": "contests",
     "title": "[서울특별시] 2026년 하반기 시민 서포터즈 모집",
     "category": "contest_general",
@@ -66009,7 +65761,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111699",
@@ -66023,7 +65775,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4504454037103532109",
+    "id": "wevity-8955353698600312159",
     "boardType": "contests",
     "title": "[잠실크루] 롯데월드타워·몰 서포터즈 2기 모집",
     "category": "contest_general",
@@ -66040,7 +65792,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111678",
@@ -66054,7 +65806,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6057046486302269639",
+    "id": "wevity-984170625623201621",
     "boardType": "contests",
     "title": "2026 천안시마을공동체지원센터 대학생 서포터즈 모집",
     "category": "contest_general",
@@ -66071,7 +65823,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111659",
@@ -66085,7 +65837,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2291647977323770367",
+    "id": "wevity-429676964634662645",
     "boardType": "contests",
     "title": "2027년 서대문구 SNS 서포터즈 모집",
     "category": "contest_general",
@@ -66102,7 +65854,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=4&ix=111658",
@@ -66116,7 +65868,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6300332750368402835",
+    "id": "wevity-724532128654556337",
     "boardType": "contests",
     "title": "[현대자동차] H스타일리스트 14기 모집",
     "category": "contest_general",
@@ -66133,7 +65885,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111583",
@@ -66147,7 +65899,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3227901722682681827",
+    "id": "wevity-5081515597366329128",
     "boardType": "contests",
     "title": "2026 서울 한강 걷기대회 서포터즈 모집",
     "category": "contest_general",
@@ -66164,7 +65916,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111580",
@@ -66178,7 +65930,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7618886584066765445",
+    "id": "wevity-7932324382708457469",
     "boardType": "contests",
     "title": "[OPERA] 오페라 7기 서포터즈 모집",
     "category": "contest_general",
@@ -66195,7 +65947,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111555",
@@ -66209,7 +65961,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6208473243079376518",
+    "id": "wevity-318664308333226926",
     "boardType": "contests",
     "title": "[러블리페이퍼] 손수레 정비봉사단 러블리페어 모집",
     "category": "contest_general",
@@ -66226,7 +65978,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111533",
@@ -66240,7 +65992,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5638159675021721849",
+    "id": "wevity-2104092602166463201",
     "boardType": "contests",
     "title": "[인디에프] BIND 서포터즈 1기 모집",
     "category": "contest_general",
@@ -66257,7 +66009,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111485",
@@ -66271,7 +66023,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8813917975586821086",
+    "id": "wevity-4290890905076247366",
     "boardType": "contests",
     "title": "서울리거피부과 아임서울(더마코스메틱) 아임러버 서포터즈12기 모집",
     "category": "contest_general",
@@ -66288,7 +66040,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111475",
@@ -66302,7 +66054,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4919519977051445606",
+    "id": "wevity-5998619243388198328",
     "boardType": "contests",
     "title": "2026 USF 울산스타트업페스타 서포터즈 모집",
     "category": "contest_general",
@@ -66319,7 +66071,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111450",
@@ -66333,7 +66085,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5490933035145080854",
+    "id": "wevity-482237878379288002",
     "boardType": "contests",
     "title": "[dejavu] 데자뷰 7기 서포터즈 모집",
     "category": "contest_general",
@@ -66350,7 +66102,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111410",
@@ -66364,7 +66116,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6204500362989819574",
+    "id": "wevity-8102953635828314090",
     "boardType": "contests",
     "title": "[기후부/한국생태관광협회] 제13기 생태관광 영리더스클럽 서포터즈 모집",
     "category": "contest_general",
@@ -66381,7 +66133,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111391",
@@ -66395,7 +66147,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7991893309890355105",
+    "id": "wevity-657655851705176895",
     "boardType": "contests",
     "title": "LG 대국민 미소 사진 공모전 - 스마일 모먼트",
     "category": "contest_music",
@@ -66412,7 +66164,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111311",
@@ -66426,7 +66178,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-574195432854637889",
+    "id": "wevity-1898604157386802406",
     "boardType": "contests",
     "title": "[타라티피에스] 툴디 서포터즈 14기 모집",
     "category": "contest_general",
@@ -66443,7 +66195,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111297",
@@ -66457,7 +66209,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8700426839233347873",
+    "id": "wevity-5062446986027631087",
     "boardType": "contests",
     "title": "퓨어무브 대학생 서포터즈 １기 모집",
     "category": "contest_general",
@@ -66474,7 +66226,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111288",
@@ -66488,7 +66240,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4723380705253687261",
+    "id": "wevity-8128542418404813790",
     "boardType": "contests",
     "title": "HAEMO(해모) 라이프스타일 서포터즈 1기 모집",
     "category": "contest_general",
@@ -66505,7 +66257,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=5&ix=111256",
@@ -66519,7 +66271,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2729113270841221815",
+    "id": "wevity-4656899893610651719",
     "boardType": "contests",
     "title": "ICNX 2026 공식 서포터즈(대학생 기자단) 모집",
     "category": "contest_general",
@@ -66536,7 +66288,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111200",
@@ -66550,7 +66302,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2376410696191870913",
+    "id": "wevity-8590801393379763899",
     "boardType": "contests",
     "title": "벨르랑코 서포터즈 8기 모집",
     "category": "contest_general",
@@ -66567,7 +66319,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111197",
@@ -66581,7 +66333,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5194959522700034875",
+    "id": "wevity-8927421289071807972",
     "boardType": "contests",
     "title": "2026 제9회 대한민국패럴스마트폰영화제 대학생기자단 제7기 모집",
     "category": "contest_general",
@@ -66598,7 +66350,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111189",
@@ -66612,7 +66364,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5411343522613229315",
+    "id": "wevity-7551266778324438686",
     "boardType": "contests",
     "title": "2026 한동 국제 뽱 페스티벌을 알릴 뽱 크루 서포터즈 모집",
     "category": "contest_general",
@@ -66629,7 +66381,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111150",
@@ -66643,7 +66395,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4759350145293774241",
+    "id": "wevity-5553761201713550688",
     "boardType": "contests",
     "title": "스파크업 : 모두의 에너지 (에너지 창업 경연대회)",
     "category": "contest_music",
@@ -66660,7 +66412,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111148",
@@ -66674,7 +66426,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2868379708152408844",
+    "id": "wevity-2633762974882921308",
     "boardType": "contests",
     "title": "[아름다운 가게] 위아자 나눔위크 2026 지구체육관 서포터즈(STAFF) 모집",
     "category": "contest_general",
@@ -66691,7 +66443,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111139",
@@ -66705,7 +66457,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1184433591693566782",
+    "id": "wevity-5271970353503538081",
     "boardType": "contests",
     "title": "2026년 중앙행정기관 청년정책평가단 모집",
     "category": "contest_general",
@@ -66722,7 +66474,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111117",
@@ -66736,7 +66488,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-908821041378330638",
+    "id": "wevity-5725442096941561949",
     "boardType": "contests",
     "title": "2026 진주국제재즈페스티벌 서포터즈 JJ프렌즈 모집",
     "category": "contest_general",
@@ -66753,7 +66505,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111063",
@@ -66767,7 +66519,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4393871008497099613",
+    "id": "wevity-2290899801460957517",
     "boardType": "contests",
     "title": "아동·청소년 온라인 성착취 예방을 위한 대학생 안심온지킴이 서포터즈 모집",
     "category": "contest_general",
@@ -66784,7 +66536,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111057",
@@ -66798,7 +66550,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3863485358300747421",
+    "id": "wevity-4096205674207598782",
     "boardType": "contests",
     "title": "한국지식재산보호원 서포터즈 IP 서폿 2기 모집",
     "category": "contest_general",
@@ -66815,7 +66567,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111056",
@@ -66829,7 +66581,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2378197582411417855",
+    "id": "wevity-2211943566631336793",
     "boardType": "contests",
     "title": "2026 바이오미래포럼 대학생 서포터즈 모집",
     "category": "contest_stem",
@@ -66846,7 +66598,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111054",
@@ -66860,7 +66612,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3740991665631187737",
+    "id": "wevity-752137470626254753",
     "boardType": "contests",
     "title": "언니의파우치 서포터즈 14기 모집",
     "category": "contest_general",
@@ -66877,7 +66629,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111049",
@@ -66891,7 +66643,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8703652934610816037",
+    "id": "wevity-8686706969220367211",
     "boardType": "contests",
     "title": "2026 대한민국 관광기념품 박람회 서포터즈 모집",
     "category": "contest_general",
@@ -66908,7 +66660,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=111040",
@@ -66922,7 +66674,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6320343677370244871",
+    "id": "wevity-5261242055549939491",
     "boardType": "contests",
     "title": "[KOTMI] 한국섬유기계융합연구원 대학생 서포터즈 1기 KOTMATE 모집",
     "category": "contest_general",
@@ -66939,7 +66691,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=6&ix=110987",
@@ -66953,7 +66705,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3641203182643451583",
+    "id": "wevity-449774875203815448",
     "boardType": "contests",
     "title": "대구경북 청년노동인권사업단 서포터즈 YoungLaborClub 1기 모집",
     "category": "contest_general",
@@ -66970,7 +66722,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110979",
@@ -66984,7 +66736,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2744589580106469891",
+    "id": "wevity-5942358059454533029",
     "boardType": "contests",
     "title": "2026 제2기 가축위생방역지원본부 서포터즈 모집",
     "category": "contest_general",
@@ -67001,7 +66753,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110972",
@@ -67015,7 +66767,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3702605307947317480",
+    "id": "wevity-468792675650901943",
     "boardType": "contests",
     "title": "펑크린 대학생 서포터즈 펑~크린에이터 2기 모집",
     "category": "contest_general",
@@ -67032,7 +66784,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110967",
@@ -67046,7 +66798,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2171974871547563065",
+    "id": "wevity-3252948222516359203",
     "boardType": "contests",
     "title": "SPONUVA 대학생 서포터즈 스포터즈 1기 모집",
     "category": "contest_general",
@@ -67063,7 +66815,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110949",
@@ -67077,7 +66829,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6777566737506803494",
+    "id": "wevity-4173790215059873241",
     "boardType": "contests",
     "title": "에픽민트 서포터즈 EPIC CREW 1기 모집",
     "category": "contest_general",
@@ -67094,7 +66846,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110947",
@@ -67108,7 +66860,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3051451001770437184",
+    "id": "wevity-2002686014744607994",
     "boardType": "contests",
     "title": "2026 한글주간 한글 지킴이 한글주간 누리꾼 4기 모집",
     "category": "contest_general",
@@ -67125,7 +66877,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110928",
@@ -67139,7 +66891,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7069137466140228891",
+    "id": "wevity-5814538905922207931",
     "boardType": "contests",
     "title": "제15회 이데일리 W페스타 서포터즈 모집",
     "category": "contest_general",
@@ -67156,7 +66908,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110860",
@@ -67170,7 +66922,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1306319700620442331",
+    "id": "wevity-8613387228190273868",
     "boardType": "contests",
     "title": "자원순환실천인증 단체 대항전 챌린지",
     "category": "contest_general",
@@ -67187,7 +66939,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110852",
@@ -67201,7 +66953,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8081714083919402271",
+    "id": "wevity-2354823802346157330",
     "boardType": "contests",
     "title": "2026 킹콩크랩 서포터즈 모집",
     "category": "contest_general",
@@ -67218,7 +66970,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110851",
@@ -67232,7 +66984,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7079009555224389908",
+    "id": "wevity-4918507936863130503",
     "boardType": "contests",
     "title": "[우체국물류지원단] 공정채용 강화를 위한 대국민 채용전형 모니터링단 모집",
     "category": "contest_general",
@@ -67249,7 +67001,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110827",
@@ -67263,7 +67015,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4603404383944294775",
+    "id": "wevity-2788550206588728311",
     "boardType": "contests",
     "title": "한국도로공사 대구경북본부 온라인 고객 패널 로드톡 1기 모집",
     "category": "contest_general",
@@ -67280,7 +67032,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110790",
@@ -67294,7 +67046,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8157494852006204657",
+    "id": "wevity-6740999312058750761",
     "boardType": "contests",
     "title": "제8기 FiPA 시민참여혁신단 공개 모집",
     "category": "contest_general",
@@ -67311,7 +67063,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110764",
@@ -67325,7 +67077,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8599873866710763796",
+    "id": "wevity-2918279716649422885",
     "boardType": "contests",
     "title": "2026년 강원랜드 국민혁신단 모집 공고",
     "category": "contest_general",
@@ -67342,7 +67094,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110728",
@@ -67356,7 +67108,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7424908769414340546",
+    "id": "wevity-6257203177672424344",
     "boardType": "contests",
     "title": "HYUNDAI MOTORSTUDIO BUSAN 대학생 서포터즈 모집",
     "category": "contest_general",
@@ -67373,7 +67125,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110718",
@@ -67387,7 +67139,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3859712899389076796",
+    "id": "wevity-4139870335855850926",
     "boardType": "contests",
     "title": "2026 포항국제음악제 POCO 서포터즈 모집",
     "category": "contest_music",
@@ -67404,7 +67156,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=27&gbn=view&gp=7&ix=110717",
@@ -67418,7 +67170,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5718898994990731826",
+    "id": "wevity-6373919856694725637",
     "boardType": "contests",
     "title": "AI·공공데이터·정보공개 대국민 혁신 아이디어 공모전",
     "category": "contest_general",
@@ -67435,7 +67187,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112568",
@@ -67449,7 +67201,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7768876813705007059",
+    "id": "wevity-5612706602568827659",
     "boardType": "contests",
     "title": "2026 제5회 대국민 K-water AI 경진대회",
     "category": "contest_general",
@@ -67466,7 +67218,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112565",
@@ -67480,7 +67232,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5791215022852862598",
+    "id": "wevity-1013148777247081196",
     "boardType": "contests",
     "title": "대구광역시 남구 AI 행정혁신 경진대회",
     "category": "contest_general",
@@ -67497,7 +67249,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112549",
@@ -67511,38 +67263,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8207816476318365432",
-    "boardType": "contests",
-    "title": "Build with Qwen: AutoRAG Hackathon 2026",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "알리바바 클라우드, Markr, 브레인크루",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "gyeongbuk",
-    "regionName": "경상북도",
-    "location": "경상북도 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112518",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261123152853_cefc5980.jpg",
-    "description": "Build with Qwen: AutoRAG Hackathon 2026 - 알리바바 클라우드, Markr, 브레인크루 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "디자인",
-      "경상북도"
-    ]
-  },
-  {
-    "id": "wevity-3313392035379744363",
+    "id": "wevity-3413899670335158415",
     "boardType": "contests",
     "title": "2026년 서울교육 AI 활용 공모전",
     "category": "contest_general",
@@ -67559,7 +67280,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112438",
@@ -67573,38 +67294,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4740279846877687598",
-    "boardType": "contests",
-    "title": "2026 서울관광 프롬프톤",
-    "category": "contest_general",
-    "categoryName": "종합 아이디어공모",
-    "badge": "🏆 종합공모전",
-    "organizer": "서울관광재단",
-    "sourceType": "wevity_contest",
-    "sourceLabel": "공모전 전문플랫폼 연동",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 및 전국 온라인 접수",
-    "startDate": "2026-10-15",
-    "endDate": "2026-12-15",
-    "applyStartDate": "2026-10-15",
-    "applyEndDate": "2026-11-30",
-    "status": "applying",
-    "dday": "D-1",
-    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
-    "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112294",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261110165618_18e9508d.jpg",
-    "description": "2026 서울관광 프롬프톤 - 서울관광재단 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
-    "tags": [
-      "전국대회",
-      "공모전",
-      "디자인",
-      "서울특별시"
-    ]
-  },
-  {
-    "id": "wevity-7271158343481184960",
+    "id": "wevity-6469592433789651654",
     "boardType": "contests",
     "title": "세종사이버대학교 전국민 AI 공모전 (AI 불씨)",
     "category": "contest_general",
@@ -67621,7 +67311,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112285",
@@ -67635,7 +67325,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1425137325723280635",
+    "id": "wevity-431925229845159791",
     "boardType": "contests",
     "title": "2026 대구 로컬AI그라운드 - 지역문제 해결형 AI활용 경진대회",
     "category": "contest_general",
@@ -67652,7 +67342,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112236",
@@ -67666,13 +67356,44 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1150119751460917413",
+    "id": "wevity-7901788676182051049",
     "boardType": "contests",
     "title": "[한국체육산업개발(주)] 공공데이터 활용 경진대회",
     "category": "contest_coding",
     "categoryName": "AI·코딩·SW대회",
     "badge": "💻 AI·코딩대회",
     "organizer": "한국체육산업개발(주)",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "gyeongbuk",
+    "regionName": "경상북도",
+    "location": "경상북도 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112160",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261104180334_5f92ef27.jpg",
+    "description": "[한국체육산업개발(주)] 공공데이터 활용 경진대회 - 한국체육산업개발(주) 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "디자인",
+      "경상북도"
+    ]
+  },
+  {
+    "id": "wevity-2254977019973821511",
+    "boardType": "contests",
+    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "중앙대학교",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "gwangju",
@@ -67683,12 +67404,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112160",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261104180334_5f92ef27.jpg",
-    "description": "[한국체육산업개발(주)] 공공데이터 활용 경진대회 - 한국체육산업개발(주) 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261020150958_ad67dec7.jpg",
+    "description": "2026 AI 플레이 콘텐츠 제작 공모전 - 중앙대학교 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
     "tags": [
       "전국대회",
       "공모전",
@@ -67697,13 +67418,13 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1903777339517568104",
+    "id": "wevity-11018593031999728",
     "boardType": "contests",
-    "title": "2026 AI 플레이 콘텐츠 제작 공모전",
+    "title": "Build with Qwen: AutoRAG Hackathon 2026",
     "category": "contest_general",
     "categoryName": "종합 아이디어공모",
     "badge": "🏆 종합공모전",
-    "organizer": "중앙대학교",
+    "organizer": "알리바바 클라우드, Markr, 브레인크루",
     "sourceType": "wevity_contest",
     "sourceLabel": "공모전 전문플랫폼 연동",
     "region": "jeonbuk",
@@ -67714,12 +67435,12 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
-    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=111800",
-    "imageUrl": "https://www.wevity.com/upload/contest/20261020150958_ad67dec7.jpg",
-    "description": "2026 AI 플레이 콘텐츠 제작 공모전 - 중앙대학교 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112518",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261123152853_cefc5980.jpg",
+    "description": "Build with Qwen: AutoRAG Hackathon 2026 - 알리바바 클라우드, Markr, 브레인크루 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
     "tags": [
       "전국대회",
       "공모전",
@@ -67728,7 +67449,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5094777567436882134",
+    "id": "wevity-8899646147988649055",
+    "boardType": "contests",
+    "title": "2026 서울관광 프롬프톤",
+    "category": "contest_general",
+    "categoryName": "종합 아이디어공모",
+    "badge": "🏆 종합공모전",
+    "organizer": "서울관광재단",
+    "sourceType": "wevity_contest",
+    "sourceLabel": "공모전 전문플랫폼 연동",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 및 전국 온라인 접수",
+    "startDate": "2026-10-15",
+    "endDate": "2026-12-15",
+    "applyStartDate": "2026-10-15",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "dday": "D-Day (오늘마감)",
+    "targetAudience": "전국 유·초·중·고등학생 및 청소년",
+    "fee": "무료 (온라인 접수)",
+    "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=1&ix=112294",
+    "imageUrl": "https://www.wevity.com/upload/contest/20261110165618_18e9508d.jpg",
+    "description": "2026 서울관광 프롬프톤 - 서울관광재단 주최 전국 공모전 및 경진대회입니다. 분야 : 웹/모바일/IT",
+    "tags": [
+      "전국대회",
+      "공모전",
+      "디자인",
+      "서울특별시"
+    ]
+  },
+  {
+    "id": "wevity-6110317532600291876",
     "boardType": "contests",
     "title": "AI 달인의 꿀팁 챌린지 시즌4",
     "category": "contest_stem",
@@ -67745,7 +67497,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=112049",
@@ -67759,7 +67511,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9150073548710532077",
+    "id": "wevity-900438468294894296",
     "boardType": "contests",
     "title": "2026 성평등 AI 벤치마크 챌린지 참가팀 모집",
     "category": "contest_general",
@@ -67776,7 +67528,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=112029",
@@ -67790,7 +67542,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3263598531298409177",
+    "id": "wevity-808111135820689794",
     "boardType": "contests",
     "title": "LOTTE AX CHALLENGE 2026",
     "category": "contest_general",
@@ -67807,7 +67559,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=112027",
@@ -67821,7 +67573,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-529667382538792567",
+    "id": "wevity-6179346183031752425",
     "boardType": "contests",
     "title": "[CJ제일제당] 햇반 30주년 AI 공모전 (갓 지은 AI디어)",
     "category": "contest_general",
@@ -67838,7 +67590,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111912",
@@ -67852,7 +67604,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6740778427787901487",
+    "id": "wevity-7363440043536751121",
     "boardType": "contests",
     "title": "2026년도 대한민국 SW기술대상 및 IT 아키텍처대상",
     "category": "contest_coding",
@@ -67869,7 +67621,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111850",
@@ -67883,7 +67635,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1214718984197781775",
+    "id": "wevity-6479724123357378171",
     "boardType": "contests",
     "title": "2026 한림 G-Lab@동해 AI활용 지역문제해결 해커톤",
     "category": "contest_coding",
@@ -67900,7 +67652,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111843",
@@ -67914,7 +67666,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8426830893357165546",
+    "id": "wevity-2372225508912555235",
     "boardType": "contests",
     "title": "제2회 2026 대한민국 AI 창조공모대전",
     "category": "contest_art",
@@ -67931,7 +67683,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111837",
@@ -67945,7 +67697,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-149479370072248686",
+    "id": "wevity-8175059928285305197",
     "boardType": "contests",
     "title": "현대자동차그룹 차량용 앱 개발 공모전",
     "category": "contest_coding",
@@ -67962,7 +67714,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111802",
@@ -67976,7 +67728,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2354330868283792126",
+    "id": "wevity-7272921983313647351",
     "boardType": "contests",
     "title": "[세종사이버대학교 AI실무활용학과] 한국 고전 설화 또는 전래동화 캐릭터의 재해석 공모전",
     "category": "contest_art",
@@ -67993,7 +67745,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111797",
@@ -68007,7 +67759,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7992974103484424676",
+    "id": "wevity-2027147401941749814",
     "boardType": "contests",
     "title": "2026 K-AWARDS DIGITAL EXCELLENCE AWARDS",
     "category": "contest_general",
@@ -68024,7 +67776,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111765",
@@ -68038,7 +67790,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1427064448657139674",
+    "id": "wevity-6361383337998358833",
     "boardType": "contests",
     "title": "2026 AI 해킹 방어 대회(ACDC) 참가자 모집",
     "category": "contest_stem",
@@ -68055,7 +67807,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111752",
@@ -68069,7 +67821,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3989779502016596591",
+    "id": "wevity-1239009089006879665",
     "boardType": "contests",
     "title": "AI 달인의 꿀팁 챌린지 시즌3",
     "category": "contest_stem",
@@ -68086,7 +67838,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111747",
@@ -68100,7 +67852,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9139863827777872919",
+    "id": "wevity-2735665372062791141",
     "boardType": "contests",
     "title": "2026 동해시 AI 활용 해커톤 대회",
     "category": "contest_coding",
@@ -68117,7 +67869,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=2&ix=111734",
@@ -68131,7 +67883,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7600096287294172901",
+    "id": "wevity-5989370312903623300",
     "boardType": "contests",
     "title": "화이트햇 2026 국방 사이버보안 콘테스트",
     "category": "contest_general",
@@ -68148,7 +67900,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111682",
@@ -68162,7 +67914,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4770492771198621783",
+    "id": "wevity-3035960780387094382",
     "boardType": "contests",
     "title": "나랏돈 50조 찾기 프로젝트 - 나라장터 해커톤",
     "category": "contest_coding",
@@ -68179,7 +67931,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111588",
@@ -68193,7 +67945,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4686022673821511706",
+    "id": "wevity-3491815146308268915",
     "boardType": "contests",
     "title": "2026 대구광역시 기후·환경·탄소중립 공공 데이터 AI 활용대회",
     "category": "contest_general",
@@ -68210,7 +67962,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111567",
@@ -68224,7 +67976,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6854429341163258277",
+    "id": "wevity-8964923511252746999",
     "boardType": "contests",
     "title": "[서울대학교 창업지원단·H1R AI] 2026 SNU X Croche AI 앱 해커톤",
     "category": "contest_coding",
@@ -68241,7 +67993,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111322",
@@ -68255,7 +68007,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7756269547325921312",
+    "id": "wevity-345667153895136895",
     "boardType": "contests",
     "title": "충청북도 과학여행 이야기 AI 이미지‧영상 공모전",
     "category": "contest_stem",
@@ -68272,7 +68024,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111279",
@@ -68286,7 +68038,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-420945763147176518",
+    "id": "wevity-7020278881888582246",
     "boardType": "contests",
     "title": "과학기술문화 활동가 AI콘텐츠 경진대회",
     "category": "contest_stem",
@@ -68303,7 +68055,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111278",
@@ -68317,7 +68069,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1229373307239655464",
+    "id": "wevity-3840149439498221294",
     "boardType": "contests",
     "title": "SK하이닉스 AI 해커톤 2026",
     "category": "contest_coding",
@@ -68334,7 +68086,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111265",
@@ -68348,7 +68100,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5467587790299840343",
+    "id": "wevity-4307902171213631466",
     "boardType": "contests",
     "title": "[방송미디어통신위원회] 생성형 AI 위험성 찾기 이벤트 시즌3",
     "category": "contest_general",
@@ -68365,7 +68117,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111185",
@@ -68379,7 +68131,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3158106793465390255",
+    "id": "wevity-1560493511221744337",
     "boardType": "contests",
     "title": "2026 고용24 국민참여 AI 고용서비스 발굴 온라인 해커톤",
     "category": "contest_coding",
@@ -68396,7 +68148,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111124",
@@ -68410,7 +68162,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3210873463178798438",
+    "id": "wevity-2644244633796671728",
     "boardType": "contests",
     "title": "2026년 국립강원전문과학관 AI경진대회 (동화책 만들기, 4컷 과학만화 만들기)",
     "category": "contest_stem",
@@ -68427,7 +68179,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=3&ix=111122",
@@ -68441,7 +68193,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7607986773416283241",
+    "id": "wevity-5963460080136808945",
     "boardType": "contests",
     "title": "한국택견협회 X 반크(VANK) 택견 AI 콘텐츠 발굴 대회",
     "category": "contest_general",
@@ -68458,7 +68210,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=111047",
@@ -68472,7 +68224,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7074903393609130290",
+    "id": "wevity-1319671277560106543",
     "boardType": "contests",
     "title": "공공 웹사이트 불법광고 탐지 도구 개발 공모전",
     "category": "contest_coding",
@@ -68489,7 +68241,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110998",
@@ -68503,7 +68255,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2748140382241343481",
+    "id": "wevity-711041667768558009",
     "boardType": "contests",
     "title": "2026 KoMaP AI 경진대회",
     "category": "contest_general",
@@ -68520,7 +68272,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110953",
@@ -68534,7 +68286,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5325391480427390577",
+    "id": "wevity-4918520601309104491",
     "boardType": "contests",
     "title": "SDU COSS와 함께하는 소개딩 (소프트웨어 개발보안 시큐어코딩 경진대회)",
     "category": "contest_coding",
@@ -68551,7 +68303,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110836",
@@ -68565,7 +68317,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1377797363571973",
+    "id": "wevity-5497406434893123035",
     "boardType": "contests",
     "title": "2026 추계학술대회 대학생 ERP 아이디어 공모전",
     "category": "contest_general",
@@ -68582,7 +68334,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110710",
@@ -68596,7 +68348,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7509480243310923194",
+    "id": "wevity-1608177691029632103",
     "boardType": "contests",
     "title": "2026년 스포츠토토 숏폼 공모전",
     "category": "contest_music",
@@ -68613,7 +68365,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110678",
@@ -68627,7 +68379,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8156417599059451289",
+    "id": "wevity-3031703393080905275",
     "boardType": "contests",
     "title": "2026 데이터+AI 혁신챌린지 데이터안심구역 경진대회",
     "category": "contest_stem",
@@ -68644,7 +68396,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110659",
@@ -68658,7 +68410,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-47345060702812978",
+    "id": "wevity-3413843735846360891",
     "boardType": "contests",
     "title": "[문화체육관광부×한국문화정보원] 문화데이터 활용 영상 제작 AI 챌린지",
     "category": "contest_music",
@@ -68675,7 +68427,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110633",
@@ -68689,7 +68441,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3882138244487755202",
+    "id": "wevity-6193643757212085995",
     "boardType": "contests",
     "title": "2026 0924영상제 영상 공모전",
     "category": "contest_music",
@@ -68706,7 +68458,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110585",
@@ -68720,7 +68472,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5998592703967362191",
+    "id": "wevity-7913454812077898087",
     "boardType": "contests",
     "title": "제2회 성남 x KAIST AI경진대회 참가자 모집",
     "category": "contest_general",
@@ -68737,7 +68489,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110576",
@@ -68751,7 +68503,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2043945606679961657",
+    "id": "wevity-1762987589175301494",
     "boardType": "contests",
     "title": "(iM뱅크) 2026 AI Blookchain 경진대회",
     "category": "contest_general",
@@ -68768,7 +68520,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110360",
@@ -68782,7 +68534,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3342636486315023442",
+    "id": "wevity-6244807711047212162",
     "boardType": "contests",
     "title": "제6회 우리은행 모의해킹 경진대회",
     "category": "contest_general",
@@ -68799,7 +68551,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=4&ix=110355",
@@ -68813,7 +68565,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2366512172566498312",
+    "id": "wevity-2460907425334007464",
     "boardType": "contests",
     "title": "AI 달인 100 챌린지",
     "category": "contest_stem",
@@ -68830,7 +68582,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110273",
@@ -68844,7 +68596,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5466844776094673174",
+    "id": "wevity-275669331801175408",
     "boardType": "contests",
     "title": "제1회 AI금융빅데이터플랫폼 소비데이터 활용 아이디어 공모전",
     "category": "contest_general",
@@ -68861,7 +68613,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110264",
@@ -68875,7 +68627,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7552753295899934583",
+    "id": "wevity-5184680248065206079",
     "boardType": "contests",
     "title": "2026 청소년 AI 콘텐츠 경진대회 YACOF",
     "category": "contest_general",
@@ -68892,7 +68644,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110070",
@@ -68906,7 +68658,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-965313395133242360",
+    "id": "wevity-4721107431670064571",
     "boardType": "contests",
     "title": "2026 AI로 금산 창작물 공모전",
     "category": "contest_general",
@@ -68923,7 +68675,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110053",
@@ -68937,7 +68689,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6058929064687449592",
+    "id": "wevity-7124905649829555691",
     "boardType": "contests",
     "title": "2026 전남광주 청년(YOUTH) AI 솔버톤",
     "category": "contest_general",
@@ -68954,7 +68706,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110040",
@@ -68968,7 +68720,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1953690349217860287",
+    "id": "wevity-8125663728508858628",
     "boardType": "contests",
     "title": "[대통령직속 빛의 위원회] 빛의 혁명 상징 디자인 공모전",
     "category": "contest_music",
@@ -68985,7 +68737,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110012",
@@ -68999,7 +68751,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-692855303934515476",
+    "id": "wevity-8268077608679875268",
     "boardType": "contests",
     "title": "모두의 AI 실험실 AI 서비스 경진대회",
     "category": "contest_stem",
@@ -69016,7 +68768,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=110003",
@@ -69030,7 +68782,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4700614375054762509",
+    "id": "wevity-5018306309004099997",
     "boardType": "contests",
     "title": "KB스타즈 여자프로농구단 대학생 홍보대사 16기 모집",
     "category": "contest_music",
@@ -69047,7 +68799,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109974",
@@ -69061,7 +68813,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2179875953871288428",
+    "id": "wevity-9051740626660250005",
     "boardType": "contests",
     "title": "2026년 안양시 공공데이터・AI 활용 대학생 경진대회",
     "category": "contest_general",
@@ -69078,7 +68830,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109958",
@@ -69092,7 +68844,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-342133751347705074",
+    "id": "wevity-4523629222280608940",
     "boardType": "contests",
     "title": "2026년 공무원연금공단 AI•공공데이터 대국민 시각화 경진대회",
     "category": "contest_general",
@@ -69109,7 +68861,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109956",
@@ -69123,7 +68875,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6822132112327658538",
+    "id": "wevity-7020652837961410871",
     "boardType": "contests",
     "title": "국립광주과학관 2026 마이AI랩 AI-이음 프로젝트 공모전",
     "category": "contest_stem",
@@ -69140,7 +68892,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109905",
@@ -69154,7 +68906,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1708429421778034364",
+    "id": "wevity-7973980896413600348",
     "boardType": "contests",
     "title": "2026 한국관광 데이터랩 활용 경진대회",
     "category": "contest_general",
@@ -69171,7 +68923,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109888",
@@ -69185,7 +68937,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8266597742758242147",
+    "id": "wevity-6776445480138330483",
     "boardType": "contests",
     "title": "제8회 오티콘챌린지 공모전",
     "category": "contest_art",
@@ -69202,7 +68954,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109883",
@@ -69216,7 +68968,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-9124531858204752276",
+    "id": "wevity-7497766064517571571",
     "boardType": "contests",
     "title": "[국가정보원] 2026 사이버공격방어대회 참가자 모집",
     "category": "contest_general",
@@ -69233,7 +68985,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109851",
@@ -69247,7 +68999,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4460059500817738713",
+    "id": "wevity-8881882733516086679",
     "boardType": "contests",
     "title": "2026 판타지아대구페스타 AI 콘텐츠 공모전",
     "category": "contest_general",
@@ -69264,7 +69016,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=5&ix=109792",
@@ -69278,7 +69030,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5206817159097236597",
+    "id": "wevity-3320270933742374858",
     "boardType": "contests",
     "title": "지능형 홈(AI@Home) matter AX Sprint 2026(개발자 해커톤)",
     "category": "contest_coding",
@@ -69295,7 +69047,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109674",
@@ -69309,7 +69061,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-1355292229472036967",
+    "id": "wevity-3001337990173187797",
     "boardType": "contests",
     "title": "일상을 바꾸는 한 줄 SKT 모두의 promp.T 공모전",
     "category": "contest_general",
@@ -69326,7 +69078,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109554",
@@ -69340,7 +69092,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3190500555470961527",
+    "id": "wevity-3163540429449412867",
     "boardType": "contests",
     "title": "[NHN] 게임 X AI 해커톤 (NAN2026)",
     "category": "contest_coding",
@@ -69357,7 +69109,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109182",
@@ -69371,7 +69123,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6589471889363875452",
+    "id": "wevity-6180318312216298822",
     "boardType": "contests",
     "title": "[방송미디어통신위원회] 더나은 생성형 AI 서비스 만들기 경진대회 시즌1",
     "category": "contest_general",
@@ -69388,7 +69140,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109174",
@@ -69402,7 +69154,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7988187651089439338",
+    "id": "wevity-2352887183836063566",
     "boardType": "contests",
     "title": "2026 HACKSIUM BUSAN (동남권 특화산업 시나리오 기반 해킹방어대회)",
     "category": "contest_writing",
@@ -69419,7 +69171,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109162",
@@ -69433,7 +69185,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2036060206189852782",
+    "id": "wevity-131235569058568680",
     "boardType": "contests",
     "title": "제2회 매일유업 대학생 AI 영상 공모전",
     "category": "contest_music",
@@ -69450,7 +69202,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109144",
@@ -69464,7 +69216,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7786480293596724134",
+    "id": "wevity-2441057844148620574",
     "boardType": "contests",
     "title": "2026 대전 AI 영상 공모전",
     "category": "contest_music",
@@ -69481,7 +69233,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109142",
@@ -69495,7 +69247,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4180444234645619541",
+    "id": "wevity-6388846531613324285",
     "boardType": "contests",
     "title": "2026 관광데이터 활용 공모전(웹ㆍ앱 구현 부문)",
     "category": "contest_coding",
@@ -69512,7 +69264,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=109032",
@@ -69526,7 +69278,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3341705648549973202",
+    "id": "wevity-6049979804544706040",
     "boardType": "contests",
     "title": "2026 D-Robotics Innovation Contest",
     "category": "contest_general",
@@ -69543,7 +69295,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=108984",
@@ -69557,7 +69309,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5447328610455451047",
+    "id": "wevity-763027495022935341",
     "boardType": "contests",
     "title": "제4회 NAVER OGQ마켓 AI Competition 대회",
     "category": "contest_general",
@@ -69574,7 +69326,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=108830",
@@ -69588,7 +69340,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4405187504452494752",
+    "id": "wevity-7761680665748077521",
     "boardType": "contests",
     "title": "2026 호남 IS 코딩챌린지",
     "category": "contest_coding",
@@ -69605,7 +69357,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=108794",
@@ -69619,7 +69371,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-2833912374645737313",
+    "id": "wevity-5035789349741918249",
     "boardType": "contests",
     "title": "제4회 스마트축산 AI 경진대회",
     "category": "contest_general",
@@ -69636,7 +69388,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=6&ix=108767",
@@ -69650,7 +69402,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4140892118145297400",
+    "id": "wevity-3533851455258442297",
     "boardType": "contests",
     "title": "SNU AI Challenge 2026",
     "category": "contest_general",
@@ -69667,7 +69419,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108754",
@@ -69681,7 +69433,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6883141437541603375",
+    "id": "wevity-4918164321161745954",
     "boardType": "contests",
     "title": "제2회 한국수목원정원관리원 AI 활용 콘텐츠 공모전",
     "category": "contest_general",
@@ -69698,7 +69450,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108752",
@@ -69712,7 +69464,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6120113036525978033",
+    "id": "wevity-6487641352104901383",
     "boardType": "contests",
     "title": "MOVE AI CHALLENGE 2026 - 물류 AI 아이디어 구현 해커톤",
     "category": "contest_coding",
@@ -69729,7 +69481,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108702",
@@ -69743,7 +69495,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-6249169665562874839",
+    "id": "wevity-2756713669010928072",
     "boardType": "contests",
     "title": "코웨이 비렉스 AI 영상 광고 · 숏폼 공모전",
     "category": "contest_music",
@@ -69760,7 +69512,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108662",
@@ -69774,7 +69526,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7385288215021738201",
+    "id": "wevity-8489990374219903942",
     "boardType": "contests",
     "title": "2026 Big Data 활용 대회 참가자 모집",
     "category": "contest_general",
@@ -69791,7 +69543,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108653",
@@ -69805,7 +69557,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-4514461379391909936",
+    "id": "wevity-7592276092242971408",
     "boardType": "contests",
     "title": "2026년 제8회 K-디지털 트레이닝 해커톤",
     "category": "contest_coding",
@@ -69822,7 +69574,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108567",
@@ -69836,7 +69588,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8663683874759424961",
+    "id": "wevity-7287029768978017432",
     "boardType": "contests",
     "title": "2026 장애 공감 공모전",
     "category": "contest_music",
@@ -69853,7 +69605,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108549",
@@ -69867,7 +69619,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-224519618979676203",
+    "id": "wevity-6825106344127320960",
     "boardType": "contests",
     "title": "제13회 전국 ICT융합 AI 공모전",
     "category": "contest_stem",
@@ -69884,7 +69636,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108544",
@@ -69898,7 +69650,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5813864422076141405",
+    "id": "wevity-2785351915024604027",
     "boardType": "contests",
     "title": "제3회 KRC AI 디지털 혁신 공모전",
     "category": "contest_general",
@@ -69915,7 +69667,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108519",
@@ -69929,7 +69681,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5419596732672960321",
+    "id": "wevity-3793286192903814814",
     "boardType": "contests",
     "title": "제 5회 그린이니셔티브 60초 영화제 공모전",
     "category": "contest_music",
@@ -69946,7 +69698,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108509",
@@ -69960,7 +69712,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-5932324106254123453",
+    "id": "wevity-8276192180822504447",
     "boardType": "contests",
     "title": "2026년 시민·공무원 AI 공모전",
     "category": "contest_general",
@@ -69977,7 +69729,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108490",
@@ -69991,7 +69743,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-8947839404634889463",
+    "id": "wevity-253701274291783791",
     "boardType": "contests",
     "title": "제5회 경운대학교 지능형 모빌리티 SW경진대회",
     "category": "contest_coding",
@@ -70008,7 +69760,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108424",
@@ -70022,7 +69774,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-7188863209748928360",
+    "id": "wevity-478983417041380435",
     "boardType": "contests",
     "title": "2026 CHAI 대학생 AI 광고 공모전",
     "category": "contest_general",
@@ -70039,7 +69791,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108417",
@@ -70053,7 +69805,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     ]
   },
   {
-    "id": "wevity-3422790922248624476",
+    "id": "wevity-6096018148899728228",
     "boardType": "contests",
     "title": "2026년 물류데이터·AI 활용 및 분석 아이디어 공모전",
     "category": "contest_general",
@@ -70070,7 +69822,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "applyStartDate": "2026-10-15",
     "applyEndDate": "2026-11-30",
     "status": "applying",
-    "dday": "D-1",
+    "dday": "D-Day (오늘마감)",
     "targetAudience": "전국 유·초·중·고등학생 및 청소년",
     "fee": "무료 (온라인 접수)",
     "url": "https://www.wevity.com/?c=find&s=1&gub=1&cidx=20&gbn=view&gp=7&ix=108323",
@@ -70267,7 +70019,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "tourapi-fest-2862358",
@@ -71541,7 +71293,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5887328988879634021",
+    "id": "gg-fest-5241052070703883473",
     "boardType": "festivals",
     "title": "2026 김포 라베니체축제",
     "category": "festival_light",
@@ -71572,7 +71324,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-2530709828077703358",
+    "id": "gg-fest-7145432915459244744",
     "boardType": "festivals",
     "title": "제40회 정약용문화제",
     "category": "festival_tradition",
@@ -71681,7 +71433,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-10-18",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%EC%A0%84%EB%9D%BC%EA%B4%80%EC%B0%B0%EC%82%AC%EC%9D%98%20%ED%83%84%EC%83%9D",
@@ -71693,7 +71445,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-4117084",
@@ -71755,7 +71507,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261017154157517698",
@@ -71786,7 +71538,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261017154559128737",
@@ -71817,7 +71569,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261017153137502899",
@@ -71848,7 +71600,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-4116994",
@@ -71973,6 +71725,37 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "가족피크닉"
     ],
     "dday": "접수마감"
+  },
+  {
+    "id": "seoul-res-S261019133151115695",
+    "boardType": "festivals",
+    "title": "(주말가족) 해찬솔유아숲",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "해찬솔유아숲체험원",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 해찬솔유아숲체험원",
+    "startDate": "2026-10-20",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-10-20",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 가족(만3세이상)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261019133151115695",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792384537592JQB8LHK01YHOPTTAOPPL66Z2E",
+    "description": "(주말가족) 해찬솔유아숲 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-825295",
@@ -72592,7 +72375,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-4134805",
@@ -73243,7 +73026,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261024153833916581",
@@ -73274,7 +73057,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261024154354557455",
@@ -73305,7 +73088,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261024162658645277",
@@ -73336,10 +73119,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "gg-fest-2670505604651862686",
+    "id": "gg-fest-1133480005393295367",
     "boardType": "festivals",
     "title": "반려동물 문화행사(페스티벌)",
     "category": "festival_culture",
@@ -73370,7 +73153,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3916794208328631829",
+    "id": "gg-fest-479203028357229452",
     "boardType": "festivals",
     "title": "2025 화성 학생동아리 축제",
     "category": "expo_science",
@@ -73401,7 +73184,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-1116292431136145361",
+    "id": "gg-fest-8926513155019097214",
     "boardType": "festivals",
     "title": "2026 김포 선셋 페스타",
     "category": "festival_food",
@@ -73432,7 +73215,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-4345413640562095089",
+    "id": "gg-fest-4892888372446228144",
     "boardType": "festivals",
     "title": "제21회 광릉숲축제",
     "category": "sports_marathon",
@@ -73463,7 +73246,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-3571486525138637868",
+    "id": "gg-fest-8541120443849597618",
     "boardType": "festivals",
     "title": "10월 마토예술제",
     "category": "festival_performance",
@@ -73553,7 +73336,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "놀이공원",
       "야경나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "fest-gwangju-01",
@@ -73646,7 +73429,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261022084712709564",
@@ -73677,7 +73460,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261022085720796151",
@@ -73702,68 +73485,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261022085720796151",
     "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17926593691908SFIAMMD8O94RCFJPARYJG0EU",
     "description": "(한강야생탐사센터/상시) 한강생태공원의 가을맞이 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-1"
-  },
-  {
-    "id": "seoul-res-S261025144201836459",
-    "boardType": "festivals",
-    "title": "(난지생태습지원/특화) 가을잎 만다라",
-    "category": "festival_season",
-    "categoryName": "꽃·단풍·계절축제",
-    "badge": "🌸 계절·꽃축제",
-    "organizer": "난지수변생태학습센터",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 난지수변생태학습센터",
-    "startDate": "2026-10-25",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-10-25",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(일반시민 누구나)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261025144201836459",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17929070886031HIKHZXSYCHT40VAJSAB3MGRA",
-    "description": "(난지생태습지원/특화) 가을잎 만다라 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S261025145159460906",
-    "boardType": "festivals",
-    "title": "(난지생태습지원/특화) 새와 곤충들의 계절이야기",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "난지수변생태학습센터",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 난지수변생태학습센터",
-    "startDate": "2026-10-25",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-10-25",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(일반시민 누구나)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261025145159460906",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792907678823M5KUYXSGZIA9PR78LZZTEADQB",
-    "description": "(난지생태습지원/특화) 새와 곤충들의 계절이야기 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
     "tags": [
       "서울공공예약",
       "공원탐방",
@@ -73802,99 +73523,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "가족나들이"
     ],
     "dday": "접수마감"
-  },
-  {
-    "id": "seoul-res-S261027134826532625",
-    "boardType": "festivals",
-    "title": "[성북구](주말) 2026년 11월 북한산 숲길여행",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "북한산",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 북한산",
-    "startDate": "2026-10-27",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-10-27",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261027134826532625",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793076631753IZJ6K289VTPMZWJBRN7BULAEO",
-    "description": "[성북구](주말) 2026년 11월 북한산 숲길여행 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S261027135256403587",
-    "boardType": "festivals",
-    "title": "[성북구](주말) 2026년 11월 개운산 숲길여행",
-    "category": "expo_science",
-    "categoryName": "박물관·과학·전시",
-    "badge": "🏛️ 박물관·과학·전시",
-    "organizer": "개운산 생태체험관",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 개운산 생태체험관",
-    "startDate": "2026-10-27",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-10-27",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261027135256403587",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17930768103635CSDPLVJHO3PM3GVC6Z8TAQBY",
-    "description": "[성북구](주말) 2026년 11월 개운산 숲길여행 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S261027135525178666",
-    "boardType": "festivals",
-    "title": "[성북구](주말) 2026년 11월 오동공원 숲길여행",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "오동공원(성북구)>오동공원(성북구)",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 오동공원(성북구)>오동공원(성북구)",
-    "startDate": "2026-10-27",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-10-27",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261027135525178666",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793077010123X6YL7T22V7VP0WZLUCAPXDYXQ",
-    "description": "[성북구](주말) 2026년 11월 오동공원 숲길여행 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-4128786",
@@ -74545,7 +74173,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3306590",
@@ -74641,7 +74269,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-7914109277006203329",
+    "id": "gg-fest-3478280140791110469",
     "boardType": "festivals",
     "title": "제3회 화성 루나 빛 축제",
     "category": "festival_light",
@@ -74672,7 +74300,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-8951577534742644852",
+    "id": "gg-fest-6840009334913033087",
     "boardType": "festivals",
     "title": "2026 김포 해병대문화축제",
     "category": "expo_science",
@@ -74703,7 +74331,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-758852273468514352",
+    "id": "gg-fest-5405309233652655733",
     "boardType": "festivals",
     "title": "2026년 제8회 운정호수공원 불꽃축제",
     "category": "festival_light",
@@ -74731,10 +74359,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "운정호수공원",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "gg-fest-6773221731857138152",
+    "id": "gg-fest-2466852430050947046",
     "boardType": "festivals",
     "title": "2026년 가을걷이 한마당",
     "category": "expo_science",
@@ -74855,37 +74483,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
-  },
-  {
-    "id": "seoul-res-S261019162431094888",
-    "boardType": "festivals",
-    "title": "(일)남산 숲탐정 명탐정",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "남산 한남유아숲체험원",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 남산 한남유아숲체험원",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족(초등이상 가족)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261019162431094888",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17923952563733AKC3N58CPGDKW9HJCOWLJQP6",
-    "description": "(일)남산 숲탐정 명탐정 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
     "dday": "D-Day (오늘마감)"
   },
   {
@@ -74917,7 +74514,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261019100650260236",
@@ -74948,69 +74545,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
-  },
-  {
-    "id": "seoul-res-S261020161827972696",
-    "boardType": "festivals",
-    "title": "[서울식물원/일요일/가족/11월]어린이정원학교: 냠냠식물밥상",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "서울식물원>어린이정원학교",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 서울식물원>어린이정원학교",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261020161827972696",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792480773708KLNSW3GQJUJD7H827QR6F1SZ8",
-    "description": "[서울식물원/일요일/가족/11월]어린이정원학교: 냠냠식물밥상 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S261020162345931987",
-    "boardType": "festivals",
-    "title": "[서울식물원/일요일/가족/11월]어린이정원학교: 마음정원",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "서울식물원>어린이정원학교",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 서울식물원>어린이정원학교",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261020162345931987",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792481075476M4TXGDKMUHHQU32QRHIAF3GUK",
-    "description": "[서울식물원/일요일/가족/11월]어린이정원학교: 마음정원 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "D-13"
   },
   {
     "id": "seoul-res-S261022143513143625",
@@ -75041,7 +74576,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261022151433716156",
@@ -75103,7 +74638,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261026124034071831",
@@ -75131,37 +74666,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "tags": [
       "서울공공예약",
       "산림여가",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-1"
-  },
-  {
-    "id": "seoul-res-S261019160252927190",
-    "boardType": "festivals",
-    "title": "(일)호시탐탐 남산탐험_반갑다! 겨울철새",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "한남공원이용지원센터",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 한남공원이용지원센터",
-    "startDate": "2026-11-01",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-01",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 초등학생(동반가족)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261019160252927190",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17923940243913GJHVFPSWA1V82V6UQUBXUVWN",
-    "description": "(일)호시탐탐 남산탐험_반갑다! 겨울철새 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
       "어린이체험",
       "가족예약"
     ],
@@ -75261,7 +74765,193 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "gg-fest-5847032431033598664",
+    "id": "seoul-res-S260523165538212417",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터] - (상시/방문) 11월 반려식물클리닉",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 성인(18세 이상)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260523165538212417",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1779523006968B4KTDTNUKO6RWX063CFQP85ID",
+    "description": "[노원정원지원센터] - (상시/방문) 11월 반려식물클리닉 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S261014110912331570",
+    "boardType": "festivals",
+    "title": "[서울퓨처랩] 11월 | 배틀봇 워리어스",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "서울퓨처랩 체험관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 서울퓨처랩 체험관",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261014110912331570",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792027095604SNEN7X3LJ6QPNDKZJGRSXZPUI",
+    "description": "[서울퓨처랩] 11월 | 배틀봇 워리어스 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S261014111311021893",
+    "boardType": "festivals",
+    "title": "[서울퓨처랩] 11월 | 미래 시티 플래너",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "서울퓨처랩 체험관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 서울퓨처랩 체험관",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261014111311021893",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792027104863HOXOYB6R9QBSBI2G48BCKUYW0",
+    "description": "[서울퓨처랩] 11월 | 미래 시티 플래너 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S261014110405002605",
+    "boardType": "festivals",
+    "title": "[서울퓨처랩] 11월 | 서울 드론 레이스",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "서울퓨처랩 체험관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 서울퓨처랩 체험관",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261014110405002605",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792027061002DSTJ4MIZUJXL2GA6PL6WUYEYP",
+    "description": "[서울퓨처랩] 11월 | 서울 드론 레이스 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S261014111625670689",
+    "boardType": "festivals",
+    "title": "[서울퓨처랩] 11월 | 퓨처 모빌리티",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "서울퓨처랩 체험관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 서울퓨처랩 체험관",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261014111625670689",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792027118308XJVD821BOCDNGF66PNZ7SG2KN",
+    "description": "[서울퓨처랩] 11월 | 퓨처 모빌리티 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "seoul-res-S261014113726280684",
+    "boardType": "festivals",
+    "title": "[서울퓨처랩] 11월 | 로봇 올림픽",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "서울퓨처랩 체험관",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 서울퓨처랩 체험관",
+    "startDate": "2026-11-01",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-01",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 성인(성인), 청소년(중,고등학생), 초등학생(2019년생~2014년생)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261014113726280684",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792027135742X43WO8TDTGU8CO0MPIT1PC5UR",
+    "description": "[서울퓨처랩] 11월 | 로봇 올림픽 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "gg-fest-8389651800232864048",
     "boardType": "festivals",
     "title": "우리가족 꼬마영웅 올림픽",
     "category": "festival_culture",
@@ -75289,7 +74979,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "탄천종합운동장",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-2622167",
@@ -75351,7 +75041,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261027113023649004",
@@ -75382,7 +75072,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "seoul-res-S261023164430409038",
@@ -75413,7 +75103,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-921212",
@@ -75680,7 +75370,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-10-01",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전 연령 가족 누구나 (유모차 진입 경사로 완비)",
     "fee": "무료 관람 (소원등 띄우기 체험 현장 구매)",
     "url": "https://www.seoullantern.com",
@@ -75692,7 +75382,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "가을야경",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "fest-gg-02",
@@ -76405,7 +76095,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-91"
+    "dday": "D-90"
   },
   {
     "id": "tourapi-fest-235076",
@@ -76532,37 +76222,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S261022152652278145",
-    "boardType": "festivals",
-    "title": "숲속 식물이 보내는 가을 인사",
-    "category": "expo_science",
-    "categoryName": "박물관·과학·전시",
-    "badge": "🏛️ 박물관·과학·전시",
-    "organizer": "여의샛강생태체험관(여의도샛강생태공원 방문자센터)",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 여의샛강생태체험관(여의도샛강생태공원 방문자센터)",
-    "startDate": "2026-11-07",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-07",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 제한없음(누구나(아동은 보호자 동반 필수))",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261022152652278145",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17926504097717HNRWYQNAURPW0QCNVEP4I3UQ",
-    "description": "숲속 식물이 보내는 가을 인사 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
     "id": "seoul-res-S261110132116561579",
     "boardType": "festivals",
     "title": "《소나무, 경계 없는 울림》 작가와의 대화",
@@ -76591,38 +76250,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
-  },
-  {
-    "id": "seoul-res-S261019103501869776",
-    "boardType": "festivals",
-    "title": "(수,일)잡학다식 식집사",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "중부공원여가센터>중부공원여가센터 1층 프로그램 교육실",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 중부공원여가센터>중부공원여가센터 1층 프로그램 교육실",
-    "startDate": "2026-11-11",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-11",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 성인(성인)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261019103501869776",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792374816926UEO7OSLEI1ORGU3QMURMI01C2",
-    "description": "(수,일)잡학다식 식집사 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "D-19"
   },
   {
     "id": "tourapi-fest-4142164",
@@ -76778,6 +76406,37 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "가족나들이"
     ],
     "dday": "접수마감"
+  },
+  {
+    "id": "seoul-res-S261016100127142316",
+    "boardType": "festivals",
+    "title": "(11월)★달고나 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 달고나 스탬프 탐험대",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
+    "startDate": "2026-11-13",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-13",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "유료(요금안내문의)",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261016100127142316",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17921150794670P404DJ2AM2UEUCWLCUJPYN59",
+    "description": "(11월)★달고나 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 달고나 스탬프 탐험대 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-4147845",
@@ -76963,7 +76622,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "seoul-res-S261020134515924253",
@@ -76994,7 +76653,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261110102125329332",
@@ -77025,7 +76684,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261114151242133072",
@@ -77056,7 +76715,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "tourapi-fest-3016659",
@@ -77149,7 +76808,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-21"
+    "dday": "D-20"
   },
   {
     "id": "seoul-res-S261022093937915190",
@@ -77165,9 +76824,9 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "regionName": "서울특별시",
     "location": "서울특별시 푸른수목원",
     "startDate": "2026-11-15",
-    "endDate": "2026-11-29",
+    "endDate": "2026-12-03",
     "applyStartDate": "2026-11-15",
-    "applyEndDate": "2026-11-29",
+    "applyEndDate": "2026-12-03",
     "status": "applying",
     "targetAudience": " 가족(8세 이상 동반), 성인",
     "fee": "유료",
@@ -77180,38 +76839,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S260408090912009374",
-    "boardType": "festivals",
-    "title": "[노원정원지원센터/일] - 반려식물학교 11월 '꼬마가드닝'",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "노원정원지원센터",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 노원정원지원센터",
-    "startDate": "2026-11-15",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-15",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 어린이(만 5세 ~ 8세)",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260408090912009374",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1775607103668GIQVVD1CEGAZ02RTDVOG7LME1",
-    "description": "[노원정원지원센터/일] - 반려식물학교 11월 '꼬마가드닝' - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "D-3"
   },
   {
     "id": "seoul-res-S261120091130351944",
@@ -77242,7 +76870,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261120091410006048",
@@ -77273,7 +76901,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261120091927743879",
@@ -77304,7 +76932,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261120090046913362",
@@ -77335,7 +76963,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-588175",
@@ -77400,7 +77028,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-470354968689591314",
+    "id": "seoul-culture-417708522132289331",
     "boardType": "festivals",
     "title": "[세종문화회관] 26 세종시즌 [트리플 빌 올 포 한스 판 마넨]",
     "category": "festival_culture",
@@ -77431,7 +77059,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-6702343334990731893",
+    "id": "seoul-culture-8905801293586365224",
     "boardType": "festivals",
     "title": "연극 [사랑은 마치]",
     "category": "festival_performance",
@@ -77462,7 +77090,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-5677411655811593436",
+    "id": "seoul-culture-2278153074609648489",
     "boardType": "festivals",
     "title": "2026 안애순컴퍼니 신작 [이콘 eikon 아이콘]",
     "category": "festival_culture",
@@ -77493,7 +77121,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4052771078128456402",
+    "id": "seoul-culture-91405169447368639",
     "boardType": "festivals",
     "title": "[서울시립교향악단] 2026 서울시향 한누 린투의 프로코피예프 ‘로미오와 줄리엣’ ① ②",
     "category": "festival_culture",
@@ -77614,7 +77242,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-119"
+    "dday": "D-118"
   },
   {
     "id": "tourapi-fest-4151220",
@@ -77710,7 +77338,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1245151554715497554",
+    "id": "seoul-culture-5647645826067194130",
     "boardType": "festivals",
     "title": "[서울갤러리] 내친구서울관 기획전시 《서울탐험대》",
     "category": "expo_science",
@@ -77738,10 +77366,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-91"
+    "dday": "D-90"
   },
   {
-    "id": "seoul-culture-2868325557979605545",
+    "id": "seoul-culture-7722599967346328716",
     "boardType": "festivals",
     "title": "[서울시립과학관] 2026년 기관협력 특별전 [가장 긴, 시작 The Longest Beginning]",
     "category": "expo_science",
@@ -77769,10 +77397,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-61"
+    "dday": "D-60"
   },
   {
-    "id": "seoul-culture-8569961864006919138",
+    "id": "seoul-culture-2280254362886894325",
     "boardType": "festivals",
     "title": "[문화실험공간 호수] 12월 월간 호수랩: 호수의 연말선물",
     "category": "park_eco",
@@ -77800,10 +77428,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "송파구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-5602926966145725970",
+    "id": "seoul-culture-901764902981825535",
     "boardType": "festivals",
     "title": "[서울역사박물관] 2026 제12회 유럽영화제 - 과거의 기억, 미래의 비전",
     "category": "expo_science",
@@ -77831,10 +77459,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
-    "id": "seoul-culture-2565159826691821497",
+    "id": "seoul-culture-6431821559602484435",
     "boardType": "festivals",
     "title": "[광화문광장] 2026 빛모락 스토리투어",
     "category": "festival_light",
@@ -77862,10 +77490,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-7894380938739677966",
+    "id": "seoul-culture-6597414262800905114",
     "boardType": "festivals",
     "title": "[역삼푸른솔도서관] 작가힙톡(Hip-Talk) [지금, 삶을 쓰다]",
     "category": "festival_culture",
@@ -77896,7 +77524,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7274231045583977718",
+    "id": "seoul-culture-200174389075930083",
     "boardType": "festivals",
     "title": "epic; 서사시",
     "category": "festival_culture",
@@ -77927,7 +77555,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-3706488094242494425",
+    "id": "seoul-culture-5539269394045152598",
     "boardType": "festivals",
     "title": "[성북문화재단] 브런치콘서트 [11시11분] - 비바 바르셀로나",
     "category": "festival_light",
@@ -77958,7 +77586,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7097568784572809854",
+    "id": "seoul-culture-4836912467622260289",
     "boardType": "festivals",
     "title": "[용산문화재단] 이탈리아 만토바 체임버 오케스트라 내한공연 with 테너 임형주",
     "category": "festival_tradition",
@@ -77989,7 +77617,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-3617271550270602863",
+    "id": "seoul-culture-611511264830288224",
     "boardType": "festivals",
     "title": "[서초문화재단] 서리풀 서초9 시리즈9 [마태수난곡 하이라이트]",
     "category": "festival_light",
@@ -78020,7 +77648,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4137165913604743628",
+    "id": "seoul-culture-4820792358001843701",
     "boardType": "festivals",
     "title": "[서울도서관] 11월 작가힙톡(Hip-Talk) - (백영선) 우리 일과 삶을 확장시키는 관계의 기획 '커뮤니티 빌딩'",
     "category": "festival_culture",
@@ -78051,7 +77679,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2060709788531462564",
+    "id": "seoul-culture-1490284089612680323",
     "boardType": "festivals",
     "title": "리틀엔젤스예술단 정기공연 [HARMONY]",
     "category": "festival_performance",
@@ -78361,7 +77989,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-944112015041611623",
+    "id": "seoul-culture-5564484481024997791",
     "boardType": "festivals",
     "title": "[서울시어울림플라자] 문화예술 북토크 《마주 바라보기》",
     "category": "festival_performance",
@@ -78389,10 +78017,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강서구",
       "가족나들이"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
-    "id": "seoul-culture-5947837622414150542",
+    "id": "seoul-culture-3779070148366487038",
     "boardType": "festivals",
     "title": "아직 굳게 밟히기에는 땅의 흙이 흩날린다",
     "category": "expo_science",
@@ -78420,10 +78048,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
-    "id": "seoul-culture-8215329452254304672",
+    "id": "seoul-culture-3544428110380713735",
     "boardType": "festivals",
     "title": "정선경 개인전 [길을 따라서 Along the Way]",
     "category": "festival_culture",
@@ -78451,10 +78079,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "성동구",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "seoul-culture-5211002485768054585",
+    "id": "seoul-culture-7232437665134441520",
     "boardType": "festivals",
     "title": "해나오해나 초대 개인전 [돌과 약]",
     "category": "festival_tradition",
@@ -78470,7 +78098,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-21",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "누구나",
     "fee": "상세 안내 참조",
     "url": "https://www.secondview.kr/projects",
@@ -78482,10 +78110,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1540817778828627292",
+    "id": "seoul-culture-257475847905339136",
     "boardType": "festivals",
     "title": "[서울문화재단] 서울 청년예술창업 페스타 2026",
     "category": "festival_tradition",
@@ -78516,7 +78144,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1809698944469752232",
+    "id": "seoul-culture-1893564715065120151",
     "boardType": "festivals",
     "title": "[서울시립교향악단] 2026 서울시향 체임버 클래식스 VI: 대한민국",
     "category": "festival_culture",
@@ -78547,7 +78175,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-3594873878526829498",
+    "id": "seoul-culture-8758568206230944524",
     "boardType": "festivals",
     "title": "송파구립소년소녀합창단 제10회 정기연주회 합창뮤지컬 [하늘을 나는 양탄자]",
     "category": "festival_performance",
@@ -78578,7 +78206,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-8566089444797108212",
+    "id": "seoul-culture-8106626972055480394",
     "boardType": "festivals",
     "title": "제18회 서울문학축제 [2026 문학의 도시 서울]",
     "category": "festival_culture",
@@ -78609,7 +78237,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4317662868175279618",
+    "id": "seoul-culture-1849259826835219770",
     "boardType": "festivals",
     "title": "파르티타 살롱콘서트: 에르마노",
     "category": "festival_culture",
@@ -78640,7 +78268,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-3890024552385473548",
+    "id": "seoul-culture-8025747014697878333",
     "boardType": "festivals",
     "title": "[서울시청] 반짝반짝 남산밤길",
     "category": "farm_harvest",
@@ -78671,7 +78299,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-8212731297152099795",
+    "id": "seoul-culture-5706353725059844220",
     "boardType": "festivals",
     "title": "[서울시평생교육진흥원] 11월 모두공연장 [마법 같은 영화음악  아카펠라 콘서트]",
     "category": "festival_performance",
@@ -78702,7 +78330,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-977256466001711360",
+    "id": "seoul-culture-3527870071840357432",
     "boardType": "festivals",
     "title": "[서울남산국악당] 불세출 [일상풍류방]",
     "category": "festival_culture",
@@ -78733,7 +78361,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1463787139425786901",
+    "id": "seoul-culture-9196093992072210457",
     "boardType": "festivals",
     "title": "[마포구립서강도서관] 11월/어린이 [해봄+ing 미래를 달리다! 자율주행 코딩 챌린지]",
     "category": "festival_season",
@@ -78764,7 +78392,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-197361031963787489",
+    "id": "seoul-culture-1555095620773325197",
     "boardType": "festivals",
     "title": "[용산역사박물관] 월간청음회_11월 청음회",
     "category": "expo_science",
@@ -78795,7 +78423,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1495852016079459253",
+    "id": "seoul-culture-7863042933476514933",
     "boardType": "festivals",
     "title": "[서울갤러리] 런치 스테이지 [싱어송라이터 사운드힐즈]",
     "category": "festival_performance",
@@ -78826,7 +78454,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1606157960727222208",
+    "id": "seoul-culture-3574245177993118625",
     "boardType": "festivals",
     "title": "[서울우리소리박물관] 2026 개관기념일 문화행사 [내일의 소리를 찾아서]",
     "category": "expo_science",
@@ -78857,7 +78485,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7195617627869599779",
+    "id": "seoul-culture-577730317491532739",
     "boardType": "festivals",
     "title": "[구산동도서관마을] 11.21(토) 개관 11주년 기념행사에 초대합니다! (동아리 한마당)",
     "category": "festival_culture",
@@ -78888,7 +78516,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7563816428428649085",
+    "id": "seoul-culture-7888305761144214242",
     "boardType": "festivals",
     "title": "[살롱클래식] 트리오 폰테스 - 낭만의 여정",
     "category": "festival_culture",
@@ -78919,7 +78547,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-8053781419320995928",
+    "id": "seoul-culture-4297918651841588098",
     "boardType": "festivals",
     "title": "[구로기적 X 다산북스] 고통의 세계에서 나로 살아가는 법: 니체 초인 수업",
     "category": "festival_culture",
@@ -78950,7 +78578,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1073465772558699068",
+    "id": "seoul-culture-540507248795673085",
     "boardType": "festivals",
     "title": "[동작문화재단] 본동어울마당 아트홀 '본동 세레나데' 11회차 [아트컴퍼니 행복자의 3인극 종이아빠]",
     "category": "festival_tradition",
@@ -78981,7 +78609,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2373274521856253688",
+    "id": "seoul-culture-2983124357926815949",
     "boardType": "festivals",
     "title": "[구산동도서관마을] 개관 11주년 기념 행사에 초대합니다! (공연 한마당)",
     "category": "festival_performance",
@@ -79040,10 +78668,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
-    "id": "seoul-culture-7582293569520435751",
+    "id": "seoul-culture-1940752947918427360",
     "boardType": "festivals",
     "title": "[미림아트갤러리] 조상영 개인전 《생태계의 몸에서 사이보그의 몸까지》",
     "category": "park_eco",
@@ -79074,7 +78702,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-9115969105123985302",
+    "id": "seoul-culture-8959843758624288980",
     "boardType": "festivals",
     "title": "[성동구립도서관] 11월 영어스토리텔링 수업",
     "category": "festival_culture",
@@ -79105,7 +78733,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-5921300621586817542",
+    "id": "seoul-culture-54392555365518256",
     "boardType": "festivals",
     "title": "김정휘 피아노 리사이틀",
     "category": "festival_culture",
@@ -79136,7 +78764,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2436863851806601909",
+    "id": "seoul-culture-1392491673886087917",
     "boardType": "festivals",
     "title": "[중랑문화재단] 2026 옹기문화마당 입체 낭독극 [망우열전 - 붉은 장미의 추억]",
     "category": "festival_season",
@@ -79167,7 +78795,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7973194871895121126",
+    "id": "seoul-culture-621202339638794542",
     "boardType": "festivals",
     "title": "[서울우리소리박물관] 기획전시 [다시, 아리랑] 연계 프로그램 - 듣고, 노래하고, 녹음하다",
     "category": "expo_science",
@@ -79198,7 +78826,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-230187246783857138",
+    "id": "seoul-culture-8785672722121904435",
     "boardType": "festivals",
     "title": "[뮤지엄헤드] Problems In Need",
     "category": "festival_culture",
@@ -79229,7 +78857,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-6141702424230522390",
+    "id": "seoul-culture-6038720578347571158",
     "boardType": "festivals",
     "title": "FREE K-KIMCHI EXPERIENCE 외국인과 함께하는 서대문 역사·독립문영천시장 K-김치 체험투어",
     "category": "festival_food",
@@ -79257,10 +78885,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서대문구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-1841711711722525045",
+    "id": "seoul-culture-1050531421598439973",
     "boardType": "festivals",
     "title": "[구립증산도서관] 유아 미술 책놀이 [냠냠 그림책 미술놀이]",
     "category": "festival_culture",
@@ -79288,10 +78916,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "은평구",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "seoul-culture-312213157520827213",
+    "id": "seoul-culture-688670707655271943",
     "boardType": "festivals",
     "title": "[역삼푸른솔도서관] 웹툰 「삵의 발톱」 손영완 작가와의 만남",
     "category": "festival_culture",
@@ -79350,7 +78978,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "seoul-res-S261117175317596584",
@@ -79381,7 +79009,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "seoul-res-S261117173306997127",
@@ -79412,7 +79040,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "seoul-res-S261117173353132431",
@@ -79443,7 +79071,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "seoul-res-S261117180816039158",
@@ -79474,7 +79102,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261117181544642021",
@@ -79505,7 +79133,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261121094931925943",
@@ -79536,7 +79164,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
     "id": "seoul-res-S261121100921548952",
@@ -79567,7 +79195,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "seoul-res-S261121101427598835",
@@ -79598,7 +79226,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261121101911712128",
@@ -79629,7 +79257,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261121102230550523",
@@ -79660,7 +79288,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "seoul-res-S261123144357018373",
@@ -79691,7 +79319,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261123150110724510",
@@ -79722,7 +79350,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261123150944212215",
@@ -79753,7 +79381,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261123151933404160",
@@ -79784,10 +79412,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-6145800123665559649",
+    "id": "seoul-culture-2131902306219168842",
     "boardType": "festivals",
     "title": "[충무아트센터] 뮤지컬 [레베카]",
     "category": "festival_performance",
@@ -79815,10 +79443,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-105"
+    "dday": "D-104"
   },
   {
-    "id": "seoul-culture-760996033553583129",
+    "id": "seoul-culture-6570186925541615538",
     "boardType": "festivals",
     "title": "한국 근현대 미술거장 특별전 [100년의 울림]",
     "category": "park_eco",
@@ -79846,10 +79474,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "송파구",
       "가족나들이"
     ],
-    "dday": "D-63"
+    "dday": "D-62"
   },
   {
-    "id": "seoul-culture-8158162871154222523",
+    "id": "seoul-culture-8009787696396965839",
     "boardType": "contests",
     "title": "[문화실험공간 호수] 2026 더 임팩트 청년예술인 공모전시 [흐르는 호수처럼]",
     "category": "contest_stem",
@@ -79877,10 +79505,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "송파구",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
-    "id": "seoul-culture-3032387996729245509",
+    "id": "seoul-culture-2257214693796290820",
     "boardType": "festivals",
     "title": "삼육대학교 큐레토리얼 프로젝트 기획전 [LAYER LAYER LAYER]",
     "category": "expo_science",
@@ -79911,7 +79539,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1323848734884149496",
+    "id": "seoul-culture-2789629035352242801",
     "boardType": "festivals",
     "title": "기획공연 [소년의 외침은 파도로 번져]",
     "category": "festival_performance",
@@ -79942,7 +79570,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4685407904757216687",
+    "id": "seoul-culture-4059970384896796711",
     "boardType": "festivals",
     "title": "[용산문화재단] 팝페라그룹 카르디오와 함께하는 [Falling in Love 용산]",
     "category": "festival_tradition",
@@ -80001,7 +79629,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261121164540404877",
@@ -80032,7 +79660,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261114151931779630",
@@ -80063,41 +79691,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
-    "id": "seoul-res-S261117083539751236",
-    "boardType": "festivals",
-    "title": "석호정 활쏘기",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "중부공원여가센터>국궁장(석호정)",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 중부공원여가센터>국궁장(석호정)",
-    "startDate": "2026-11-24",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-24",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 성인(성인(유료))",
-    "fee": "유료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261117083539751236",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794872227267RDR5QRHBJP1H9GCXTQSOQTBE8",
-    "description": "석호정 활쏘기 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-culture-9072779987721958132",
+    "id": "seoul-culture-9181341470304487038",
     "boardType": "festivals",
     "title": "[서울시립 사진미술관] 확산의 물결",
     "category": "expo_science",
@@ -80125,10 +79722,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "도봉구",
       "가족나들이"
     ],
-    "dday": "D-112"
+    "dday": "D-111"
   },
   {
-    "id": "seoul-culture-3949508402976017006",
+    "id": "seoul-culture-1798670491282536093",
     "boardType": "festivals",
     "title": "[금천문화재단] 10월 문화가 있는 날 [공연에서 살아남기]",
     "category": "festival_tradition",
@@ -80156,10 +79753,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "금천구",
       "가족나들이"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
-    "id": "seoul-culture-2427494900684242564",
+    "id": "seoul-culture-6885822762104464882",
     "boardType": "festivals",
     "title": "이성용 개인전 [화 花 Flower]",
     "category": "festival_culture",
@@ -80187,10 +79784,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
-    "id": "seoul-culture-1746131038970578334",
+    "id": "seoul-culture-3728594953425603223",
     "boardType": "festivals",
     "title": "김단아 개인전 [걷기, 중첩하는 기억 사이로]",
     "category": "sports_marathon",
@@ -80206,7 +79803,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-25",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "누구나",
     "fee": "상세 안내 참조",
     "url": "https://archivist.kr/exi?m=gov&i=1795437881",
@@ -80218,10 +79815,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-312134157371493541",
+    "id": "seoul-culture-7720534134305249304",
     "boardType": "festivals",
     "title": "디자인코리아 2026",
     "category": "festival_culture",
@@ -80237,7 +79834,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-25",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "누구나",
     "fee": "티켓별 상이",
     "url": "https://designkorea.kidp.or.kr/",
@@ -80249,10 +79846,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1257775088860551089",
+    "id": "seoul-culture-1594317132860454315",
     "boardType": "festivals",
     "title": "[마포문화재단] M 마티네 [2026 MAC 모닝 콘서트 ＃9]",
     "category": "festival_tradition",
@@ -80283,7 +79880,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2552605427976194150",
+    "id": "seoul-culture-5441125511829557880",
     "boardType": "festivals",
     "title": "[서초문화재단] 2026 서리풀 재즈페스타 [Timeless Jazz]",
     "category": "festival_tradition",
@@ -80314,7 +79911,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-711132568190598688",
+    "id": "seoul-culture-3945861432475404536",
     "boardType": "festivals",
     "title": "[서울갤러리] 런치 스테이지 [싱어송라이터 이훈주]",
     "category": "festival_performance",
@@ -80345,7 +79942,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4220931749291644892",
+    "id": "seoul-culture-5284329626377700766",
     "boardType": "festivals",
     "title": "[서초문화원] 서초인문학 아카데미 [전쟁사로 보는 인문학] 임용한 역사학자",
     "category": "festival_tradition",
@@ -80376,7 +79973,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-447684029092872322",
+    "id": "seoul-culture-6250789589529730266",
     "boardType": "festivals",
     "title": "[구립증산도서관] 개관 시간 연장 지원 사업 [책이랑 뚝딱! 공방] 11월",
     "category": "festival_culture",
@@ -80407,7 +80004,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2772915900082880739",
+    "id": "seoul-culture-8670106779721157228",
     "boardType": "festivals",
     "title": "제31회 작곡가의방 [서민재]",
     "category": "festival_culture",
@@ -80438,7 +80035,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1698949249050473560",
+    "id": "seoul-culture-2593920592289215872",
     "boardType": "festivals",
     "title": "바이올리니스트 성경주의 베토벤 바이올린 소나타 전곡 연주 Ⅲ",
     "category": "festival_culture",
@@ -80469,7 +80066,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-839045858917120638",
+    "id": "seoul-culture-386201941152288562",
     "boardType": "festivals",
     "title": "[구립증산도서관] 11월 책 읽어주는 사서 [수요일은 책이랑 쑥쑥]",
     "category": "festival_culture",
@@ -80500,7 +80097,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1106520411827581643",
+    "id": "seoul-culture-3982857471193279284",
     "boardType": "festivals",
     "title": "가야금병창 콘서트 [여기,대목 II]",
     "category": "festival_culture",
@@ -80531,7 +80128,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7360041514889990138",
+    "id": "seoul-culture-5754549444092919747",
     "boardType": "festivals",
     "title": "[서울로봇인공지능과학관] 강연/라임 콜로키엄 [2026년 제8회_예술가의 인공지능 유랑기]",
     "category": "expo_science",
@@ -80562,7 +80159,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7898282797005518534",
+    "id": "seoul-culture-7490133820762348509",
     "boardType": "festivals",
     "title": "웅산 Here's to life",
     "category": "festival_culture",
@@ -80593,7 +80190,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-916566389541534798",
+    "id": "seoul-culture-3543263967139119288",
     "boardType": "festivals",
     "title": "2026년 국토발전전시관 정기강연 [이 땅 위에 우리 이야기]",
     "category": "expo_science",
@@ -80624,7 +80221,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7637785062495760908",
+    "id": "seoul-culture-4309852218720448594",
     "boardType": "festivals",
     "title": "몸짓을 연주하다 [LINE]",
     "category": "festival_culture",
@@ -80655,7 +80252,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7670240394921491990",
+    "id": "seoul-culture-5231788181709281667",
     "boardType": "festivals",
     "title": "[꿈의숲아트센터] 2026 꿈의숲 마티네 콘서트 [벨 에포크 아트 & 뮤직] 시리즈4",
     "category": "park_eco",
@@ -80686,7 +80283,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "rss-seoul-7075107629456716816",
+    "id": "rss-seoul-331017706281869131",
     "boardType": "festivals",
     "title": "[꿈의숲아트센터] 2026 꿈의숲 마티네 콘서트 [벨 에포크 아트 &amp; 뮤직] 시리즈4",
     "category": "park_eco",
@@ -80744,7 +80341,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "가족나들이"
     ],
-    "dday": "D-26"
+    "dday": "D-25"
   },
   {
     "id": "tourapi-fest-3396705",
@@ -80763,7 +80360,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-26",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%EC%9A%B8%EC%82%B0%EB%AC%B8%ED%99%94%EB%B0%95%EB%9E%8C%ED%9A%8C",
@@ -80775,7 +80372,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-2853386",
@@ -80809,7 +80406,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2390953114058104958",
+    "id": "seoul-culture-8959964928307999522",
     "boardType": "festivals",
     "title": "[서울시립미술관 서소문본관] 요모조모 이슬기",
     "category": "expo_science",
@@ -80837,10 +80434,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-91"
+    "dday": "D-90"
   },
   {
-    "id": "seoul-culture-4989848139482022644",
+    "id": "seoul-culture-3409204109075993394",
     "boardType": "festivals",
     "title": "언폴드엑스 2026 [리얼리티체크(Reality Check)]",
     "category": "festival_culture",
@@ -80868,10 +80465,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-10"
+    "dday": "D-9"
   },
   {
-    "id": "seoul-culture-4271142145483621425",
+    "id": "seoul-culture-4948028670475784507",
     "boardType": "festivals",
     "title": "연극 [던던던 : 던져진, 던지는, 던져질]",
     "category": "festival_performance",
@@ -80887,7 +80484,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-26",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "누구나",
     "fee": "25,000원 (용산구민 할인혜택)",
     "url": "https://www.playticket.co.kr/nav/detail.html?idx=4769",
@@ -80899,10 +80496,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-3681884264931259698",
+    "id": "seoul-culture-5667627663777304281",
     "boardType": "festivals",
     "title": "[서울시립교향악단] 2026 서울시향 얍 판 츠베덴의 말러 교향곡 4번 ① ②",
     "category": "festival_culture",
@@ -80933,7 +80530,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-5865976517354216888",
+    "id": "seoul-culture-1566225447483161859",
     "boardType": "festivals",
     "title": "[노원문화원] 2026 노원지역학 학술포럼",
     "category": "park_eco",
@@ -80964,7 +80561,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1746446344285576800",
+    "id": "seoul-culture-6815794810319668301",
     "boardType": "festivals",
     "title": "[서울책보고] 큐레이션 토크 with 라곰 『친근한 내향인』 출간 기념 [지승현 X 고명환] 크로스 북토크",
     "category": "festival_culture",
@@ -80995,7 +80592,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-6007544019216807291",
+    "id": "seoul-culture-1372881357517097151",
     "boardType": "festivals",
     "title": "[서울역사박물관] 제7회 서울역사박물관 배리어프리영화관 [넘버원]",
     "category": "expo_science",
@@ -81026,7 +80623,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4287015126353924184",
+    "id": "seoul-culture-8508341158299403784",
     "boardType": "festivals",
     "title": "[꿈의숲아트센터] 창작음악극 [가명]",
     "category": "park_eco",
@@ -81057,7 +80654,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-6210903985670869838",
+    "id": "seoul-culture-2075798578704577710",
     "boardType": "festivals",
     "title": "[서울디자인창업센터] 서울디자인런 2026 - 선택받는 브랜드의 이유",
     "category": "festival_culture",
@@ -81088,7 +80685,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7653331821376531614",
+    "id": "seoul-culture-3790267030727584786",
     "boardType": "festivals",
     "title": "DK x SDF 국제 컨퍼런스",
     "category": "festival_culture",
@@ -81119,7 +80716,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1366195309416977005",
+    "id": "seoul-culture-6251165048097306810",
     "boardType": "festivals",
     "title": "문종인 프로젝트 : '작곡가의 방 시리즈' Composer IV. 지성민",
     "category": "festival_culture",
@@ -81150,6 +80747,130 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
+    "id": "seoul-res-S261125094523458570",
+    "boardType": "festivals",
+    "title": "(12월)★달고나 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 달고나 스탬프 탐험대",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-31",
+    "applyStartDate": "2026-11-26",
+    "applyEndDate": "2026-12-31",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "유료(요금안내문의)",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125094523458570",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795567594700RALQGSHSZKOFHV1G6FLB934VX",
+    "description": "(12월)★달고나 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 달고나 스탬프 탐험대 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-31"
+  },
+  {
+    "id": "seoul-res-S261125095149815331",
+    "boardType": "festivals",
+    "title": "(12월)★디폼블럭키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 못난이 인형 디폼블럭 만들기 체험",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-31",
+    "applyStartDate": "2026-11-26",
+    "applyEndDate": "2026-12-31",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125095149815331",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795567987578JAP5XVRP4I9QV4T7ZF85YGM37",
+    "description": "(12월)★디폼블럭키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 못난이 인형 디폼블럭 만들기 체험 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-31"
+  },
+  {
+    "id": "seoul-res-S261125093253414527",
+    "boardType": "festivals",
+    "title": "(12월)★100% 뽑기 당첨★금천 순이의 집 [구로공단 노동자생활체험관] AR체험과 추억의 뽑기",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-31",
+    "applyStartDate": "2026-11-26",
+    "applyEndDate": "2026-12-31",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "유료(요금안내문의)",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261125093253414527",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795566983618AUTDTF2OXVG7C7R6APISL7VAQ",
+    "description": "(12월)★100% 뽑기 당첨★금천 순이의 집 [구로공단 노동자생활체험관] AR체험과 추억의 뽑기 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-31"
+  },
+  {
+    "id": "seoul-res-S261127105310086325",
+    "boardType": "festivals",
+    "title": "(12월)★네온 무드등 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] Neon and Be on!",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
+    "startDate": "2026-11-26",
+    "endDate": "2026-12-26",
+    "applyStartDate": "2026-11-26",
+    "applyEndDate": "2026-12-26",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261127105310086325",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17957459555252DBNCPO0L05VH47B6CAPER6R4",
+    "description": "(12월)★네온 무드등 키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] Neon and Be on! - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-26"
+  },
+  {
     "id": "tourapi-fest-4179229",
     "boardType": "festivals",
     "title": "거제 K-푸드로드 92데이",
@@ -81166,7 +80887,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-27",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%EA%B1%B0%EC%A0%9C%20K-%ED%91%B8%EB%93%9C%EB%A1%9C%EB%93%9C%2092%EB%8D%B0%EC%9D%B4",
@@ -81178,7 +80899,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-3578130",
@@ -81209,7 +80930,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "가족나들이"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
     "id": "tourapi-fest-4111479",
@@ -81228,7 +80949,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-27",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%EC%A0%9C3%ED%9A%8C%20%EC%B6%94%EB%8F%84%20%EC%84%AC%20%EC%98%81%ED%99%94%EC%A0%9C",
@@ -81240,10 +80961,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상남도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-5904265434248689715",
+    "id": "seoul-culture-164349439343039948",
     "boardType": "festivals",
     "title": "[서울시립과학관] 특별기획전 [겉은 바삭하게, 속은 과학으로]",
     "category": "expo_science",
@@ -81271,10 +80992,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "노원구",
       "가족나들이"
     ],
-    "dday": "D-182"
+    "dday": "D-181"
   },
   {
-    "id": "seoul-culture-2594505609601455560",
+    "id": "seoul-culture-4166358080501293559",
     "boardType": "festivals",
     "title": "[강서구] 2026 마곡위시빌리지",
     "category": "festival_culture",
@@ -81302,10 +81023,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강서구",
       "가족나들이"
     ],
-    "dday": "D-29"
+    "dday": "D-28"
   },
   {
-    "id": "seoul-culture-4458285133322908637",
+    "id": "seoul-culture-7589416220954779834",
     "boardType": "festivals",
     "title": "[아모레퍼시픽재단] 2026 장원(粧源) 특강",
     "category": "festival_culture",
@@ -81333,10 +81054,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
-    "id": "seoul-culture-3347632592098039038",
+    "id": "seoul-culture-4211737481701616642",
     "boardType": "festivals",
     "title": "이미리 개인전 [찰나의 공명]",
     "category": "festival_culture",
@@ -81364,10 +81085,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-8"
+    "dday": "D-7"
   },
   {
-    "id": "seoul-culture-1999201019209712575",
+    "id": "seoul-culture-4875749901969719500",
     "boardType": "festivals",
     "title": "[용산문화원] 용산연극협회 [청량불변의법칙]",
     "category": "festival_performance",
@@ -81383,7 +81104,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-27",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "누구나",
     "fee": "상세 안내 참조",
     "url": "https://www.yongsan.go.kr/portal/bbs/B0000041/view.do?nttId=772018&menuNo=200228",
@@ -81395,10 +81116,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1687229160348170170",
+    "id": "seoul-culture-5756691740602013716",
     "boardType": "festivals",
     "title": "파인캐릭터 2026 (FineCharacter 2026)",
     "category": "festival_culture",
@@ -81414,7 +81135,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-27",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "누구나",
     "fee": "상세 안내 참조",
     "url": "https://finecharacter.kr/",
@@ -81426,10 +81147,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4834812131018475858",
+    "id": "seoul-culture-2318850141158422068",
     "boardType": "festivals",
     "title": "[송파문화재단] 2026 송파 문화예술 활성화 지원사업 선정작 [상속배틀]",
     "category": "festival_tradition",
@@ -81460,7 +81181,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-8391256010137830140",
+    "id": "seoul-culture-4101349480170821337",
     "boardType": "festivals",
     "title": "[금천문화재단] 이머시브 뮤지컬 [와이 헌터스: 위대한 숏맨과 북몬스터]",
     "category": "festival_tradition",
@@ -81491,7 +81212,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7356132056885616864",
+    "id": "seoul-culture-8782333821382399481",
     "boardType": "festivals",
     "title": "[성동문화재단] 오페레타 [유쾌한 미망인]",
     "category": "festival_tradition",
@@ -81522,7 +81243,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-8556014875310274172",
+    "id": "seoul-culture-4114122691771823397",
     "boardType": "festivals",
     "title": "연희집단 The 광대 [연희땡쑈]",
     "category": "festival_culture",
@@ -81553,7 +81274,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7174163586860341197",
+    "id": "seoul-culture-2897750930273121036",
     "boardType": "festivals",
     "title": "[서울도서관] 11월 작가힙톡(Hip-Talk) - (한국편집기자협회) 뉴스의 편집과 AI",
     "category": "festival_culture",
@@ -81584,7 +81305,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7186846119355917613",
+    "id": "seoul-culture-5581730954290672381",
     "boardType": "festivals",
     "title": "[서울문화재단] 문학으로 모이는 방법들 2026 [서로의 독자가 되는 법 : 정지아·김기창 소설가 × 이지은 평론가]",
     "category": "festival_tradition",
@@ -81615,7 +81336,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-946990872448918528",
+    "id": "seoul-culture-4693168642130462261",
     "boardType": "festivals",
     "title": "2026년 디자인·문화콘텐츠 산업울림포럼 [린치핀: 대체 불가능한 인재가 되는 방법]",
     "category": "festival_culture",
@@ -81646,7 +81367,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1297687669246146848",
+    "id": "seoul-culture-2575213840725019486",
     "boardType": "festivals",
     "title": "2026 디자인·문화콘텐츠 청년커리어성장 토크콘서트 [안뉴잘부: 안녕하세요 뉴비입니다]",
     "category": "festival_culture",
@@ -81677,7 +81398,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-425014911269446374",
+    "id": "seoul-culture-5952481436697969302",
     "boardType": "festivals",
     "title": "[마포구립서강도서관] 11월/어린이 강좌 [소녀돌봄약국]",
     "category": "festival_season",
@@ -81708,38 +81429,69 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S261119182209402779",
+    "id": "seoul-res-S261016085537187720",
     "boardType": "festivals",
-    "title": "[서울식물원 온실 야간개장] 무료영화 상영 / 한여름밤의 재즈",
-    "category": "farm_harvest",
-    "categoryName": "수확·농촌체험",
-    "badge": "🍎 수확·농촌체험",
-    "organizer": "서울식물원 식물문화센터 2층 보타닉홀",
+    "title": "(11월)★100% 뽑기 당첨★금천 순이의 집 [구로공단 노동자생활체험관] AR체험과 추억의 뽑기",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
     "sourceType": "seoul_open_data",
     "sourceLabel": "서울열린데이터광장 공공예약",
     "region": "seoul",
     "regionName": "서울특별시",
-    "location": "서울특별시 서울식물원 식물문화센터 2층 보타닉홀",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
     "startDate": "2026-11-27",
-    "endDate": "2026-11-28",
+    "endDate": "2026-11-30",
     "applyStartDate": "2026-11-27",
-    "applyEndDate": "2026-11-28",
-    "status": "closed",
-    "targetAudience": " 제한없음(만 12세 이상)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119182209402779",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795090909756CYMEA4AGIEHSJJ3ZVCDX9AVOJ",
-    "description": "[서울식물원 온실 야간개장] 무료영화 상영 / 한여름밤의 재즈 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "유료(요금안내문의)",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261016085537187720",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792219162779OJS8LAO58L3D9IT4D6J7W36DS",
+    "description": "(11월)★100% 뽑기 당첨★금천 순이의 집 [구로공단 노동자생활체험관] AR체험과 추억의 뽑기 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
     "tags": [
       "서울공공예약",
-      "문화행사",
+      "전시/관람",
       "어린이체험",
       "가족예약"
     ],
-    "dday": "접수마감"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "gg-fest-8927867347186735434",
+    "id": "seoul-res-S261016105457218421",
+    "boardType": "festivals",
+    "title": "(11월)★디폼블럭키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 못난이 인형 디폼블럭 만들기 체험",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "금천 순이의 집 [구로공단 노동자생활체험관]",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 금천 순이의 집 [구로공단 노동자생활체험관]",
+    "startDate": "2026-11-27",
+    "endDate": "2026-11-30",
+    "applyStartDate": "2026-11-27",
+    "applyEndDate": "2026-11-30",
+    "status": "applying",
+    "targetAudience": " 제한없음(미취학 아동은 보호자 동반 필수 입니다.)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261016105457218421",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17921157552069XD0DR9UT9IVZMDLPNXR76PKG",
+    "description": "(11월)★디폼블럭키트 증정★금천 순이의 집 [구로공단 노동자생활체험관] 못난이 인형 디폼블럭 만들기 체험 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-Day (오늘마감)"
+  },
+  {
+    "id": "gg-fest-5195709428748685948",
     "boardType": "festivals",
     "title": "제30회 파주장단콩축제",
     "category": "expo_science",
@@ -81755,7 +81507,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-27",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 경기도민",
     "fee": "무료 / 일부 체험 유료",
     "url": "https://data.gg.go.kr",
@@ -81767,7 +81519,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "임진각광장",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-2048902",
@@ -81798,10 +81550,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-42"
+    "dday": "D-41"
   },
   {
-    "id": "seoul-culture-4937571945241401781",
+    "id": "seoul-culture-3436614885827145509",
     "boardType": "festivals",
     "title": "그림책의 안쪽: 일본 그림책 작가 3인의 창작 노트",
     "category": "festival_culture",
@@ -81829,10 +81581,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-46"
+    "dday": "D-45"
   },
   {
-    "id": "seoul-culture-1602487788706441309",
+    "id": "seoul-culture-5662968146046817220",
     "boardType": "festivals",
     "title": "[서울영화센터] 비평가주간 [칸 IN 서울] 상영 기획전",
     "category": "festival_culture",
@@ -81860,10 +81612,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
-    "id": "seoul-culture-435144392831589493",
+    "id": "seoul-culture-5381809125845114417",
     "boardType": "festivals",
     "title": "2026 민간 국악행사 지원사업 [도깨비와 함께 신화 여행]",
     "category": "festival_culture",
@@ -81894,7 +81646,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-6856335598508909072",
+    "id": "seoul-culture-8716990439586068902",
     "boardType": "festivals",
     "title": "[서울갤러리] 런치 스테이지 [하모니시스트 이한결]",
     "category": "festival_performance",
@@ -81925,7 +81677,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-468650741934170383",
+    "id": "seoul-culture-1915680773624308523",
     "boardType": "festivals",
     "title": "[무료 강연] 미디어아트의 세계- 움직이는 이미지, 예술의 경계를 넘다",
     "category": "festival_light",
@@ -81956,7 +81708,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2953616059287506514",
+    "id": "seoul-culture-3006619253722589269",
     "boardType": "festivals",
     "title": "[구립증산도서관] 보드게임과 함께하는 어린이 투자교실 [도전! 주식투자]",
     "category": "festival_culture",
@@ -81987,7 +81739,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-4083286362727929284",
+    "id": "seoul-culture-6087220913739289944",
     "boardType": "festivals",
     "title": "[서울시어울림플라자] 책 속 상상의 세계를 함께 여행하는 가족뮤지컬 「난 책이 좋아요」",
     "category": "festival_performance",
@@ -82018,7 +81770,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-3576025620853084070",
+    "id": "seoul-culture-2014103513772513805",
     "boardType": "festivals",
     "title": "문예북흥 No.74 - 시와 독자 사이, 시인은 어떻게 탄생하는가? 이종민의 질문에 41명의 시인이 입 모아 증언했다, 『우리는 모두 한 편의 시로부터』",
     "category": "festival_culture",
@@ -82049,7 +81801,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-2728572504637929192",
+    "id": "seoul-culture-2999135045800115685",
     "boardType": "festivals",
     "title": "[세종문화회관] 2026 누구나 꿈나무오케스트라 정기연주회",
     "category": "festival_performance",
@@ -82080,7 +81832,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-56925050300710054",
+    "id": "seoul-culture-1063030101718658708",
     "boardType": "festivals",
     "title": "[서울문화재단] 문학으로 모이는 방법들 2026 [서로의 독자가 되는 법 : 강화길·임솔아 소설가 × 오은교 평론가]",
     "category": "festival_tradition",
@@ -82127,7 +81879,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-29",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%ED%8F%AC%EC%B2%9C%ED%8E%AB%EC%8A%A4%ED%83%80",
@@ -82139,7 +81891,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
     "id": "tourapi-fest-3569496",
@@ -82158,7 +81910,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-29",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "전국 가족 관광객 / 어린이 동반 가족",
     "fee": "상세 문의 (현장 안내)",
     "url": "https://search.naver.com/search.naver?query=%EB%8B%B4%EA%B7%B8%EB%9E%91%EA%BB%98%20%EB%82%98%EB%88%84%EB%9E%91%EA%BB%98",
@@ -82170,10 +81922,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-5643461170170795769",
+    "id": "seoul-culture-2445361884735429007",
     "boardType": "festivals",
     "title": "[미림아트갤러리] 정지현 개인전 《느린 기도 | SLOW PRAYER》",
     "category": "festival_culture",
@@ -82201,10 +81953,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-9"
+    "dday": "D-8"
   },
   {
-    "id": "seoul-culture-5461660396844223900",
+    "id": "seoul-culture-1236537150377334046",
     "boardType": "festivals",
     "title": "[마포문화재단] 체홉 4대 장막 낭독극 [공놀이클럽의 사계절 체홉: 갈매기]",
     "category": "festival_tradition",
@@ -82220,7 +81972,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-29",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": " 14세 이상(2014년 이전 출생)",
     "fee": "전석 2만원(균일가)",
     "url": "https://www.mfac.or.kr/performance/whole_view.jsp?sc_b_category=17&sc_b_code=BOARD_1207683401&pk_seq=2682&page=1",
@@ -82232,10 +81984,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-7106213434730130093",
+    "id": "seoul-culture-91947691524829777",
     "boardType": "festivals",
     "title": "[서울시립과학관] 과학북토크: 달작한 사이언스 (11월) [미술관에 간 물리학자]",
     "category": "expo_science",
@@ -82251,7 +82003,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-29",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "과학과 책을 좋아하는 누구나",
     "fee": "상세 안내 참조",
     "url": "https://science.seoul.go.kr/sciEdu/talk/read?menuId=73&progMstId=2359",
@@ -82263,10 +82015,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "노원구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-9034075303439405302",
+    "id": "seoul-culture-3589015476299123442",
     "boardType": "festivals",
     "title": "심삼종 색소폰 독주회",
     "category": "festival_culture",
@@ -82282,7 +82034,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-29",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "성인, 청소년, 가족, 연인, 외국인 누구나",
     "fee": "일반석 50,000원 (학생 50% 할인)",
     "url": "https://hoonent.com/product/view.html?pid=25&cate1=53&cate2=&no=146",
@@ -82294,10 +82046,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-1893223189588136504",
+    "id": "seoul-culture-4637808536934500255",
     "boardType": "festivals",
     "title": "양수연 가야금 독주회 [기록: 가즌회상]",
     "category": "festival_culture",
@@ -82313,7 +82065,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "endDate": "2026-11-29",
     "applyStartDate": "2026-11-29",
     "applyEndDate": "2026-11-29",
-    "status": "applying",
+    "status": "closed",
     "targetAudience": "초등학생이상 입장가",
     "fee": "전석 1만원 (학생 50% 예술인패스30% 할인)",
     "url": "https://booking.naver.com/booking/12/bizes/1749469",
@@ -82325,103 +82077,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-Day (오늘마감)"
+    "dday": "접수마감"
   },
   {
-    "id": "seoul-res-S261022093911479096",
-    "boardType": "festivals",
-    "title": "(고덕)(일)나무가 달라졌어요",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "광나루한강공원>고덕수변생태공원",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 광나루한강공원>고덕수변생태공원",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-29",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261022093911479096",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1792630042733FU5DQ5P4PGQJYP19HU593BNHZ",
-    "description": "(고덕)(일)나무가 달라졌어요 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S261116180131457703",
-    "boardType": "festivals",
-    "title": "(일)우드 액자속의 시들지 않는 꽃(성인)",
-    "category": "festival_season",
-    "categoryName": "꽃·단풍·계절축제",
-    "badge": "🌸 계절·꽃축제",
-    "organizer": "용산가족공원",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 용산가족공원",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-29",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 성인(우드 액자속의 시들지 않는 꽃)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261116180131457703",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794832989580JPJ2M7KWPKXYK7IW2IWHBOJ8B",
-    "description": "(일)우드 액자속의 시들지 않는 꽃(성인) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-res-S261116214536114177",
-    "boardType": "festivals",
-    "title": "(일)공원에서 들리는 숲의 소리 : 잠자리 나무 피리 만들기(가족)",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "용산가족공원",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 용산가족공원",
-    "startDate": "2026-11-29",
-    "endDate": "2026-11-29",
-    "applyStartDate": "2026-11-29",
-    "applyEndDate": "2026-11-29",
-    "status": "applying",
-    "targetAudience": " 가족(공원에서 들리는 숲의 소리 : 잠자리 나무 피리 만들기)",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261116214536114177",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1794833527775YKVM1G6CRJF2TJ76GTJZ0V3BE",
-    "description": "(일)공원에서 들리는 숲의 소리 : 잠자리 나무 피리 만들기(가족) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "공원탐방",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-Day (오늘마감)"
-  },
-  {
-    "id": "seoul-culture-8477038257512097038",
+    "id": "seoul-culture-4535502471139079929",
     "boardType": "festivals",
     "title": "전시 [보늬]",
     "category": "expo_science",
@@ -82449,10 +82108,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-2678176801071998688",
+    "id": "seoul-culture-8309948951216218981",
     "boardType": "festivals",
     "title": "활동가 실무 역량강화 교육 [노션으로 홈페이지 만들기]",
     "category": "festival_culture",
@@ -82480,10 +82139,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-3"
+    "dday": "D-2"
   },
   {
-    "id": "seoul-culture-1304582204789166429",
+    "id": "seoul-culture-4430034577917091915",
     "boardType": "festivals",
     "title": "제58회 한국오페라연구회 정기연주회 [Ensemble d'Opera Festa]",
     "category": "festival_performance",
@@ -82511,10 +82170,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "영등포구",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "seoul-culture-6057969483477689109",
+    "id": "seoul-culture-945236423306526312",
     "boardType": "festivals",
     "title": "[서울문화재단] 문학으로 모이는 방법들 2026 [한국문학, 위기를 대하는 태도]",
     "category": "festival_tradition",
@@ -82542,10 +82201,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
-    "id": "seoul-culture-2225551005900260336",
+    "id": "seoul-culture-7741912378367723003",
     "boardType": "festivals",
     "title": "[한국양성평등교육진흥원] 올해 마지막 DEI 행사! [기업 맞춤형 다양성 교육 성과 워크숍]",
     "category": "festival_season",
@@ -82573,7 +82232,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-1"
+    "dday": "D-Day (오늘마감)"
   },
   {
     "id": "tourapi-fest-4153641",
@@ -82604,10 +82263,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경상북도",
       "가족나들이"
     ],
-    "dday": "D-42"
+    "dday": "D-41"
   },
   {
-    "id": "seoul-culture-3319565900173027304",
+    "id": "seoul-culture-2643417604756400508",
     "boardType": "festivals",
     "title": "[서울역사박물관] 2026년 딜쿠샤 개관 5주년 기념 작은전시 [딜쿠샤 앳 홈]",
     "category": "expo_science",
@@ -82635,10 +82294,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-210"
+    "dday": "D-209"
   },
   {
-    "id": "seoul-culture-2618754725176897718",
+    "id": "seoul-culture-2862810111064224059",
     "boardType": "festivals",
     "title": "서은혜 작가를 포함한 14인의 발달장애 작가들과 함께하는 [아프리카 미술여행]",
     "category": "festival_culture",
@@ -82666,10 +82325,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-1623975441299388898",
+    "id": "seoul-culture-6524333571894756066",
     "boardType": "festivals",
     "title": "[송파 청년아티스트센터] 예술가와 함께하는 풍납 탐구 생활 12월 프로그램",
     "category": "festival_culture",
@@ -82697,10 +82356,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "송파구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-8240099889394853333",
+    "id": "seoul-culture-4568339556494356621",
     "boardType": "festivals",
     "title": "[중랑문화재단] 2026 중랑아트센터 [나대기 예술아카데미] 12월 프로그램",
     "category": "festival_tradition",
@@ -82728,10 +82387,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중랑구",
       "가족나들이"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
-    "id": "seoul-culture-7962412170995221594",
+    "id": "seoul-culture-7118840152095670091",
     "boardType": "festivals",
     "title": "[청소년극 단막극 연작] 동물X사람X공룡",
     "category": "festival_culture",
@@ -82759,10 +82418,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
-    "id": "seoul-culture-132060956271424772",
+    "id": "seoul-culture-6041620792095349472",
     "boardType": "festivals",
     "title": "[2026공연봄날 공식선정작] 뮤지컬 [앤ANNE]",
     "category": "festival_season",
@@ -82790,10 +82449,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "구로구",
       "가족나들이"
     ],
-    "dday": "D-4"
+    "dday": "D-3"
   },
   {
-    "id": "seoul-culture-147865999054531626",
+    "id": "seoul-culture-3911301399921137368",
     "boardType": "festivals",
     "title": "[2026공연봄날 공식선정작] 수상한 외갓집",
     "category": "festival_season",
@@ -82821,10 +82480,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-4"
+    "dday": "D-3"
   },
   {
-    "id": "seoul-culture-4996682903936475947",
+    "id": "seoul-culture-3783995293345475490",
     "boardType": "festivals",
     "title": "[서초문화재단] 2026 심산영화관 [러브스토리]",
     "category": "festival_tradition",
@@ -82852,10 +82511,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-2"
+    "dday": "D-1"
   },
   {
-    "id": "seoul-culture-3131637941911018015",
+    "id": "seoul-culture-5735373432557418724",
     "boardType": "festivals",
     "title": "[세종문화회관] 2026 누구나 클래식 with 원주시립교향악단",
     "category": "festival_culture",
@@ -82883,10 +82542,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-2"
+    "dday": "D-1"
   },
   {
-    "id": "seoul-culture-7820865710598313275",
+    "id": "seoul-culture-2226633401427911086",
     "boardType": "festivals",
     "title": "임준형의 대금 독주회 [영산會上]",
     "category": "festival_culture",
@@ -82914,7 +82573,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-2"
+    "dday": "D-1"
   },
   {
     "id": "seoul-res-S261120091857492765",
@@ -82945,7 +82604,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261125091929353837",
@@ -82976,7 +82635,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261123095159938255",
@@ -83007,7 +82666,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
+  },
+  {
+    "id": "seoul-res-S261121095141967694",
+    "boardType": "festivals",
+    "title": "딜쿠샤 전시해설 사전예약 (12월)",
+    "category": "expo_science",
+    "categoryName": "박물관·과학·전시",
+    "badge": "🏛️ 박물관·과학·전시",
+    "organizer": "딜쿠샤",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 딜쿠샤",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-31",
+    "status": "applying",
+    "targetAudience": " 제한없음",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261121095141967694",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17952224753071SM2NDUPDZQ8GLEYYC4LP5WDM",
+    "description": "딜쿠샤 전시해설 사전예약 (12월) - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "전시/관람",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261120144539247180",
@@ -83038,7 +82728,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "seoul-res-S261122131152866562",
@@ -83069,7 +82759,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-18"
+    "dday": "D-17"
   },
   {
     "id": "seoul-res-S261122131944412130",
@@ -83100,7 +82790,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261124161034254418",
@@ -83131,7 +82821,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-28"
+    "dday": "D-27"
   },
   {
     "id": "seoul-res-S261124103105869272",
@@ -83162,7 +82852,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261124121421814869",
@@ -83193,7 +82883,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
     "id": "seoul-res-S261124122224617557",
@@ -83224,7 +82914,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-28"
+    "dday": "D-27"
   },
   {
     "id": "seoul-res-S261124123241399728",
@@ -83255,7 +82945,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "seoul-res-S261124124121456719",
@@ -83286,7 +82976,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-24"
+    "dday": "D-23"
   },
   {
     "id": "seoul-res-S261124125001259519",
@@ -83317,7 +83007,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-26"
+    "dday": "D-25"
   },
   {
     "id": "seoul-res-S261124131423491401",
@@ -83348,7 +83038,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261117131359537359",
@@ -83379,131 +83069,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
-  },
-  {
-    "id": "seoul-res-S261103132936088449",
-    "boardType": "festivals",
-    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 통기타",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "석촌호수 아뜰리에",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 석촌호수 아뜰리에",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-29",
-    "applyStartDate": "2026-12-01",
-    "applyEndDate": "2026-12-29",
-    "status": "applying",
-    "targetAudience": " 성인, 청소년",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103132936088449",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681202250PSJVC0A7EURE3UBNHX4AAPN0K",
-    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 통기타 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-30"
-  },
-  {
-    "id": "seoul-res-S261103134909076480",
-    "boardType": "festivals",
-    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 판소리",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "석촌호수 아뜰리에",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 석촌호수 아뜰리에",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-29",
-    "applyStartDate": "2026-12-01",
-    "applyEndDate": "2026-12-29",
-    "status": "applying",
-    "targetAudience": " 성인, 청소년",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103134909076480",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681462836EC1ZPIYDNZ0JEVIW9DSMR3M6K",
-    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 판소리 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-30"
-  },
-  {
-    "id": "seoul-res-S261103135308554491",
-    "boardType": "festivals",
-    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 필라테스",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "석촌호수 아뜰리에",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 석촌호수 아뜰리에",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-29",
-    "applyStartDate": "2026-12-01",
-    "applyEndDate": "2026-12-29",
-    "status": "applying",
-    "targetAudience": " 성인",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135308554491",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17936816323287LIBHKT8YTY1C1BNLCC154IQY",
-    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 필라테스 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-30"
-  },
-  {
-    "id": "seoul-res-S261103135716221203",
-    "boardType": "festivals",
-    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 밸리댄스",
-    "category": "park_eco",
-    "categoryName": "숲·공원 생태체험",
-    "badge": "🌿 숲·공원 생태체험",
-    "organizer": "석촌호수 아뜰리에",
-    "sourceType": "seoul_open_data",
-    "sourceLabel": "서울열린데이터광장 공공예약",
-    "region": "seoul",
-    "regionName": "서울특별시",
-    "location": "서울특별시 석촌호수 아뜰리에",
-    "startDate": "2026-12-01",
-    "endDate": "2026-12-29",
-    "applyStartDate": "2026-12-01",
-    "applyEndDate": "2026-12-29",
-    "status": "applying",
-    "targetAudience": " 성인",
-    "fee": "무료",
-    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135716221203",
-    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681872629UO6QKDF2ASPWV9Q0MKO98XLLJ",
-    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 밸리댄스 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
-    "tags": [
-      "서울공공예약",
-      "교육체험",
-      "어린이체험",
-      "가족예약"
-    ],
-    "dday": "D-30"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261103135945867492",
@@ -83534,7 +83100,162 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-30"
+    "dday": "D-29"
+  },
+  {
+    "id": "seoul-res-S261103132936088449",
+    "boardType": "festivals",
+    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 통기타",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "석촌호수 아뜰리에",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 석촌호수 아뜰리에",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-29",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-29",
+    "status": "applying",
+    "targetAudience": " 성인, 청소년",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103132936088449",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681202250PSJVC0A7EURE3UBNHX4AAPN0K",
+    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 통기타 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-29"
+  },
+  {
+    "id": "seoul-res-S261103134909076480",
+    "boardType": "festivals",
+    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 판소리",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "석촌호수 아뜰리에",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 석촌호수 아뜰리에",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-29",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-29",
+    "status": "applying",
+    "targetAudience": " 성인, 청소년",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103134909076480",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681462836EC1ZPIYDNZ0JEVIW9DSMR3M6K",
+    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 판소리 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-29"
+  },
+  {
+    "id": "seoul-res-S261103135308554491",
+    "boardType": "festivals",
+    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 필라테스",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "석촌호수 아뜰리에",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 석촌호수 아뜰리에",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-29",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-29",
+    "status": "applying",
+    "targetAudience": " 성인",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135308554491",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17936816323287LIBHKT8YTY1C1BNLCC154IQY",
+    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 필라테스 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-29"
+  },
+  {
+    "id": "seoul-res-S261103135716221203",
+    "boardType": "festivals",
+    "title": "[12월 석촌호수 아뜰리에 교육 프로그램] 밸리댄스",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "석촌호수 아뜰리에",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 석촌호수 아뜰리에",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-29",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-29",
+    "status": "applying",
+    "targetAudience": " 성인",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261103135716221203",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1793681872629UO6QKDF2ASPWV9Q0MKO98XLLJ",
+    "description": "[12월 석촌호수 아뜰리에 교육 프로그램] 밸리댄스 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-29"
+  },
+  {
+    "id": "seoul-res-S261124090242149360",
+    "boardType": "festivals",
+    "title": "석호정 활쏘기",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "중부공원여가센터>국궁장(석호정)",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 중부공원여가센터>국궁장(석호정)",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-06",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-06",
+    "status": "applying",
+    "targetAudience": " 성인(성인(유료))",
+    "fee": "유료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261124090242149360",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795478726181VTVG014S0CA3K9GL3HTNZAI91",
+    "description": "석호정 활쏘기 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "공원탐방",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-6"
   },
   {
     "id": "seoul-res-S261024103756877025",
@@ -83565,10 +83286,41 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-4906524216690084347",
+    "id": "seoul-res-S260507114044540823",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터] - (상시/방문) 12월 반려식물클리닉",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-12-01",
+    "endDate": "2026-12-31",
+    "applyStartDate": "2026-12-01",
+    "applyEndDate": "2026-12-31",
+    "status": "applying",
+    "targetAudience": " 성인(18세 이상)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260507114044540823",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17781223443742LSQKJMHBPIGZZ12RSW0ZKF4H",
+    "description": "[노원정원지원센터] - (상시/방문) 12월 반려식물클리닉 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-31"
+  },
+  {
+    "id": "seoul-culture-6987319625525482108",
     "boardType": "festivals",
     "title": "[마포구립서강도서관] 12월 문화프로그램",
     "category": "festival_culture",
@@ -83596,10 +83348,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-7450924994388506667",
+    "id": "seoul-culture-7901916135383669103",
     "boardType": "festivals",
     "title": "[중랑문화재단] 2026 찾아가는 유랑극단 [고래바위에서 기다려]",
     "category": "festival_tradition",
@@ -83627,10 +83379,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중랑구",
       "가족나들이"
     ],
-    "dday": "D-3"
+    "dday": "D-2"
   },
   {
-    "id": "seoul-culture-4555820278931565451",
+    "id": "seoul-culture-3806995903152607842",
     "boardType": "festivals",
     "title": "손철주의 오래된 그림공부 [이런 그림 저런 해석]",
     "category": "festival_culture",
@@ -83658,7 +83410,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-3"
+    "dday": "D-2"
   },
   {
     "id": "seoul-res-S261120092539063466",
@@ -83689,7 +83441,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-3"
+    "dday": "D-2"
   },
   {
     "id": "seoul-res-S261103140208764871",
@@ -83720,7 +83472,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261103140542023182",
@@ -83751,7 +83503,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261103140744429865",
@@ -83782,7 +83534,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261103140945275750",
@@ -83813,7 +83565,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261103141140763088",
@@ -83844,7 +83596,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261124091317323287",
@@ -83875,7 +83627,69 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
+  },
+  {
+    "id": "seoul-res-S261119165616069038",
+    "boardType": "festivals",
+    "title": "(수,일)잡학다식 식집사",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "중부공원여가센터>중부공원여가센터 1층 프로그램 교육실",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 중부공원여가센터>중부공원여가센터 1층 프로그램 교육실",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-20",
+    "applyStartDate": "2026-12-02",
+    "applyEndDate": "2026-12-20",
+    "status": "applying",
+    "targetAudience": " 성인(성인)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261119165616069038",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795075181840ZJWYOWY07VR131E7AOYOITRD0",
+    "description": "(수,일)잡학다식 식집사 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "공원탐방",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-20"
+  },
+  {
+    "id": "seoul-res-S260910100256256439",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터/수] - 반려식물학교 12월 '정원전문가초청특강 - 출발! 정원여행'",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "applyStartDate": "2026-12-02",
+    "applyEndDate": "2026-12-02",
+    "status": "applying",
+    "targetAudience": " 제한없음",
+    "fee": "유료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260910100256256439",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1789002299576FNOLWXKG6QFNIO055CX2C32UQ",
+    "description": "[노원정원지원센터/수] - 반려식물학교 12월 '정원전문가초청특강 - 출발! 정원여행' - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-2"
   },
   {
     "id": "seoul-res-S261125093220707824",
@@ -83906,10 +83720,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-3"
+    "dday": "D-2"
   },
   {
-    "id": "seoul-culture-6314690983457965920",
+    "id": "seoul-culture-7497876145331358251",
     "boardType": "festivals",
     "title": "[서울시립 서서울미술관] 뉴미디어 국제전 《셰자드 다우드: 미래의 기억》",
     "category": "expo_science",
@@ -83937,10 +83751,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "금천구",
       "가족나들이"
     ],
-    "dday": "D-91"
+    "dday": "D-90"
   },
   {
-    "id": "seoul-culture-2098164176552813261",
+    "id": "seoul-culture-3360538470191311279",
     "boardType": "festivals",
     "title": "[마포구립서강도서관] 12월/어린이메이킹 [해봄아 노올자! 해봄맘껏Time]",
     "category": "festival_season",
@@ -83968,10 +83782,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-7942172702298940864",
+    "id": "seoul-culture-215921591452385088",
     "boardType": "festivals",
     "title": "연극 [카즈오カズオ]",
     "category": "festival_performance",
@@ -83999,10 +83813,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
-    "id": "seoul-culture-442480374207197727",
+    "id": "seoul-culture-1242377149979075098",
     "boardType": "festivals",
     "title": "[서울시립 북서울미술관] 《보편타당한 당신 ― 심이다은》 전시 연계 워크숍 〈이미 세계에서 사라졌을지 몰라도〉 2회차",
     "category": "expo_science",
@@ -84030,10 +83844,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "노원구",
       "가족나들이"
     ],
-    "dday": "D-4"
+    "dday": "D-3"
   },
   {
-    "id": "seoul-culture-5497662292431731744",
+    "id": "seoul-culture-3379519223949254652",
     "boardType": "festivals",
     "title": "문빈 해금 독주회 [상령상풀이,자진한잎]",
     "category": "festival_culture",
@@ -84061,7 +83875,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-4"
+    "dday": "D-3"
   },
   {
     "id": "seoul-res-S261119092026153194",
@@ -84092,7 +83906,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-30"
+    "dday": "D-29"
   },
   {
     "id": "seoul-res-S260313172048070052",
@@ -84123,7 +83937,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-4"
+    "dday": "D-3"
   },
   {
     "id": "seoul-res-S261123102606576531",
@@ -84154,7 +83968,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-19"
+    "dday": "D-18"
   },
   {
     "id": "seoul-res-S260506210200244808",
@@ -84185,7 +83999,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "tourapi-fest-3522322",
@@ -84216,10 +84030,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "가족나들이"
     ],
-    "dday": "D-21"
+    "dday": "D-20"
   },
   {
-    "id": "seoul-culture-8097397539596949251",
+    "id": "seoul-culture-6232735939020740980",
     "boardType": "festivals",
     "title": "[강동문화재단] 리트플레이 [겨울나그네]",
     "category": "festival_tradition",
@@ -84247,10 +84061,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강동구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-5208362606476553322",
+    "id": "seoul-culture-6386037074542698314",
     "boardType": "festivals",
     "title": "2026 세대같이 한마당",
     "category": "festival_light",
@@ -84278,10 +84092,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "성북구",
       "가족나들이"
     ],
-    "dday": "D-5"
+    "dday": "D-4"
   },
   {
-    "id": "seoul-culture-5689013574904601350",
+    "id": "seoul-culture-4185675237818502091",
     "boardType": "festivals",
     "title": "[서울도서관] 2026 서울도서관 송년라디오",
     "category": "festival_culture",
@@ -84309,10 +84123,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-5"
+    "dday": "D-4"
   },
   {
-    "id": "seoul-culture-3991825789700322169",
+    "id": "seoul-culture-8561057078905983953",
     "boardType": "festivals",
     "title": "2026 서울도서관 송년라디오",
     "category": "festival_culture",
@@ -84340,7 +84154,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-5"
+    "dday": "D-4"
   },
   {
     "id": "seoul-res-S261122085406135970",
@@ -84371,7 +84185,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-5"
+    "dday": "D-4"
   },
   {
     "id": "tourapi-fest-4144190",
@@ -84402,7 +84216,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "인천광역시",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
     "id": "tourapi-fest-4088149",
@@ -84433,7 +84247,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
     "id": "tourapi-fest-1762432",
@@ -84464,7 +84278,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-98"
+    "dday": "D-97"
   },
   {
     "id": "tourapi-fest-4108260",
@@ -84495,10 +84309,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-6595851372060791979",
+    "id": "seoul-culture-1638341479106040322",
     "boardType": "festivals",
     "title": "[서울시립과학관] MarsQuake! 미스터리 실험실",
     "category": "expo_science",
@@ -84526,10 +84340,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "노원구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-6357398136639560407",
+    "id": "seoul-culture-3640238261768708051",
     "boardType": "festivals",
     "title": "[용산문화재단] 해설이 있는 탱고와 반도네온의 선율",
     "category": "festival_tradition",
@@ -84557,10 +84371,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-2445551722811066306",
+    "id": "seoul-culture-4252819340946883096",
     "boardType": "festivals",
     "title": "아이와 함께 듣는 겨울의 클래식 동화 [비발디에서 디즈니까지]",
     "category": "festival_culture",
@@ -84588,10 +84402,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "송파구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-7334329100556470753",
+    "id": "seoul-culture-4560407200101063356",
     "boardType": "festivals",
     "title": "[용산문화재단] 2026 문화교류 페스티벌 [안녕(Hola)!, 아르헨티나]",
     "category": "festival_tradition",
@@ -84619,10 +84433,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-8246191368235538211",
+    "id": "seoul-culture-8367882267201749529",
     "boardType": "festivals",
     "title": "[서울남산국악당] 국가무형유산 승전무 [통영 가무악 남산에서 춤추다]",
     "category": "festival_culture",
@@ -84650,10 +84464,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-8556565885219584033",
+    "id": "seoul-culture-3263884129369162554",
     "boardType": "festivals",
     "title": "[서초문화재단] 서리풀 고음악 시리즈 [바로크 노엘]",
     "category": "festival_tradition",
@@ -84681,10 +84495,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
-    "id": "seoul-culture-5119780726729765640",
+    "id": "seoul-culture-2922949726202324161",
     "boardType": "festivals",
     "title": "제3회 오르비스 플루트 앙상블 정기연주회 [향수 : REWIND]",
     "category": "festival_culture",
@@ -84712,7 +84526,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "양천구",
       "가족나들이"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
     "id": "seoul-res-S261119110035761720",
@@ -84743,7 +84557,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
     "id": "seoul-res-S261119171213569955",
@@ -84774,7 +84588,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "seoul-res-S261117152823716434",
@@ -84805,7 +84619,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-6"
+    "dday": "D-5"
   },
   {
     "id": "seoul-res-S261108140419394281",
@@ -84836,7 +84650,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "seoul-res-S261120090809504161",
@@ -84867,7 +84681,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "seoul-res-S261120093514081268",
@@ -84898,7 +84712,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "tourapi-fest-4095478",
@@ -84929,7 +84743,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "부산광역시",
       "TourAPI"
     ],
-    "dday": "D-7"
+    "dday": "D-6"
   },
   {
     "id": "seoul-res-S261120085938221422",
@@ -84960,7 +84774,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
+  },
+  {
+    "id": "seoul-res-S261120100348111192",
+    "boardType": "festivals",
+    "title": "(일)남산 숲탐정 명탐정",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "남산 한남유아숲체험원",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 남산 한남유아숲체험원",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-20",
+    "applyStartDate": "2026-12-06",
+    "applyEndDate": "2026-12-20",
+    "status": "applying",
+    "targetAudience": " 가족(초등이상 가족)",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261120100348111192",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795136760500BLK2NBEHW1N1C1AXWBGNSYHUB",
+    "description": "(일)남산 숲탐정 명탐정 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "공원탐방",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-20"
   },
   {
     "id": "seoul-res-S261117181132350872",
@@ -84991,7 +84836,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
     "id": "seoul-res-S261120095233734837",
@@ -85022,7 +84867,69 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-21"
+    "dday": "D-20"
+  },
+  {
+    "id": "seoul-res-S260508193232952522",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터/일] - 반려식물학교 12월 '정원쉼표'",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-20",
+    "applyStartDate": "2026-12-06",
+    "applyEndDate": "2026-12-20",
+    "status": "applying",
+    "targetAudience": " 제한없음(가족, 친구, 연인 등 (2인 이상))",
+    "fee": "유료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508193232952522",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1778236674840LLJ6CK13U9K49GCM0SIW7A46C",
+    "description": "[노원정원지원센터/일] - 반려식물학교 12월 '정원쉼표' - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-20"
+  },
+  {
+    "id": "seoul-res-S261128091655321306",
+    "boardType": "festivals",
+    "title": "［12월(일)］연의 생태 놀이",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "에코스페이스 연의(2026)",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 에코스페이스 연의(2026)",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "applyStartDate": "2026-12-06",
+    "applyEndDate": "2026-12-06",
+    "status": "applying",
+    "targetAudience": " 가족",
+    "fee": "무료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S261128091655321306",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1795825167324SERDVB51ZNL7TDZMTPFT6NPN6",
+    "description": "［12월(일)］연의 생태 놀이 - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-6"
   },
   {
     "id": "tourapi-fest-4178037",
@@ -85053,10 +84960,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-9"
+    "dday": "D-8"
   },
   {
-    "id": "seoul-culture-5714689460659661775",
+    "id": "seoul-culture-5282534125396220987",
     "boardType": "festivals",
     "title": "Inward and Beyond - 변은아 개인전",
     "category": "festival_culture",
@@ -85084,10 +84991,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
-    "id": "seoul-culture-5260231904328477789",
+    "id": "seoul-culture-413931284947096039",
     "boardType": "festivals",
     "title": "2026 서울 한국춤 페스티벌",
     "category": "festival_culture",
@@ -85115,10 +85022,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-9"
+    "dday": "D-8"
   },
   {
-    "id": "seoul-culture-2181715672901593105",
+    "id": "seoul-culture-3755359366855442453",
     "boardType": "festivals",
     "title": "앙상블 피츠 창단연주회",
     "category": "festival_culture",
@@ -85146,10 +85053,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-8"
+    "dday": "D-7"
   },
   {
-    "id": "seoul-culture-7824528629075775943",
+    "id": "seoul-culture-6659538897942222821",
     "boardType": "festivals",
     "title": "강은실 바이올린독주회",
     "category": "festival_culture",
@@ -85177,10 +85084,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강서구",
       "가족나들이"
     ],
-    "dday": "D-9"
+    "dday": "D-8"
   },
   {
-    "id": "seoul-culture-6590323598274702710",
+    "id": "seoul-culture-5826174979595253273",
     "boardType": "festivals",
     "title": "비바챔버앙상블 제7회 정기연주회",
     "category": "festival_culture",
@@ -85208,10 +85115,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-10"
+    "dday": "D-9"
   },
   {
-    "id": "seoul-culture-8793661370271917927",
+    "id": "seoul-culture-6522984784657010504",
     "boardType": "festivals",
     "title": "컨템포러리 사물 : 소리의 확장",
     "category": "festival_culture",
@@ -85239,10 +85146,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-10"
+    "dday": "D-9"
   },
   {
-    "id": "seoul-culture-3082336362879331563",
+    "id": "seoul-culture-3992112289078028775",
     "boardType": "festivals",
     "title": "[서울돈화문국악당] 오드리 [세 대의 가야금, 하나의 장면]",
     "category": "festival_culture",
@@ -85270,7 +85177,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-10"
+    "dday": "D-9"
   },
   {
     "id": "seoul-res-S261120090932757761",
@@ -85301,7 +85208,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-31"
+    "dday": "D-30"
   },
   {
     "id": "seoul-res-S261015152624527779",
@@ -85332,10 +85239,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-10"
+    "dday": "D-9"
   },
   {
-    "id": "seoul-culture-5906399011577650724",
+    "id": "seoul-culture-9117736542353659249",
     "boardType": "festivals",
     "title": "[서울시립 북서울미술관] 국제교류전 《사운드는 언제나 살아있다》",
     "category": "expo_science",
@@ -85363,10 +85270,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "노원구",
       "가족나들이"
     ],
-    "dday": "D-112"
+    "dday": "D-111"
   },
   {
-    "id": "seoul-culture-911855325339338157",
+    "id": "seoul-culture-2685910496008999060",
     "boardType": "festivals",
     "title": "[2026공연봄날 공식선정작] 연희 판타지아",
     "category": "festival_season",
@@ -85394,10 +85301,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
-    "id": "seoul-culture-5294598886648552302",
+    "id": "seoul-culture-1386491414589853561",
     "boardType": "festivals",
     "title": "[2026공연봄날 공식선정작] 화이트 라이 크리스마스",
     "category": "festival_season",
@@ -85425,10 +85332,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "성동구",
       "가족나들이"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
-    "id": "seoul-culture-5688804644241447612",
+    "id": "seoul-culture-1954622840024205696",
     "boardType": "festivals",
     "title": "2026 이민하 피리 독주회",
     "category": "festival_culture",
@@ -85456,10 +85363,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-11"
+    "dday": "D-10"
   },
   {
-    "id": "seoul-culture-270604677270563126",
+    "id": "seoul-culture-208755792136523655",
     "boardType": "festivals",
     "title": "2026 제45회 대한민국작곡상 연주회",
     "category": "festival_culture",
@@ -85487,10 +85394,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-11"
+    "dday": "D-10"
   },
   {
-    "id": "seoul-culture-7797867125584583593",
+    "id": "seoul-culture-991720286848315910",
     "boardType": "festivals",
     "title": "[서초문화재단] 2026 서리풀 송년음악회 [Eve of New Beginning]",
     "category": "festival_tradition",
@@ -85518,7 +85425,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-11"
+    "dday": "D-10"
   },
   {
     "id": "seoul-res-S261117174722914176",
@@ -85549,7 +85456,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-11"
+    "dday": "D-10"
+  },
+  {
+    "id": "seoul-res-S260508192502185748",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터/목] - 반려식물학교 12월 '사회적약자가드닝'",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-24",
+    "applyStartDate": "2026-12-10",
+    "applyEndDate": "2026-12-24",
+    "status": "applying",
+    "targetAudience": " 제한없음(개인 혹은 단체)",
+    "fee": "유료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508192502185748",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=1778235980808CBGB5BJFET0K0Q7Z6Y3FQTHYB",
+    "description": "[노원정원지원센터/목] - 반려식물학교 12월 '사회적약자가드닝' - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-24"
   },
   {
     "id": "tourapi-fest-1139979",
@@ -85580,7 +85518,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "충청남도",
       "가족나들이"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "tourapi-fest-2515174",
@@ -85611,7 +85549,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
     "id": "tourapi-fest-3035607",
@@ -85642,7 +85580,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-42"
+    "dday": "D-41"
   },
   {
     "id": "tourapi-fest-1095732",
@@ -85673,7 +85611,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-63"
+    "dday": "D-62"
   },
   {
     "id": "tourapi-fest-2785797",
@@ -85704,10 +85642,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-6461871832153728884",
+    "id": "seoul-culture-6587680555145546256",
     "boardType": "festivals",
     "title": "2026 서울빛초롱축제",
     "category": "festival_light",
@@ -85735,10 +85673,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-63"
+    "dday": "D-62"
   },
   {
-    "id": "seoul-culture-1213568443641407702",
+    "id": "seoul-culture-618975380676256654",
     "boardType": "festivals",
     "title": "2026 광화문마켓",
     "category": "park_eco",
@@ -85766,10 +85704,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-42"
+    "dday": "D-41"
   },
   {
-    "id": "seoul-culture-4875767885637619145",
+    "id": "seoul-culture-1166122613410516951",
     "boardType": "festivals",
     "title": "[서울시] 2026 서울라이트 광화문 [윤슬 : 시간의 수면]",
     "category": "festival_light",
@@ -85797,10 +85735,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-42"
+    "dday": "D-41"
   },
   {
-    "id": "seoul-culture-3229786163487193705",
+    "id": "seoul-culture-3904198848509753696",
     "boardType": "festivals",
     "title": "[서울도서관] 12월 작가힙톡(Hip-Talk) - (김지수) 극한 생존 시대를 사는 마음의 기술, 의젓함",
     "category": "festival_culture",
@@ -85828,10 +85766,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-19"
+    "dday": "D-18"
   },
   {
-    "id": "seoul-culture-1288332021218613544",
+    "id": "seoul-culture-11727181503502424",
     "boardType": "festivals",
     "title": "[서초문화재단] 2026 고음악 오디세이 [음악의 언어 Theatrum(극장)]",
     "category": "festival_tradition",
@@ -85859,10 +85797,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
-    "id": "seoul-culture-8472913496360692313",
+    "id": "seoul-culture-7390494541011305519",
     "boardType": "festivals",
     "title": "두 영혼, 하나의 선율 [박혜미 피아노 독주회]",
     "category": "festival_culture",
@@ -85890,10 +85828,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
-    "id": "seoul-culture-5697895006746427024",
+    "id": "seoul-culture-1272311154225967643",
     "boardType": "festivals",
     "title": "카로스 타악기 앙상블 109회 정기연주회 [크리스마스 이야기]",
     "category": "festival_culture",
@@ -85921,7 +85859,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
     "id": "seoul-res-S261117181636216286",
@@ -85952,10 +85890,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-12"
+    "dday": "D-11"
   },
   {
-    "id": "seoul-culture-8719515815031450981",
+    "id": "seoul-culture-5725498173180941348",
     "boardType": "festivals",
     "title": "[서울시립교향악단] 2026 서울시향 미라클(美樂Classic) 서울 : 별빛 아래, 우리의 크리스마스",
     "category": "festival_light",
@@ -85983,10 +85921,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
-    "id": "seoul-culture-491324992027669533",
+    "id": "seoul-culture-1089108767088247695",
     "boardType": "festivals",
     "title": "[꿈의숲아트센터] 2026 꿈의숲 송년 클래식 만찬 [드림포레스트 키친]",
     "category": "park_eco",
@@ -86014,10 +85952,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강북구",
       "가족나들이"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
   },
   {
-    "id": "seoul-culture-1792644239766955125",
+    "id": "seoul-culture-7663764351809535144",
     "boardType": "festivals",
     "title": "[성북문화재단] 꿈빛극장 기획공연 윈터콘서트 [소란: 눈이 부신 우리]",
     "category": "festival_light",
@@ -86045,7 +85983,38 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "성북구",
       "가족나들이"
     ],
-    "dday": "D-13"
+    "dday": "D-12"
+  },
+  {
+    "id": "seoul-res-S260508190933882358",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터/토] - 반려식물학교 12월 '가족가드닝'",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-26",
+    "applyStartDate": "2026-12-12",
+    "applyEndDate": "2026-12-26",
+    "status": "applying",
+    "targetAudience": " 제한없음(가족(최대3인))",
+    "fee": "유료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508190933882358",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17782351291477YAY6LWZP0M4IDRQHF7TYQYEF",
+    "description": "[노원정원지원센터/토] - 반려식물학교 12월 '가족가드닝' - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-26"
   },
   {
     "id": "seoul-res-S261127094544337311",
@@ -86076,10 +86045,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
-    "id": "seoul-culture-1148005027626308150",
+    "id": "seoul-culture-3489323939011402118",
     "boardType": "festivals",
     "title": "소프라노 이은미 리사이틀 : NONOSTANTE",
     "category": "festival_culture",
@@ -86107,10 +86076,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
-    "id": "seoul-culture-4914531828652057650",
+    "id": "seoul-culture-346202562109320184",
     "boardType": "festivals",
     "title": "[마포구립서강도서관] 12월/어린이메이킹 [행복맘껏time] 두 번째 일요일은 해봄공간 오픈데이",
     "category": "festival_season",
@@ -86138,10 +86107,41 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-14"
+    "dday": "D-13"
   },
   {
-    "id": "seoul-culture-6626532082527863937",
+    "id": "seoul-res-S260508192037665305",
+    "boardType": "festivals",
+    "title": "[노원정원지원센터/일] - 반려식물학교 12월 '꼬마가드닝'",
+    "category": "park_eco",
+    "categoryName": "숲·공원 생태체험",
+    "badge": "🌿 숲·공원 생태체험",
+    "organizer": "노원정원지원센터",
+    "sourceType": "seoul_open_data",
+    "sourceLabel": "서울열린데이터광장 공공예약",
+    "region": "seoul",
+    "regionName": "서울특별시",
+    "location": "서울특별시 노원정원지원센터",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-27",
+    "applyStartDate": "2026-12-13",
+    "applyEndDate": "2026-12-27",
+    "status": "applying",
+    "targetAudience": " 어린이(만 5세 ~ 8세)",
+    "fee": "유료",
+    "url": "https://yeyak.seoul.go.kr/web/reservation/selectReservView.do?rsv_svc_id=S260508192037665305",
+    "imageUrl": "https://yeyak.seoul.go.kr/web/common/file/FileDown.do?file_id=17782357037743FQDLPQMVDWPW6KT51K4MQ2PI",
+    "description": "[노원정원지원센터/일] - 반려식물학교 12월 '꼬마가드닝' - 서울시 공공서비스예약 공식 가족 문화/생태 체험 프로그램입니다.",
+    "tags": [
+      "서울공공예약",
+      "교육체험",
+      "어린이체험",
+      "가족예약"
+    ],
+    "dday": "D-27"
+  },
+  {
+    "id": "seoul-culture-4196087005090968340",
     "boardType": "festivals",
     "title": "서울오라토리오 특별연주회 [헨델 '메시야']",
     "category": "festival_culture",
@@ -86169,7 +86169,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강동구",
       "가족나들이"
     ],
-    "dday": "D-16"
+    "dday": "D-15"
   },
   {
     "id": "tourapi-fest-4115260",
@@ -86200,10 +86200,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-28"
+    "dday": "D-27"
   },
   {
-    "id": "seoul-culture-8351446384451719107",
+    "id": "seoul-culture-8541758684820874120",
     "boardType": "festivals",
     "title": "[쿼드, 연극의 질문들] 서안화차",
     "category": "festival_tradition",
@@ -86231,10 +86231,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-28"
+    "dday": "D-27"
   },
   {
-    "id": "seoul-culture-6839650543399697837",
+    "id": "seoul-culture-3623866574728631984",
     "boardType": "festivals",
     "title": "제51회 대한민국전승공예대전",
     "category": "expo_science",
@@ -86262,10 +86262,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강남구",
       "가족나들이"
     ],
-    "dday": "D-25"
+    "dday": "D-24"
   },
   {
-    "id": "seoul-culture-883187251389387771",
+    "id": "seoul-culture-5472569968832615290",
     "boardType": "festivals",
     "title": "2026 제11회 서화·공예 명장대전",
     "category": "expo_science",
@@ -86293,10 +86293,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-22"
+    "dday": "D-21"
   },
   {
-    "id": "seoul-culture-4529633875604297139",
+    "id": "seoul-culture-5744362966964073546",
     "boardType": "festivals",
     "title": "[강동문화재단] 마티네 콘서트Ⅴ: 윈터 마티네(Winter Matinee) 송영훈의 4 첼리스트",
     "category": "festival_tradition",
@@ -86324,10 +86324,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강동구",
       "가족나들이"
     ],
-    "dday": "D-17"
+    "dday": "D-16"
   },
   {
-    "id": "seoul-culture-2960949357446558740",
+    "id": "seoul-culture-755192441111124869",
     "boardType": "festivals",
     "title": "[서초문화원] 2026 송년음악회 : 크로스오버 콘서트",
     "category": "park_eco",
@@ -86355,10 +86355,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-17"
+    "dday": "D-16"
   },
   {
-    "id": "seoul-culture-8019466334439407346",
+    "id": "seoul-culture-77293828446896547",
     "boardType": "festivals",
     "title": "클래식 스테이지 온 스크린 [빈 국립 발레 : 호두까기 인형]",
     "category": "park_eco",
@@ -86389,7 +86389,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
     "dday": "접수마감"
   },
   {
-    "id": "seoul-culture-5639923805094021063",
+    "id": "seoul-culture-3289327289748800874",
     "boardType": "festivals",
     "title": "[서울시립미술관 서소문본관] 송수련컬렉션 기증기획전 《관조―추상》",
     "category": "expo_science",
@@ -86417,10 +86417,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-112"
+    "dday": "D-111"
   },
   {
-    "id": "seoul-culture-8982794466898921467",
+    "id": "seoul-culture-8681160288640648178",
     "boardType": "festivals",
     "title": "힙합 뮤지컬 [킬링 맥벌스]",
     "category": "festival_performance",
@@ -86448,10 +86448,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-35"
+    "dday": "D-34"
   },
   {
-    "id": "seoul-culture-6977091747628763267",
+    "id": "seoul-culture-2087248935164414064",
     "boardType": "festivals",
     "title": "COME BACK HOME [BLACK STRING] 창단 15주년 기념 공연",
     "category": "expo_science",
@@ -86479,7 +86479,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서대문구",
       "가족나들이"
     ],
-    "dday": "D-18"
+    "dday": "D-17"
   },
   {
     "id": "tourapi-fest-4178087",
@@ -86510,7 +86510,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전북특별자치도",
       "가족나들이"
     ],
-    "dday": "D-26"
+    "dday": "D-25"
   },
   {
     "id": "tourapi-fest-3432658",
@@ -86541,10 +86541,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "TourAPI"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-2048990306426214077",
+    "id": "seoul-culture-3540814616712567114",
     "boardType": "festivals",
     "title": "[서울시청] 서울광장 스케이트장",
     "category": "festival_culture",
@@ -86572,10 +86572,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-72"
+    "dday": "D-71"
   },
   {
-    "id": "seoul-culture-3492169691659229392",
+    "id": "seoul-culture-1802042840734659322",
     "boardType": "festivals",
     "title": "[마포문화재단] 2026 M 송년발레 [호두까기 인형]",
     "category": "festival_tradition",
@@ -86603,10 +86603,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "마포구",
       "가족나들이"
     ],
-    "dday": "D-21"
+    "dday": "D-20"
   },
   {
-    "id": "seoul-culture-8566937674944846304",
+    "id": "seoul-culture-8407708969895556460",
     "boardType": "festivals",
     "title": "[서울도서관] 12월 작가힙톡(Hip-Talk) - (희정) 어떻게 떠나고, 어떻게 기억될 것인가",
     "category": "festival_culture",
@@ -86634,10 +86634,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-19"
+    "dday": "D-18"
   },
   {
-    "id": "seoul-culture-3511415550534451583",
+    "id": "seoul-culture-6224240002323355221",
     "boardType": "festivals",
     "title": "[백범김구기념관] 중학생 진로(학예사) 체험프로그램 [나도 박물관 사람!]",
     "category": "expo_science",
@@ -86665,10 +86665,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "용산구",
       "가족나들이"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
-    "id": "seoul-culture-8476245168653992712",
+    "id": "seoul-culture-1396306477407030790",
     "boardType": "festivals",
     "title": "[강동문화재단] 이자람 판소리 갈라 시리즈 [바탕]",
     "category": "festival_tradition",
@@ -86696,10 +86696,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강동구",
       "가족나들이"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
-    "id": "seoul-culture-4255455724266736420",
+    "id": "seoul-culture-3506895546969162553",
     "boardType": "festivals",
     "title": "[꿈의숲아트센터] 2026 꿈의숲 시즌콘서트 : Winter Blossom_신인류",
     "category": "park_eco",
@@ -86727,7 +86727,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강북구",
       "가족나들이"
     ],
-    "dday": "D-20"
+    "dday": "D-19"
   },
   {
     "id": "seoul-res-S261119110931836896",
@@ -86758,10 +86758,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
-    "id": "seoul-culture-227129504758499054",
+    "id": "seoul-culture-1336541328002848527",
     "boardType": "festivals",
     "title": "[서울시립과학관] 과학교양 진로 북토크: 과학 공학과 애니메이션을 연결하다",
     "category": "expo_science",
@@ -86789,7 +86789,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "노원구",
       "가족나들이"
     ],
-    "dday": "D-21"
+    "dday": "D-20"
   },
   {
     "id": "seoul-res-S261120090745913025",
@@ -86820,10 +86820,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-21"
+    "dday": "D-20"
   },
   {
-    "id": "seoul-culture-6897005277065389073",
+    "id": "seoul-culture-2919284824366552719",
     "boardType": "festivals",
     "title": "기미르 개인전 [변온 비늘 근처] 한반도 토종&해양 파충류 세밀화",
     "category": "festival_light",
@@ -86851,10 +86851,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-30"
+    "dday": "D-29"
   },
   {
-    "id": "rss-seoul-5567118081675319277",
+    "id": "rss-seoul-9091714830795580339",
     "boardType": "festivals",
     "title": "기미르 개인전 [변온 비늘 근처] 한반도 토종&amp;해양 파충류 세밀화",
     "category": "festival_light",
@@ -86881,10 +86881,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "정부공공데이터",
       "서울"
     ],
-    "dday": "D-30"
+    "dday": "D-29"
   },
   {
-    "id": "seoul-culture-6280338326468202468",
+    "id": "seoul-culture-9207288948052913458",
     "boardType": "festivals",
     "title": "첩첩산맥 : 소리의 지형도",
     "category": "festival_culture",
@@ -86912,10 +86912,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-24"
+    "dday": "D-23"
   },
   {
-    "id": "seoul-culture-9003075988853198649",
+    "id": "seoul-culture-2256767588908649237",
     "boardType": "festivals",
     "title": "[서초문화재단] 2026서리풀 어울림 콘서트 [바이올리니스트 김지선의 Dia:logue-graph]",
     "category": "festival_tradition",
@@ -86943,10 +86943,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-23"
+    "dday": "D-22"
   },
   {
-    "id": "seoul-culture-4198326063339705450",
+    "id": "seoul-culture-2483032844679911494",
     "boardType": "festivals",
     "title": "2026 카즈미 타테이시 트리오 내한공연-지브리, 재즈를 만나다-(서울)",
     "category": "festival_performance",
@@ -86974,7 +86974,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "영등포구",
       "가족나들이"
     ],
-    "dday": "D-23"
+    "dday": "D-22"
   },
   {
     "id": "tourapi-fest-2802077",
@@ -87005,7 +87005,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-24"
+    "dday": "D-23"
   },
   {
     "id": "tourapi-fest-2630385",
@@ -87036,10 +87036,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-76"
+    "dday": "D-75"
   },
   {
-    "id": "seoul-culture-7394253198853376938",
+    "id": "seoul-culture-454216947236623489",
     "boardType": "festivals",
     "title": "동물의 사육제에 초대받은 하피스트",
     "category": "festival_culture",
@@ -87098,7 +87098,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대구광역시",
       "TourAPI"
     ],
-    "dday": "D-35"
+    "dday": "D-34"
   },
   {
     "id": "tourapi-fest-2802702",
@@ -87129,7 +87129,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-72"
+    "dday": "D-71"
   },
   {
     "id": "tourapi-fest-2933428",
@@ -87160,10 +87160,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "울산광역시",
       "가족나들이"
     ],
-    "dday": "D-28"
+    "dday": "D-27"
   },
   {
-    "id": "seoul-culture-9149281790706115382",
+    "id": "seoul-culture-3561846937757804608",
     "boardType": "festivals",
     "title": "2026 카즈미 타테이시 트리오 내한공연-크리스마스, 재즈를 만나다-(서울)",
     "category": "festival_performance",
@@ -87191,10 +87191,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강동구",
       "가족나들이"
     ],
-    "dday": "D-25"
+    "dday": "D-24"
   },
   {
-    "id": "seoul-culture-5883448644192252168",
+    "id": "seoul-culture-8868909800261609607",
     "boardType": "festivals",
     "title": "명가월륜: 만월",
     "category": "festival_culture",
@@ -87222,7 +87222,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "중구",
       "가족나들이"
     ],
-    "dday": "D-25"
+    "dday": "D-24"
   },
   {
     "id": "seoul-res-S261120101827298080",
@@ -87253,10 +87253,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
-    "id": "seoul-culture-9093101460169033784",
+    "id": "seoul-culture-4004389165895603248",
     "boardType": "festivals",
     "title": "연말 콘서트 [제니스 크리스마스]",
     "category": "festival_culture",
@@ -87284,10 +87284,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강서구",
       "가족나들이"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
-    "id": "seoul-culture-1511530266629827664",
+    "id": "seoul-culture-3742856967905588987",
     "boardType": "festivals",
     "title": "2026 송년음악회 [One Voice, One Dream]",
     "category": "festival_culture",
@@ -87315,7 +87315,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-27"
+    "dday": "D-26"
   },
   {
     "id": "seoul-res-S261120091247104905",
@@ -87346,10 +87346,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-28"
+    "dday": "D-27"
   },
   {
-    "id": "seoul-culture-3758568187441582528",
+    "id": "seoul-culture-8708787495783716994",
     "boardType": "festivals",
     "title": "귀를 기울이면 필름 콘서트",
     "category": "festival_culture",
@@ -87377,7 +87377,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "송파구",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-674023",
@@ -87408,7 +87408,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-33"
+    "dday": "D-32"
   },
   {
     "id": "tourapi-fest-3049823",
@@ -87439,7 +87439,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "경기도",
       "가족나들이"
     ],
-    "dday": "D-32"
+    "dday": "D-31"
   },
   {
     "id": "tourapi-fest-3420072",
@@ -87470,7 +87470,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "대전광역시",
       "TourAPI"
     ],
-    "dday": "D-33"
+    "dday": "D-32"
   },
   {
     "id": "tourapi-fest-386053",
@@ -87501,7 +87501,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "가족나들이"
     ],
-    "dday": "D-63"
+    "dday": "D-62"
   },
   {
     "id": "seoul-res-S261112144700621229",
@@ -87532,7 +87532,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-397"
+    "dday": "D-396"
   },
   {
     "id": "seoul-res-S261124094217488897",
@@ -87563,7 +87563,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "어린이체험",
       "가족예약"
     ],
-    "dday": "D-397"
+    "dday": "D-396"
   },
   {
     "id": "tourapi-fest-507599",
@@ -87594,10 +87594,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "가족나들이"
     ],
-    "dday": "D-63"
+    "dday": "D-62"
   },
   {
-    "id": "seoul-culture-8414403199340123875",
+    "id": "seoul-culture-7476014622741254099",
     "boardType": "festivals",
     "title": "[도암 키즈 아카데미] 2027 DOAM WINTER KIDS ART CAMP: 겨울을 바라보는 세 가지 시선",
     "category": "festival_culture",
@@ -87625,7 +87625,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "종로구",
       "가족나들이"
     ],
-    "dday": "D-55"
+    "dday": "D-54"
   },
   {
     "id": "tourapi-fest-1882134",
@@ -87656,10 +87656,10 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "강원특별자치도",
       "TourAPI"
     ],
-    "dday": "D-77"
+    "dday": "D-76"
   },
   {
-    "id": "seoul-culture-4663888405974974696",
+    "id": "seoul-culture-3768483971193380367",
     "boardType": "festivals",
     "title": "앰비규어스댄스컴퍼니 [세 개의 심장]",
     "category": "festival_culture",
@@ -87687,7 +87687,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서초구",
       "가족나들이"
     ],
-    "dday": "D-91"
+    "dday": "D-90"
   },
   {
     "id": "tourapi-fest-3367405",
@@ -87718,7 +87718,7 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "서울특별시",
       "가족나들이"
     ],
-    "dday": "D-166"
+    "dday": "D-165"
   },
   {
     "id": "tourapi-fest-2614198",
@@ -87749,6 +87749,6 @@ window.DODAM_NATIONWIDE_EVENTS = [
       "전라남도",
       "가족나들이"
     ],
-    "dday": "D-301"
+    "dday": "D-300"
   }
 ];
