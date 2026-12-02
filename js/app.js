@@ -4404,50 +4404,74 @@ class DodamCommunityApp {
     }
   }
 
+  _prepareSvgForCanvas(src, defaultWidth = 800, defaultHeight = 460) {
+    let imageSrc = src;
+    let explicitW = defaultWidth;
+    let explicitH = defaultHeight;
+
+    const normalizeSvgTag = (svgText) => {
+      const vb = svgText.match(/viewBox=["']\s*0\s+0\s+([\d.]+)\s+([\d.]+)\s*["']/i);
+      if (vb) {
+        explicitW = Math.round(parseFloat(vb[1])) || defaultWidth;
+        explicitH = Math.round(parseFloat(vb[2])) || defaultHeight;
+      }
+      // Remove any existing width/height on the root <svg ...> tag so there are NEVER duplicate XML attributes
+      let fixed = svgText.replace(/<svg\b([^>]*)>/i, (_, attrs) => {
+        const cleanedAttrs = attrs
+          .replace(/\s+width\s*=\s*["'][^"']*["']/gi, '')
+          .replace(/\s+height\s*=\s*["'][^"']*["']/gi, '')
+          .replace(/\s+preserveAspectRatio\s*=\s*["'][^"']*["']/gi, '');
+        return `<svg${cleanedAttrs} width="${explicitW}" height="${explicitH}" preserveAspectRatio="xMidYMid meet">`;
+      });
+      return fixed;
+    };
+
+    if (typeof imageSrc === 'string' && imageSrc.includes('data:image/svg+xml')) {
+      try {
+        let decoded = '';
+        if (imageSrc.includes('data:image/svg+xml;base64,')) {
+          decoded = atob(imageSrc.split('data:image/svg+xml;base64,')[1]);
+        } else {
+          decoded = decodeURIComponent(imageSrc.replace(/^data:image\/svg\+xml;[^,]*,/, ''));
+        }
+        const fixedSvg = normalizeSvgTag(decoded);
+        imageSrc = 'data:image/svg+xml;utf8,' + encodeURIComponent(fixedSvg);
+      } catch (e) {
+        console.warn('SVG fixup warn:', e);
+      }
+    } else if (typeof imageSrc === 'string' && imageSrc.trim().startsWith('<svg')) {
+      const fixedSvg = normalizeSvgTag(imageSrc.trim());
+      imageSrc = 'data:image/svg+xml;utf8,' + encodeURIComponent(fixedSvg);
+    }
+
+    return { imageSrc, explicitW, explicitH };
+  }
+
   convertImageSrcToPngDataUrl(src, defaultWidth = 800, defaultHeight = 460) {
     return new Promise((resolve) => {
       if (!src) return resolve('');
       if (typeof src === 'string' && (src.startsWith('data:image/png') || src.startsWith('data:image/jpeg'))) {
         return resolve(src);
       }
-      let imageSrc = src;
-      let explicitW = defaultWidth;
-      let explicitH = defaultHeight;
-
-      if (typeof imageSrc === 'string' && imageSrc.includes('data:image/svg+xml')) {
-        try {
-          const decoded = decodeURIComponent(imageSrc.replace(/^data:image\/svg\+xml;(utf8|base64),/, ''));
-          const vb = decoded.match(/viewBox=["']\s*0\s+0\s+(\d+)\s+(\d+)\s*["']/);
-          if (vb) {
-            explicitW = parseInt(vb[1], 10) || defaultWidth;
-            explicitH = parseInt(vb[2], 10) || defaultHeight;
-          }
-          let fixedSvg = decoded;
-          if (!fixedSvg.includes(`width="${explicitW}"`)) {
-            fixedSvg = fixedSvg.replace('<svg ', `<svg width="${explicitW}" height="${explicitH}" `);
-          }
-          imageSrc = 'data:image/svg+xml;utf8,' + encodeURIComponent(fixedSvg);
-        } catch (e) {
-          console.warn('SVG fixup warn:', e);
-        }
-      } else if (typeof imageSrc === 'string' && imageSrc.trim().startsWith('<svg')) {
-        imageSrc = 'data:image/svg+xml;utf8,' + encodeURIComponent(imageSrc.trim());
-      }
+      const { imageSrc, explicitW, explicitH } = this._prepareSvgForCanvas(src, defaultWidth, defaultHeight);
+      const isSvg = typeof src === 'string' && (src.includes('data:image/svg+xml') || src.trim().startsWith('<svg'));
 
       const img = new Image();
       img.crossOrigin = 'anonymous';
       img.onload = () => {
         try {
           const canvas = document.createElement('canvas');
-          const scale = 2; // High-DPI 2x retina for ultra-crisp blog images
-          const w = (img.naturalWidth && img.naturalWidth >= 400 ? img.naturalWidth : explicitW) * scale;
-          const h = (img.naturalHeight && img.naturalHeight >= 200 ? img.naturalHeight : explicitH) * scale;
+          const scale = 2; // High-DPI 2x retina, exact viewBox aspect ratio (zero stretching)
+          const baseW = isSvg ? explicitW : (img.naturalWidth || explicitW);
+          const baseH = isSvg ? explicitH : (img.naturalHeight || explicitH);
+          const w = Math.round(baseW * scale);
+          const h = Math.round(baseH * scale);
           canvas.width = w;
           canvas.height = h;
           const ctx = canvas.getContext('2d');
           ctx.imageSmoothingEnabled = true;
           ctx.imageSmoothingQuality = 'high';
-          ctx.fillStyle = '#0b1120';
+          ctx.fillStyle = '#ffffff';
           ctx.fillRect(0, 0, w, h);
           ctx.drawImage(img, 0, 0, w, h);
           resolve(canvas.toDataURL('image/png'));
@@ -4464,21 +4488,25 @@ class DodamCommunityApp {
     });
   }
 
-  convertImageSrcToPngBlob(src, width = 1680, height = 920) {
+  convertImageSrcToPngBlob(src, defaultWidth = 800, defaultHeight = 460) {
     return new Promise((resolve, reject) => {
-      let imageSrc = src;
-      if (typeof imageSrc === 'string' && imageSrc.trim().startsWith('<svg')) {
-        imageSrc = 'data:image/svg+xml;utf8,' + encodeURIComponent(imageSrc.trim());
-      }
+      const { imageSrc, explicitW, explicitH } = this._prepareSvgForCanvas(src, defaultWidth, defaultHeight);
+      const isSvg = typeof src === 'string' && (src.includes('data:image/svg+xml') || src.trim().startsWith('<svg'));
+
       const img = new Image();
       img.crossOrigin = 'anonymous';
       img.onload = () => {
         try {
           const canvas = document.createElement('canvas');
-          canvas.width = img.naturalWidth && img.naturalWidth > 800 ? img.naturalWidth : width;
-          canvas.height = img.naturalHeight && img.naturalHeight > 450 ? img.naturalHeight : height;
+          const scale = 2; // 2x Retina (e.g., 1600px wide) preserving EXACT viewBox ratio
+          const baseW = isSvg ? explicitW : (img.naturalWidth || explicitW);
+          const baseH = isSvg ? explicitH : (img.naturalHeight || explicitH);
+          canvas.width = Math.round(baseW * scale);
+          canvas.height = Math.round(baseH * scale);
           const ctx = canvas.getContext('2d');
-          ctx.fillStyle = '#0b1120';
+          ctx.imageSmoothingEnabled = true;
+          ctx.imageSmoothingQuality = 'high';
+          ctx.fillStyle = '#ffffff';
           ctx.fillRect(0, 0, canvas.width, canvas.height);
           ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
           canvas.toBlob((blob) => {
@@ -16602,13 +16630,14 @@ A. 초등 시기에 기계적으로 100문제를 푸는 것보다, 깊이 있게
       ? p.layoutVariant
       : (topicKey === 'edu' ? 'timeline_flow' : topicKey === 'health' ? 'horizontal_bars' : topicKey === 'growth' ? 'split_compare' : 'cards');
 
+    // 네이버 블로그 흰 배경·따뜻한 육아 에디토리얼 톤과 자연스럽게 어우러지는 밝은 파스텔 팔레트 4종
     const PALETTES = {
       edu_blueprint: {
-        c1A: '#0f172a', c1B: '#1e1b4b', c1Box: '#1e293b', c1Stroke: '#38bdf8', c1Title: '#ffffff', c1Accent: '#38bdf8', c1Body: '#f1f5f9', c1Sub: '#94a3b8',
-        c2A: '#082f49', c2B: '#0f172a', c2Box: '#0c4a6e', c2Stroke: '#38bdf8', c2Title: '#ffffff', c2Accent: '#38bdf8', c2Body: '#e0f2fe', c2Sub: '#94a3b8',
-        c3A: '#064e3b', c3B: '#0f172a', c3Box: '#065f46', c3Stroke: '#10b981', c3Title: '#ffffff', c3Accent: '#34d399', c3Body: '#f0fdf4', c3Sub: '#cbd5e1',
-        c4A: '#78350f', c4B: '#0f172a', c4Box: '#92400e', c4Stroke: '#f59e0b', c4Title: '#ffffff', c4Accent: '#fde047', c4Body: '#ffffff', c4Sub: '#fef3c7',
-        c5A: '#581c87', c5B: '#0f172a', c5Title: '#ffffff', c5Accent: '#f472b6', c5DoBg: '#064e3b', c5DoText: '#a7f3d0', c5DontBg: '#7f1d1d', c5DontText: '#fca5a5'
+        c1A: '#f0f9ff', c1B: '#eff6ff', c1Box: '#ffffff', c1Stroke: '#38bdf8', c1Title: '#0f172a', c1Accent: '#0369a1', c1Body: '#1e293b', c1Sub: '#475569',
+        c2A: '#eef2ff', c2B: '#f8fafc', c2Box: '#ffffff', c2Stroke: '#6366f1', c2Title: '#0f172a', c2Accent: '#4338ca', c2Body: '#1e293b', c2Sub: '#475569',
+        c3A: '#f0fdf4', c3B: '#f8fafc', c3Box: '#ffffff', c3Stroke: '#10b981', c3Title: '#0f172a', c3Accent: '#047857', c3Body: '#1e293b', c3Sub: '#475569',
+        c4A: '#fffbeb', c4B: '#fef9c3', c4Box: '#ffffff', c4Stroke: '#f59e0b', c4Title: '#0f172a', c4Accent: '#b45309', c4Body: '#1e293b', c4Sub: '#475569',
+        c5A: '#f8fafc', c5B: '#eff6ff', c5Title: '#0f172a', c5Accent: '#1d4ed8', c5DoBg: '#ecfdf5', c5DoText: '#065f46', c5DontBg: '#fff1f2', c5DontText: '#9f1239'
       },
       clinical_mint: {
         c1A: '#f0fdf4', c1B: '#ecfeff', c1Box: '#ffffff', c1Stroke: '#0d9488', c1Title: '#0f172a', c1Accent: '#0f766e', c1Body: '#1e293b', c1Sub: '#475569',
@@ -16618,23 +16647,23 @@ A. 초등 시기에 기계적으로 100문제를 푸는 것보다, 깊이 있게
         c5A: '#f8fafc', c5B: '#f1f5f9', c5Title: '#0f172a', c5Accent: '#0f766e', c5DoBg: '#ecfdf5', c5DoText: '#065f46', c5DontBg: '#fff1f2', c5DontText: '#9f1239'
       },
       warm_editorial: {
-        c1A: '#fff7ed', c1B: '#fef2f2', c1Box: '#ffffff', c1Stroke: '#ea580c', c1Title: '#1c1917', c1Accent: '#c2410c', c1Body: '#292524', c1Sub: '#57534e',
+        c1A: '#fff7ed', c1B: '#fffbeb', c1Box: '#ffffff', c1Stroke: '#ea580c', c1Title: '#1c1917', c1Accent: '#c2410c', c1Body: '#292524', c1Sub: '#57534e',
         c2A: '#fefce8', c2B: '#fff7ed', c2Box: '#ffffff', c2Stroke: '#d97706', c2Title: '#1c1917', c2Accent: '#b45309', c2Body: '#292524', c2Sub: '#57534e',
         c3A: '#fdf2f8', c3B: '#fff1f2', c3Box: '#ffffff', c3Stroke: '#db2777', c3Title: '#1c1917', c3Accent: '#be185d', c3Body: '#292524', c3Sub: '#57534e',
         c4A: '#f5f3ff', c4B: '#eef2ff', c4Box: '#ffffff', c4Stroke: '#7c3aed', c4Title: '#1c1917', c4Accent: '#6d28d9', c4Body: '#292524', c4Sub: '#57534e',
         c5A: '#fffbeb', c5B: '#f8fafc', c5Title: '#1c1917', c5Accent: '#c2410c', c5DoBg: '#ecfdf5', c5DoText: '#065f46', c5DontBg: '#fef2f2', c5DontText: '#991b1b'
       },
       deep_focus: {
-        c1A: '#1e1b4b', c1B: '#312e81', c1Box: '#1e293b', c1Stroke: '#818cf8', c1Title: '#ffffff', c1Accent: '#a5b4fc', c1Body: '#f8fafc', c1Sub: '#cbd5e1',
-        c2A: '#172554', c2B: '#0f172a', c2Box: '#1e293b', c2Stroke: '#60a5fa', c2Title: '#ffffff', c2Accent: '#93c5fd', c2Body: '#eff6ff', c2Sub: '#94a3b8',
-        c3A: '#134e4a', c3B: '#0f172a', c3Box: '#115e59', c3Stroke: '#2dd4bf', c3Title: '#ffffff', c3Accent: '#5eead4', c3Body: '#f0fdfa', c3Sub: '#ccfbf1',
-        c4A: '#4c1d95', c4B: '#0f172a', c4Box: '#3b0764', c4Stroke: '#c084fc', c4Title: '#ffffff', c4Accent: '#e9d5ff', c4Body: '#faf5ff', c4Sub: '#d8b4fe',
-        c5A: '#311042', c5B: '#0f172a', c5Title: '#ffffff', c5Accent: '#f472b6', c5DoBg: '#064e3b', c5DoText: '#a7f3d0', c5DontBg: '#7f1d1d', c5DontText: '#fca5a5'
+        c1A: '#f5f3ff', c1B: '#eef2ff', c1Box: '#ffffff', c1Stroke: '#6366f1', c1Title: '#0f172a', c1Accent: '#4338ca', c1Body: '#1e293b', c1Sub: '#475569',
+        c2A: '#eff6ff', c2B: '#f8fafc', c2Box: '#ffffff', c2Stroke: '#3b82f6', c2Title: '#0f172a', c2Accent: '#1d4ed8', c2Body: '#1e293b', c2Sub: '#475569',
+        c3A: '#f0fdfa', c3B: '#f8fafc', c3Box: '#ffffff', c3Stroke: '#14b8a6', c3Title: '#0f172a', c3Accent: '#0f766e', c3Body: '#1e293b', c3Sub: '#475569',
+        c4A: '#faf5ff', c4B: '#fdf4ff', c4Box: '#ffffff', c4Stroke: '#a855f7', c4Title: '#0f172a', c4Accent: '#7e22ce', c4Body: '#1e293b', c4Sub: '#475569',
+        c5A: '#f8fafc', c5B: '#f5f3ff', c5Title: '#0f172a', c5Accent: '#4f46e5', c5DoBg: '#ecfdf5', c5DoText: '#065f46', c5DontBg: '#fff1f2', c5DontText: '#9f1239'
       }
     };
-    const pal = PALETTES[themeKey] || PALETTES.edu_blueprint;
-    const isLightCard = themeKey === 'clinical_mint' || themeKey === 'warm_editorial';
-    const boxFillOp = isLightCard ? '0.96' : '0.55';
+    const pal = PALETTES[themeKey] || PALETTES.warm_editorial;
+    const isLightCard = true;
+    const boxFillOp = '0.98';
 
     // 영상 내용에 맞춘 동적 부제목 (고정 하드코딩 제거)
     const c1SubTxt = p.c1Sub || `${p.subName} · 핵심 요약 & 실전 가이드`;
@@ -17025,7 +17054,7 @@ A. 초등 시기에 기계적으로 100문제를 푸는 것보다, 깊이 있게
       <stop offset="100%" stop-color="${sp.bgB}"/>
     </linearGradient>
   </defs>
-  <rect width="800" height="${svgH}" rx="20" fill="url(#${gradId})"/>
+  <rect x="1" y="1" width="798" height="${svgH - 2}" rx="20" fill="url(#${gradId})" stroke="${sp.stroke}" stroke-opacity="0.28" stroke-width="1.5"/>
   ${headSvg}
   ${innerSvg}
 </svg>`.trim();
