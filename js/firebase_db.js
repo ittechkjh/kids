@@ -733,11 +733,56 @@ class DodamFirebaseService {
   // =========================================================
   // 6. 앱 설정 & 소셜 API 키 (app_config)
   // =========================================================
+  async fetchLatestAppConfig() {
+    if (!this.isConnected || !this.db) return this.latestSysState.app_config || null;
+    try {
+      const snap = await this.db
+        .collection('community_posts')
+        .where('category', '==', '__sys_db__')
+        .get();
+      let latestTs = -1;
+      let latestCfg = null;
+      let latestEncKeyTs = -1;
+      let latestEncKey = null;
+      snap.forEach((doc) => {
+        const raw = doc.data();
+        if (!raw || raw.region !== 'app_config') return;
+        const ts = Number(raw.timestamp || 0);
+        try {
+          const parsed = JSON.parse(raw.content || '{}');
+          if (ts >= latestTs) {
+            latestTs = ts;
+            latestCfg = parsed;
+          }
+          if (parsed && parsed.encryptedGeminiKey && ts >= latestEncKeyTs) {
+            latestEncKeyTs = ts;
+            latestEncKey = parsed.encryptedGeminiKey;
+          }
+        } catch (e) {}
+      });
+      if (latestCfg) {
+        if (!latestCfg.encryptedGeminiKey && latestEncKey) {
+          latestCfg.encryptedGeminiKey = latestEncKey;
+        }
+        this.latestSysState.app_config = latestCfg;
+        if (this.sysCallbacks.app_config) {
+          this.sysCallbacks.app_config.forEach((cb) => cb(latestCfg));
+        }
+        return latestCfg;
+      }
+    } catch (e) {
+      console.warn('[DodamFirebase] fetchLatestAppConfig 오류:', e);
+    }
+    return this.latestSysState.app_config || null;
+  }
+
   subscribeAppConfig(onUpdate) {
     if (onUpdate) {
       this.sysCallbacks.app_config.push(onUpdate);
       if (this.latestSysState.app_config) {
         onUpdate(this.latestSysState.app_config);
+      } else {
+        this.fetchLatestAppConfig();
       }
     }
   }

@@ -15249,7 +15249,10 @@ class DodamCommunityApp {
     if (!isAdminNow) return false;
     const existing = (localStorage.getItem('dodam_gemini_api_key') || '').trim();
     if (existing) return true;
-    const cfg = window.DodamFirebase?.latestSysState?.app_config;
+    let cfg = window.DodamFirebase?.latestSysState?.app_config;
+    if (!cfg?.encryptedGeminiKey && typeof window.DodamFirebase?.fetchLatestAppConfig === 'function') {
+      cfg = await window.DodamFirebase.fetchLatestAppConfig();
+    }
     if (!cfg?.encryptedGeminiKey) return false;
     const pass = passHint || (typeof this.getAdminPassword === 'function' ? this.getAdminPassword() : 'admin1234');
     const plain = await this.decryptSecretForAdmin(cfg.encryptedGeminiKey, pass);
