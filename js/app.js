@@ -15245,22 +15245,37 @@ class DodamCommunityApp {
   }
 
   async syncAdminGeminiKeyFromCloud(passHint = '') {
-    const isAdminNow = this.isAdmin() || sessionStorage.getItem('dodam_admin_authenticated') === '1';
-    if (!isAdminNow) return false;
+    this._lastKeySyncDiag = '';
+    const isAdminNow = this.isAdmin() || sessionStorage.getItem('dodam_admin_authenticated') === '1' || localStorage.getItem('dodam_admin_persistent') === '1';
+    if (!isAdminNow) {
+      this._lastKeySyncDiag = '관리자 인증 세션 없음';
+      return false;
+    }
     const existing = (localStorage.getItem('dodam_gemini_api_key') || '').trim();
     if (existing) return true;
     let cfg = window.DodamFirebase?.latestSysState?.app_config;
     if (!cfg?.encryptedGeminiKey && typeof window.DodamFirebase?.fetchLatestAppConfig === 'function') {
       cfg = await window.DodamFirebase.fetchLatestAppConfig();
     }
-    if (!cfg?.encryptedGeminiKey) return false;
-    const pass = passHint || (typeof this.getAdminPassword === 'function' ? this.getAdminPassword() : 'admin1234');
-    const plain = await this.decryptSecretForAdmin(cfg.encryptedGeminiKey, pass);
-    if (plain) {
-      localStorage.setItem('dodam_gemini_api_key', plain);
-      this.updateYoutubeGeminiKeyStatus();
-      return true;
+    if (!cfg?.encryptedGeminiKey) {
+      this._lastKeySyncDiag = `클라우드 설정 키 미수신(cfg=${!!cfg})`;
+      return false;
     }
+    const candidates = Array.from(new Set([
+      passHint,
+      cfg.adminPassword ? String(cfg.adminPassword).trim() : '',
+      typeof this.getAdminPassword === 'function' ? this.getAdminPassword() : '',
+      'admin1234'
+    ].filter(Boolean)));
+    for (const pass of candidates) {
+      const plain = await this.decryptSecretForAdmin(cfg.encryptedGeminiKey, pass);
+      if (plain && plain.trim().length > 15) {
+        localStorage.setItem('dodam_gemini_api_key', plain.trim());
+        this.updateYoutubeGeminiKeyStatus();
+        return true;
+      }
+    }
+    this._lastKeySyncDiag = `암호화 키 복호화 실패(후보 ${candidates.length}건, crypto=${!!window.crypto?.subtle})`;
     return false;
   }
 
@@ -15562,10 +15577,13 @@ class DodamCommunityApp {
     let aiProfile = null;
     let hasGeminiKey = false;
     let aiError = null;
-    let savedGeminiKey = (localStorage.getItem('dodam_gemini_api_key') || '').trim();
+    let savedGeminiKey = (localStorage.getItem('dodam_gemini_api_key') || document.getElementById('youtube-gemini-api-key-input')?.value || '').trim();
     if (!savedGeminiKey && typeof this.syncAdminGeminiKeyFromCloud === 'function') {
       await this.syncAdminGeminiKeyFromCloud();
-      savedGeminiKey = (localStorage.getItem('dodam_gemini_api_key') || '').trim();
+      savedGeminiKey = (localStorage.getItem('dodam_gemini_api_key') || document.getElementById('youtube-gemini-api-key-input')?.value || '').trim();
+    }
+    if (!savedGeminiKey && this._lastKeySyncDiag) {
+      aiError = `API 키 로드 실패 (${this._lastKeySyncDiag})`;
     }
     try {
       const apiParam = savedGeminiKey ? `&apiKey=${encodeURIComponent(savedGeminiKey)}` : '';

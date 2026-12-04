@@ -734,44 +734,90 @@ class DodamFirebaseService {
   // 6. 앱 설정 & 소셜 API 키 (app_config)
   // =========================================================
   async fetchLatestAppConfig() {
-    if (!this.isConnected || !this.db) return this.latestSysState.app_config || null;
-    try {
-      const snap = await this.db
-        .collection('community_posts')
-        .where('category', '==', '__sys_db__')
-        .get();
-      let latestTs = -1;
-      let latestCfg = null;
-      let latestEncKeyTs = -1;
-      let latestEncKey = null;
-      snap.forEach((doc) => {
-        const raw = doc.data();
-        if (!raw || raw.region !== 'app_config') return;
-        const ts = Number(raw.timestamp || 0);
-        try {
-          const parsed = JSON.parse(raw.content || '{}');
-          if (ts >= latestTs) {
-            latestTs = ts;
-            latestCfg = parsed;
-          }
-          if (parsed && parsed.encryptedGeminiKey && ts >= latestEncKeyTs) {
-            latestEncKeyTs = ts;
-            latestEncKey = parsed.encryptedGeminiKey;
-          }
-        } catch (e) {}
-      });
-      if (latestCfg) {
-        if (!latestCfg.encryptedGeminiKey && latestEncKey) {
-          latestCfg.encryptedGeminiKey = latestEncKey;
+    let latestTs = -1;
+    let latestCfg = null;
+    let latestEncKeyTs = -1;
+    let latestEncKey = null;
+
+    const ingestRecord = (region, ts, contentStr) => {
+      if (region !== 'app_config') return;
+      try {
+        const parsed = JSON.parse(contentStr || '{}');
+        if (ts >= latestTs) {
+          latestTs = ts;
+          latestCfg = parsed;
         }
-        this.latestSysState.app_config = latestCfg;
-        if (this.sysCallbacks.app_config) {
-          this.sysCallbacks.app_config.forEach((cb) => cb(latestCfg));
+        if (parsed && parsed.encryptedGeminiKey && ts >= latestEncKeyTs) {
+          latestEncKeyTs = ts;
+          latestEncKey = parsed.encryptedGeminiKey;
         }
-        return latestCfg;
+      } catch (e) {}
+    };
+
+    // 1. Firestore JS SDK 직접 조회
+    if (this.isConnected && this.db) {
+      try {
+        const snap = await this.db
+          .collection('community_posts')
+          .where('category', '==', '__sys_db__')
+          .get();
+        snap.forEach((doc) => {
+          const raw = doc.data();
+          if (raw) ingestRecord(raw.region, Number(raw.timestamp || 0), raw.content);
+        });
+      } catch (e) {
+        console.warn('[DodamFirebase] SDK fetchLatestAppConfig 오류:', e);
       }
-    } catch (e) {
-      console.warn('[DodamFirebase] fetchLatestAppConfig 오류:', e);
+    }
+
+    // 2. SDK 미연결 또는 차단 환경 대비 Firestore REST API 폴백
+    if (!latestCfg || !latestEncKey) {
+      try {
+        const projectId = window.DODAM_FIREBASE_CONFIG?.projectId || 'kids-912f5';
+        const restUrl = `https://firestore.googleapis.com/v1/projects/${projectId}/databases/(default)/documents:runQuery`;
+        const res = await fetch(restUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            structuredQuery: {
+              from: [{ collectionId: 'community_posts' }],
+              where: {
+                fieldFilter: {
+                  field: { fieldPath: 'category' },
+                  op: 'EQUAL',
+                  value: { stringValue: '__sys_db__' }
+                }
+              }
+            }
+          })
+        });
+        if (res.ok) {
+          const rows = await res.json();
+          if (Array.isArray(rows)) {
+            rows.forEach((row) => {
+              const f = row?.document?.fields;
+              if (!f) return;
+              const region = f.region?.stringValue || '';
+              const ts = Number(f.timestamp?.integerValue || f.timestamp?.doubleValue || 0);
+              const contentStr = f.content?.stringValue || '{}';
+              ingestRecord(region, ts, contentStr);
+            });
+          }
+        }
+      } catch (e) {
+        console.warn('[DodamFirebase] REST fetchLatestAppConfig 오류:', e);
+      }
+    }
+
+    if (latestCfg) {
+      if (!latestCfg.encryptedGeminiKey && latestEncKey) {
+        latestCfg.encryptedGeminiKey = latestEncKey;
+      }
+      this.latestSysState.app_config = latestCfg;
+      if (this.sysCallbacks.app_config) {
+        this.sysCallbacks.app_config.forEach((cb) => cb(latestCfg));
+      }
+      return latestCfg;
     }
     return this.latestSysState.app_config || null;
   }
