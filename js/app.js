@@ -15261,6 +15261,14 @@ class DodamCommunityApp {
       this._lastKeySyncDiag = `클라우드 설정 키 미수신(cfg=${!!cfg})`;
       return false;
     }
+    if (!window.crypto?.subtle) {
+      if (location.protocol === 'http:' && location.hostname.includes('dodamtalk.com')) {
+        location.replace('https://dodamtalk.com' + location.pathname + location.search + location.hash);
+        return false;
+      }
+      this._lastKeySyncDiag = '보안 연결(https://dodamtalk.com)이 필요하여 암호화 키를 복호화할 수 없습니다.';
+      return false;
+    }
     const candidates = Array.from(new Set([
       passHint,
       cfg.adminPassword ? String(cfg.adminPassword).trim() : '',
