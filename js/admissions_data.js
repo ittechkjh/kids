@@ -3,7 +3,7 @@
 window.DODAM_ADMISSIONS_DATA = {
   "metadata": {
     "title": "교육부(MOE)·대교협·평가원 공식 입시 정보 포털",
-    "lastUpdated": "2026-12-05",
+    "lastUpdated": "2026-12-06",
     "totalCount": 127,
     "todayCollectedCount": 20,
     "officialSources": [
