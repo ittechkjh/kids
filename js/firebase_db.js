@@ -154,6 +154,10 @@ class DodamFirebaseService {
     const docId = String(customDocId || post.id || `post-${Date.now()}`).slice(0, 95);
     const fullContentHtml = post.contentHtml || null;
     const fullContent = fullContentHtml || post.content || post.rawTextContent || '내용 없음';
+    const safeImages = Array.isArray(post.images)
+      ? post.images.filter((src) => typeof src === 'string' && src.trim().length > 0).slice(0, 5)
+      : [];
+
     const extraMeta = {
       guideType: post.guideType || 'all',
       ageStage: post.ageStage || post.category || 'all',
@@ -170,6 +174,7 @@ class DodamFirebaseService {
       isScheduled: Boolean(post.isScheduled),
       scheduledAt: post.scheduledAt || null,
       isEdited: Boolean(post.isEdited),
+      images: safeImages,
       origId: String(post.id || docId)
     };
 
@@ -216,6 +221,7 @@ class DodamFirebaseService {
       },
       comments: safeComments,
       tags: safeTags,
+      images: safeImages,
       views: Math.max(0, Number(post.views ?? 0) || 0),
       isHot: Boolean(post.isHot),
       createdAt: String(post.createdAt || '방금 전').slice(0, 45),
@@ -260,6 +266,9 @@ class DodamFirebaseService {
       isYoutubeSummary: Boolean(rawDoc.isYoutubeSummary || extraMeta.isYoutubeSummary),
       isScheduled: Boolean(rawDoc.isScheduled || extraMeta.isScheduled),
       scheduledAt: rawDoc.scheduledAt || extraMeta.scheduledAt || null,
+      images: Array.isArray(rawDoc.images) && rawDoc.images.length > 0
+        ? rawDoc.images
+        : (Array.isArray(extraMeta.images) ? extraMeta.images : []),
       id: rawDoc.id || extraMeta.origId,
       comments: cleanComments
     };

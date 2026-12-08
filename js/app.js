@@ -4212,8 +4212,25 @@ class DodamCommunityApp {
         </div>
       `;
       if (imgBox) {
-        imgBox.classList.add('hidden');
-        imgBox.innerHTML = '';
+        if (Array.isArray(post.images) && post.images.length > 0) {
+          imgBox.classList.remove('hidden');
+          imgBox.innerHTML = `
+            <div class="pt-4 border-t border-stone-100 space-y-4">
+              ${post.images.map((imgUrl, idx) => {
+                const globalIdx = this.currentPostDetailImages.length;
+                this.currentPostDetailImages.push(imgUrl);
+                return `
+                  <div class="max-w-[780px] w-full mx-auto rounded-2xl overflow-hidden border border-stone-200 bg-stone-50 shadow-2xs">
+                    <img id="post-detail-render-img-${globalIdx}" src="${imgUrl}" alt="첨부 사진 ${idx + 1}" class="w-full h-auto max-h-[640px] object-contain mx-auto block" loading="lazy" />
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          `;
+        } else {
+          imgBox.classList.add('hidden');
+          imgBox.innerHTML = '';
+        }
       }
       return;
     }
@@ -7183,19 +7200,74 @@ class DodamCommunityApp {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
-  handlePhotoUpload(event) {
+  compressImageFileForPost(file, maxDim = 1080, quality = 0.78) {
+    return new Promise((resolve) => {
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        const rawDataUrl = e.target.result;
+        if (!file.type || !file.type.startsWith('image/') || file.type === 'image/gif') {
+          return resolve(rawDataUrl);
+        }
+        const img = new Image();
+        img.onload = () => {
+          try {
+            let w = img.naturalWidth || img.width;
+            let h = img.naturalHeight || img.height;
+            if (w > maxDim || h > maxDim) {
+              if (w >= h) {
+                h = Math.round((h * maxDim) / w);
+                w = maxDim;
+              } else {
+                w = Math.round((w * maxDim) / h);
+                h = maxDim;
+              }
+            }
+            const canvas = document.createElement('canvas');
+            canvas.width = w;
+            canvas.height = h;
+            const ctx = canvas.getContext('2d');
+            ctx.fillStyle = '#ffffff';
+            ctx.fillRect(0, 0, w, h);
+            ctx.drawImage(img, 0, 0, w, h);
+            let out = canvas.toDataURL('image/jpeg', quality);
+            // Firestore 1MB 문서 한도 보호: 단일 이미지가 220KB 초과 시 추가 압축
+            if (out.length > 220000) {
+              out = canvas.toDataURL('image/jpeg', 0.58);
+            }
+            resolve(out);
+          } catch (err) {
+            resolve(rawDataUrl);
+          }
+        };
+        img.onerror = () => resolve(rawDataUrl);
+        img.src = rawDataUrl;
+      };
+      reader.onerror = () => resolve('');
+      reader.readAsDataURL(file);
+    });
+  }
+
+  async handlePhotoUpload(event) {
     const files = event.target.files;
     if (!files || files.length === 0) return;
 
-    Array.from(files).forEach((file) => {
-      const reader = new FileReader();
-      reader.onload = (e) => {
-        this.attachedImages.push(e.target.result);
+    const maxPhotos = 5;
+    const remain = Math.max(0, maxPhotos - (this.attachedImages?.length || 0));
+    if (remain <= 0) {
+      this.showToast(`사진은 최대 ${maxPhotos}장까지 첨부할 수 있습니다.`);
+      event.target.value = '';
+      return;
+    }
+
+    const targets = Array.from(files).slice(0, remain);
+    for (const file of targets) {
+      const compressed = await this.compressImageFileForPost(file);
+      if (compressed) {
+        this.attachedImages.push(compressed);
         this.renderAttachedImages();
-      };
-      reader.readAsDataURL(file);
-    });
-    this.showToast('사진이 첨부되었습니다! 📷');
+      }
+    }
+    this.showToast(`사진 ${targets.length}장이 첨부되었습니다! 📷`);
     event.target.value = '';
   }
 
