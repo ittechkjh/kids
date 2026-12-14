@@ -3644,12 +3644,15 @@ class DodamCommunityApp {
                 ${this.isPostHot(post) ? '<span class="px-1.5 py-0.2 rounded bg-rose-500 text-white font-black text-[9px] shrink-0">HOT</span>' : ''}
                 <span class="truncate min-w-0 flex-1">${displayTitle}</span>
                 ${commentsCount > 0 ? `<span class="text-[#03C75A] font-extrabold text-[11px] shrink-0 ml-0.5">[${commentsCount}]</span>` : ''}
-                ${((post.isScheduled && post.scheduledAt && new Date(post.scheduledAt).getTime() > Date.now()) || (String(post.createdAt || '').includes('예약') && Number(post.timestamp) > Date.now())) ? '<span class="px-1.5 py-0.2 rounded bg-amber-100 text-amber-800 font-black text-[9px] border border-amber-300 shrink-0 inline-flex items-center gap-0.5 ml-1" title="예약 시간 전까지 일반 회원에게는 숨겨집니다 (관리자 전용 미리보기)">🔒 비공개 예약</span>' : ''}
+                ${((post.isScheduled && post.scheduledAt && new Date(post.scheduledAt).getTime() > Date.now()) || (String(post.createdAt || '').includes('예약') && Number(post.timestamp) > Date.now())) ? `<button type="button" onclick="event.stopPropagation(); app.openReschedulePostModal('${post.id}')" class="px-1.5 py-0.2 rounded bg-amber-100 hover:bg-amber-200 text-amber-800 font-black text-[9px] border border-amber-300 shrink-0 inline-flex items-center gap-0.5 ml-1 cursor-pointer transition" title="클릭하여 예약 시간 변경 또는 즉시 공개">🔒 비공개 예약 ✎</button>` : ''}
                 ${this.isAdmin() && this.isAiGeneratedPost(post) ? '<span class="px-1.5 py-0.2 rounded bg-purple-100 text-purple-700 font-black text-[9px] border border-purple-200 shrink-0 inline-flex items-center gap-0.5 ml-1" title="관리자 전용: AI 자동 생성 글">🤖 AI</span>' : ''}
                 <span class="hidden group-hover:inline-flex items-center gap-1 ml-auto pl-2 shrink-0">
                   <button type="button" onclick="event.stopPropagation(); app.copyPostForNaverBlog('${post.id}')" class="px-2 py-0.5 rounded bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 text-[10px] font-bold transition flex items-center gap-1" title="네이버 블로그 복사">
                     <i class="fa-solid fa-copy text-emerald-600"></i> 블로그 복사
                   </button>
+                  ${this.isAdmin() && (post.isAiReport || post.isYoutubeSummary || post.isScheduled) ? `
+                    <button type="button" onclick="event.stopPropagation(); app.openReschedulePostModal('${post.id}')" class="px-1.5 py-0.5 rounded bg-amber-50 hover:bg-amber-100 text-amber-800 border border-amber-200 text-[10px] font-bold transition cursor-pointer" title="예약 시간 변경">⏰ 예약</button>
+                  ` : ''}
                   ${this.canManagePost(post) ? `
                     <button type="button" onclick="event.stopPropagation(); app.openEditPostModal('${post.id}')" class="px-1.5 py-0.5 rounded bg-stone-100 hover:bg-amber-100 text-slate-600 hover:text-amber-800 text-[10px] font-bold transition">수정</button>
                     <button type="button" onclick="event.stopPropagation(); app.deleteCurrentPost('${post.id}')" class="px-1.5 py-0.5 rounded bg-stone-100 hover:bg-rose-100 text-slate-500 hover:text-rose-600 text-[10px] font-bold transition">삭제</button>
@@ -3671,7 +3674,7 @@ class DodamCommunityApp {
                 <div class="min-w-0 flex-1 font-bold text-slate-900 text-[13px] leading-snug break-words break-all">
                   <span>${displayTitle}</span>
                   ${commentsCount > 0 ? `<span class="text-[#03C75A] font-extrabold text-[11px] ml-1 shrink-0">[${commentsCount}]</span>` : ''}
-                  ${((post.isScheduled && post.scheduledAt && new Date(post.scheduledAt).getTime() > Date.now()) || (String(post.createdAt || '').includes('예약') && Number(post.timestamp) > Date.now())) ? '<span class="px-1.5 py-0.2 rounded bg-amber-100 text-amber-800 font-black text-[9px] border border-amber-300 shrink-0 inline-flex items-center gap-0.5 ml-1">🔒 비공개 예약</span>' : ''}
+                  ${((post.isScheduled && post.scheduledAt && new Date(post.scheduledAt).getTime() > Date.now()) || (String(post.createdAt || '').includes('예약') && Number(post.timestamp) > Date.now())) ? `<button type="button" onclick="event.stopPropagation(); app.openReschedulePostModal('${post.id}')" class="px-1.5 py-0.2 rounded bg-amber-100 hover:bg-amber-200 text-amber-800 font-black text-[9px] border border-amber-300 shrink-0 inline-flex items-center gap-0.5 ml-1">🔒 비공개 예약 ✎</button>` : ''}
                   ${this.isAdmin() && this.isAiGeneratedPost(post) ? '<span class="px-1.5 py-0.2 rounded bg-purple-100 text-purple-700 font-black text-[9px] border border-purple-200 shrink-0 inline-flex items-center gap-0.5 ml-1" title="관리자 전용: AI 자동 생성 글">🤖 AI</span>' : ''}
                 </div>
               </div>
@@ -4994,6 +4997,12 @@ class DodamCommunityApp {
     if (tipsEl) tipsEl.textContent = post.reactions?.tip || 0;
 
     const canManage = this.canManagePost(post);
+    const btnReschedule = document.getElementById('btn-post-detail-reschedule');
+    if (btnReschedule) {
+      const canReschedule = this.isAdmin() && (post.isAiReport || post.isYoutubeSummary || post.isScheduled || String(post.createdAt || '').includes('예약'));
+      if (canReschedule) btnReschedule.classList.remove('hidden');
+      else btnReschedule.classList.add('hidden');
+    }
     const btnEdit = document.getElementById('btn-post-detail-edit');
     const btnDelete = document.getElementById('btn-post-detail-delete');
     if (btnEdit) {
@@ -15489,6 +15498,148 @@ class DodamCommunityApp {
       }
     }
     return null;
+  }
+
+  openReschedulePostModal(targetPostId) {
+    if (!this.isAdmin() && sessionStorage.getItem('dodam_admin_authenticated') !== '1') {
+      this.showToast('⚠️ 예약 시간 변경은 관리자만 이용할 수 있습니다.');
+      return;
+    }
+    const postId = targetPostId || this.activePostDetailId;
+    const post = (this.data.posts || []).find((p) => p.id === postId);
+    if (!post) {
+      this.showToast('대상 게시글을 찾을 수 없습니다.');
+      return;
+    }
+    this._rescheduleTargetPostId = post.id;
+
+    const modal = document.getElementById('reschedule-post-modal');
+    const statusEl = document.getElementById('reschedule-post-status');
+    const titleEl = document.getElementById('reschedule-post-title');
+    const dateInput = document.getElementById('reschedule-date-input');
+    const timeInput = document.getElementById('reschedule-time-input');
+    if (!modal || !dateInput || !timeInput) return;
+
+    const schedMs = post.scheduledAt ? new Date(post.scheduledAt).getTime() : Number(post.timestamp || 0);
+    const isPending = (post.isScheduled && schedMs > Date.now()) || (String(post.createdAt || '').includes('예약') && schedMs > Date.now());
+
+    if (titleEl) titleEl.textContent = post.title || '';
+    if (statusEl) {
+      if (isPending) {
+        const d = new Date(schedMs);
+        const mm = String(d.getMonth() + 1).padStart(2, '0');
+        const dd = String(d.getDate()).padStart(2, '0');
+        const hh = String(d.getHours()).padStart(2, '0');
+        const mi = String(d.getMinutes()).padStart(2, '0');
+        statusEl.textContent = `🔒 현재 상태: 비공개 예약 대기 중 (${d.getFullYear()}.${mm}.${dd} ${hh}:${mi} 공개 예정)`;
+      } else {
+        statusEl.textContent = '✅ 현재 상태: 공개된 리포트 (미래 일시로 설정 시 다시 예약 비공개 전환)';
+      }
+    }
+
+    const baseDate = isPending && !isNaN(schedMs) ? new Date(schedMs) : new Date(Date.now() + 60 * 60 * 1000);
+    const yyyy = baseDate.getFullYear();
+    const mm = String(baseDate.getMonth() + 1).padStart(2, '0');
+    const dd = String(baseDate.getDate()).padStart(2, '0');
+    const hh = String(baseDate.getHours()).padStart(2, '0');
+    const mi = String(baseDate.getMinutes()).padStart(2, '0');
+    dateInput.value = `${yyyy}-${mm}-${dd}`;
+    timeInput.value = `${hh}:${mi}`;
+
+    modal.classList.remove('hidden');
+  }
+
+  closeReschedulePostModal() {
+    const modal = document.getElementById('reschedule-post-modal');
+    if (modal) modal.classList.add('hidden');
+    this._rescheduleTargetPostId = null;
+  }
+
+  setReschedulePreset(preset) {
+    const dateInput = document.getElementById('reschedule-date-input');
+    const timeInput = document.getElementById('reschedule-time-input');
+    if (!dateInput || !timeInput) return;
+
+    const now = new Date();
+    let target = new Date(now.getTime());
+    if (preset === 'plus1h') {
+      target = new Date(now.getTime() + 60 * 60 * 1000);
+      target.setSeconds(0, 0);
+    } else if (preset === 'today18') {
+      target.setHours(18, 0, 0, 0);
+      if (target.getTime() <= now.getTime()) {
+        target.setDate(target.getDate() + 1);
+      }
+    } else if (preset === 'tomorrow07') {
+      target.setDate(target.getDate() + 1);
+      target.setHours(7, 0, 0, 0);
+    } else if (preset === 'tomorrow18') {
+      target.setDate(target.getDate() + 1);
+      target.setHours(18, 0, 0, 0);
+    }
+
+    const yyyy = target.getFullYear();
+    const mm = String(target.getMonth() + 1).padStart(2, '0');
+    const dd = String(target.getDate()).padStart(2, '0');
+    const hh = String(target.getHours()).padStart(2, '0');
+    const mi = String(target.getMinutes()).padStart(2, '0');
+    dateInput.value = `${yyyy}-${mm}-${dd}`;
+    timeInput.value = `${hh}:${mi}`;
+  }
+
+  async saveReschedulePost(publishNow = false) {
+    const postId = this._rescheduleTargetPostId;
+    const post = (this.data.posts || []).find((p) => p.id === postId);
+    if (!post) {
+      this.showToast('대상 게시글을 찾을 수 없습니다.');
+      return;
+    }
+
+    if (publishNow) {
+      post.isScheduled = false;
+      post.scheduledAt = null;
+      post.timestamp = Date.now();
+      post.createdAt = '방금 전';
+    } else {
+      const dateVal = document.getElementById('reschedule-date-input')?.value;
+      const timeVal = document.getElementById('reschedule-time-input')?.value;
+      if (!dateVal || !timeVal) {
+        this.showToast('⚠️ 예약할 날짜와 시간을 모두 선택해 주세요.');
+        return;
+      }
+      const targetDate = new Date(`${dateVal}T${timeVal}:00`);
+      if (isNaN(targetDate.getTime()) || targetDate.getTime() <= Date.now()) {
+        this.showToast('⚠️ 현재 시각보다 이후의 미래 일시를 선택해 주세요. (바로 공개하려면 "지금 즉시 공개"를 눌러주세요)');
+        return;
+      }
+      const mm = String(targetDate.getMonth() + 1).padStart(2, '0');
+      const dd = String(targetDate.getDate()).padStart(2, '0');
+      const hh = String(targetDate.getHours()).padStart(2, '0');
+      const mi = String(targetDate.getMinutes()).padStart(2, '0');
+      post.isScheduled = true;
+      post.scheduledAt = targetDate.toISOString();
+      post.timestamp = targetDate.getTime();
+      post.createdAt = `⏳ ${mm}.${dd} ${hh}:${mi} 예약`;
+    }
+
+    if (typeof this.saveCustomPosts === 'function') {
+      this.saveCustomPosts();
+    }
+    if (window.DodamFirebase && window.DodamFirebase.isConnected) {
+      await window.DodamFirebase.updatePost(post);
+    }
+
+    this.closeReschedulePostModal();
+    this.renderBoardView();
+    if (this.activePostDetailId === post.id) {
+      const dateEl = document.getElementById('post-detail-date');
+      if (dateEl) dateEl.textContent = this.formatPostDate(post);
+    }
+    this.showToast(
+      publishNow
+        ? '🚀 리포트가 지금 즉시 공개 상태로 전환되었습니다!'
+        : `⏳ 예약 시간이 ${post.createdAt.replace('⏳ ', '')}(으)로 변경되었습니다!`
+    );
   }
 
   openAiParentingReportModal(isHistoryNavigation = false) {

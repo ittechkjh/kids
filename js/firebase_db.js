@@ -424,7 +424,9 @@ class DodamFirebaseService {
     try {
       const cleanId = post.id.split('_rev_')[0];
       post.id = cleanId;
-      post.timestamp = Date.now();
+      if (!post.isScheduled || !post.timestamp) {
+        post.timestamp = Date.now();
+      }
       const payload = this.buildSchemaValidPostDoc(post, cleanId);
       await this.db.collection('community_posts').doc(cleanId).set(payload, { merge: true });
       return true;
