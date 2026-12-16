@@ -15433,17 +15433,18 @@ class DodamCommunityApp {
 
     this._lastGeminiDirectError = null;
     const modelsToTry = [
-      { name: 'gemini-3-flash-preview', thinkingBudget: 0 },
-      { name: 'gemini-3.5-flash-lite', thinkingBudget: null },
-      { name: 'gemini-3.1-flash-lite', thinkingBudget: null },
-      { name: 'gemini-3.8-flash', thinkingBudget: null },
-      { name: 'gemini-3.5-flash', thinkingBudget: 0 }
+      { name: 'gemini-3-flash-preview', thinkingBudget: 0, timeoutMs: 75000 },
+      { name: 'gemini-3.5-flash-lite', thinkingBudget: null, timeoutMs: 75000 },
+      { name: 'gemini-flash-lite-latest', thinkingBudget: null, timeoutMs: 75000 },
+      { name: 'gemini-3-flash-preview', thinkingBudget: 0, timeoutMs: 90000 },
+      { name: 'gemini-3.5-flash-lite', thinkingBudget: null, timeoutMs: 90000 },
+      { name: 'gemini-3.1-flash-lite', thinkingBudget: null, timeoutMs: 75000 }
     ];
     const errors = [];
     for (let mIdx = 0; mIdx < modelsToTry.length; mIdx++) {
-      const { name: modelName, thinkingBudget } = modelsToTry[mIdx];
+      const { name: modelName, thinkingBudget, timeoutMs = 75000 } = modelsToTry[mIdx];
       const ac = typeof AbortController !== 'undefined' ? new AbortController() : null;
-      const tid = ac ? setTimeout(() => ac.abort(), 90000) : null;
+      const tid = ac ? setTimeout(() => ac.abort(), timeoutMs) : null;
       try {
         const endpoint = `https://generativelanguage.googleapis.com/v1beta/models/${modelName}:generateContent?key=${encodeURIComponent(apiKey)}`;
         const generationConfig = { responseMimeType: 'application/json', temperature: 0.4 };
@@ -15469,7 +15470,7 @@ class DodamCommunityApp {
           errors.push(`${modelName} HTTP ${res.status}`);
           this._lastGeminiDirectError = errors.join(' → ');
           if ((res.status === 503 || res.status === 429) && mIdx < modelsToTry.length - 1) {
-            await new Promise((r) => setTimeout(r, 1500));
+            await new Promise((r) => setTimeout(r, 3000));
           }
           continue;
         }

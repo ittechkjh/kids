@@ -245,9 +245,9 @@ def call_gemini_youtube_summary(api_key, video_id, title, description, chapters,
     models_to_try = [
         ("gemini-3-flash-preview", 0),
         ("gemini-3.5-flash-lite", None),
+        ("gemini-flash-lite-latest", None),
+        ("gemini-3-flash-preview", 0),
         ("gemini-3.1-flash-lite", None),
-        ("gemini-3.8-flash", None),
-        ("gemini-3.5-flash", 0),
     ]
     parts = []
     if not transcript_text:
