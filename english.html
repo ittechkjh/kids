@@ -426,10 +426,46 @@
 
     .print-sheet { display: none; }
     @media (max-width: 640px) {
-      .app-shell { padding: 10px 8px 44px; }
-      .prompt-ko { font-size: 1.2rem; }
-      .word-tile { padding: 8px 12px; font-size: 0.96rem; }
-      .action-bar .btn { flex: 1 1 calc(50% - 6px); }
+      .app-shell { padding: 8px 8px 40px; }
+      .topbar { padding: 11px 12px; border-radius: 16px; gap: 8px; margin-bottom: 10px; }
+      .brand-icon { width: 38px; height: 38px; border-radius: 11px; }
+      .brand h1 { font-size: 1.05rem; }
+      .brand p { display: none; }
+      .stats-row { width: 100%; gap: 5px; }
+      .stat-pill { padding: 5px 8px; font-size: 0.76rem; }
+      .card { padding: 12px 12px; border-radius: 16px; margin-bottom: 10px; }
+      .level-bar { padding: 10px; gap: 8px; margin-bottom: 10px; }
+      .level-bar-title { font-size: 0.82rem; }
+      .level-bar-sub { font-size: 0.74rem; }
+      .vocab-level-group { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 5px; }
+      .vlevel-btn { justify-content: center; padding: 8px 6px; font-size: 0.82rem; }
+      .search-bar { gap: 6px; }
+      .search-input, .dictation-input, .meta-input { font-size: 16px; }
+      .search-bar .btn { flex: 1 1 auto; padding: 10px 10px; font-size: 0.86rem; }
+      .example-chips, .cat-chips {
+        flex-wrap: nowrap; overflow-x: auto; -webkit-overflow-scrolling: touch;
+        padding-bottom: 4px; scrollbar-width: none;
+      }
+      .example-chips::-webkit-scrollbar, .cat-chips::-webkit-scrollbar { display: none; }
+      .ex-chip, .cat-chip { flex-shrink: 0; }
+      .quick-row { gap: 6px; }
+      .difficulty-group { flex: 1 1 auto; justify-content: space-between; }
+      .diff-btn { flex: 1; text-align: center; padding: 6px 4px; font-size: 0.76rem; }
+      .prompt-box { padding: 12px 13px; gap: 10px; }
+      .prompt-ko { font-size: 1.18rem; }
+      .prompt-audio-btns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); width: 100%; gap: 5px; }
+      .prompt-audio-btns .btn { padding: 8px 4px; font-size: 0.78rem; }
+      .mode-toolbar { gap: 6px; }
+      .mode-tabs { width: 100%; display: grid; grid-template-columns: repeat(2, 1fr); }
+      .mode-tab { text-align: center; padding: 7px 6px; font-size: 0.8rem; }
+      .word-tile { padding: 9px 12px; min-height: 44px; font-size: 0.96rem; }
+      .action-bar .btn { flex: 1 1 calc(50% - 5px); padding: 10px 8px; font-size: 0.86rem; }
+      .sentence-grid { grid-template-columns: 1fr; max-height: 200px; }
+      .diary-meta-grid { grid-template-columns: 1fr; gap: 8px; }
+      .diary-actions { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+      .diary-actions .btn { padding: 9px 6px; font-size: 0.82rem; }
+      .vocab-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 7px; }
+      .flashcard { padding: 10px; min-height: 84px; }
     }
 
     @page { size: A4 portrait; margin: 14mm; }
