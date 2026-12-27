@@ -270,6 +270,95 @@
       font-size: 0.82rem; font-weight: 700; color: #334155;
     }
 
+    /* Study Mode Toggle & Audio Controls */
+    .mode-toolbar {
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px;
+    }
+    .mode-tabs {
+      display: inline-flex; gap: 4px; padding: 4px; border-radius: 13px;
+      background: var(--surface-soft); border: 2px solid var(--border);
+    }
+    .mode-tab {
+      border: none; background: transparent; color: var(--ink-muted); font-weight: 800;
+      font-size: 0.83rem; padding: 6px 12px; border-radius: 9px; cursor: pointer;
+    }
+    .mode-tab.active { background: #1e293b; color: #fff; box-shadow: 0 2px 5px rgba(15, 23, 42, 0.15); }
+    .tap-speak-toggle {
+      display: inline-flex; align-items: center; gap: 5px; font-size: 0.8rem; font-weight: 700;
+      color: var(--ink-muted); cursor: pointer; user-select: none;
+    }
+    .prompt-audio-btns { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; }
+
+    /* Dictation (Typing) Mode */
+    .dictation-box {
+      display: none; padding: 14px; border-radius: 18px;
+      background: #f8fbff; border: 2px solid #bfdbfe;
+    }
+    .dictation-box.show { display: block; }
+    .dictation-input {
+      width: 100%; padding: 12px 14px; border-radius: 13px; border: 2px solid #93c5fd;
+      background: #fff; font-size: 1.04rem; font-weight: 700; color: var(--ink); outline: none;
+    }
+    .dictation-input:focus { border-color: var(--blue); box-shadow: 0 0 0 3px rgba(28, 176, 246, 0.15); }
+    .dictation-skeleton {
+      margin-top: 8px; padding: 7px 11px; border-radius: 10px; background: var(--yellow-soft);
+      border: 1.5px solid #f2d46b; color: #6b4e00; font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.92rem; font-weight: 800; letter-spacing: 0.04em;
+    }
+    .dictation-diff {
+      display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px;
+    }
+    .diff-chip { padding: 4px 9px; border-radius: 9px; font-size: 0.86rem; font-weight: 800; }
+    .diff-chip.ok { background: var(--green-soft); color: #255b00; border: 1.5px solid var(--green); }
+    .diff-chip.ng { background: var(--red-soft); color: #9e1e1e; border: 1.5px solid var(--red); }
+
+    /* Speaking Shadowing Box */
+    .speak-panel {
+      display: none; margin-top: 12px; padding: 12px 14px; border-radius: 15px;
+      background: #faf5ff; border: 2px solid #d8b4fe; color: #4c1d95;
+    }
+    .speak-panel.show { display: block; }
+    .speak-listening { animation: pulseMic 1s infinite; }
+    @keyframes pulseMic { 0%,100% { opacity: 1; } 50% { opacity: 0.55; } }
+
+    /* 3-Level Comparison Panel */
+    .compare-panel {
+      display: none; margin-top: 12px; padding: 12px 14px; border-radius: 15px;
+      background: #f8fafc; border: 2px solid #cbd5e1;
+    }
+    .compare-panel.show { display: block; }
+    .compare-row {
+      display: flex; align-items: flex-start; gap: 8px; padding: 7px 9px;
+      border-radius: 10px; background: #fff; border: 1.5px solid #e2e8f0; margin-top: 6px;
+    }
+    .compare-row.is-current { border-color: var(--blue); background: #f0f9ff; }
+    .compare-en { flex: 1; font-size: 0.9rem; font-weight: 800; color: var(--ink); }
+
+    /* Personal Vocab Notebook & Flashcards */
+    .vocab-card-section { background: #fbfaff; border: 2.5px solid #ddd6fe; }
+    .vocab-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(175px, 1fr));
+      gap: 9px; margin-top: 12px;
+    }
+    .flashcard {
+      position: relative; min-height: 92px; padding: 12px; border-radius: 15px;
+      background: #fff; border: 2px solid #ddd6fe; box-shadow: 0 3px 0 #ddd6fe;
+      cursor: pointer; display: flex; flex-direction: column; justify-content: space-between;
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .flashcard:hover { border-color: var(--purple); transform: translateY(-2px); }
+    .flashcard.flipped { background: #f5f3ff; border-color: var(--purple); }
+    .flashcard-word { font-size: 1.04rem; font-weight: 900; color: #1e293b; }
+    .flashcard-ko { font-size: 0.88rem; font-weight: 800; color: #6d28d9; margin-top: 4px; }
+    .flashcard-foot { display: flex; align-items: center; justify-content: space-between; gap: 4px; margin-top: 8px; font-size: 0.72rem; color: #64748b; }
+    .vocab-chip-btn {
+      background: #fff; border: 1.5px solid #eccb57; border-radius: 10px;
+      padding: 4px 9px; font-size: 0.8rem; font-weight: 700; color: #5c4300;
+      cursor: pointer; display: inline-flex; align-items: center; gap: 4px;
+    }
+    .vocab-chip-btn:hover { background: #fef9c3; border-color: #ca8a04; }
+
     .feedback-banner {
       display: none; margin-top: 14px; padding: 14px 16px; border-radius: 16px; font-weight: 800;
       align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 10px;
@@ -455,24 +544,57 @@
           <div class="prompt-label">한국어 일기 문장</div>
           <p class="prompt-ko" id="prompt-ko">나는 오늘 축구를 했다.</p>
         </div>
-        <button type="button" class="btn btn-purple btn-sm" id="btn-speak">🔊 발음 듣기</button>
+        <div class="prompt-audio-btns">
+          <button type="button" class="btn btn-purple btn-sm" id="btn-speak">🔊 발음 듣기</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-speak-slow" title="천천히 0.65배속으로 듣기">🐢 느리게</button>
+          <button type="button" class="btn btn-orange btn-sm" id="btn-shadow" title="마이크로 영어 문장을 따라 말해 보세요">🎙️ 따라 말하기</button>
+        </div>
+      </div>
+
+      <div class="mode-toolbar">
+        <div class="mode-tabs" role="tablist" aria-label="학습 모드">
+          <button type="button" class="mode-tab active" data-mode="blocks">🧩 단어 블록 조립</button>
+          <button type="button" class="mode-tab" data-mode="dictation">⌨️ 듣고 받아쓰기</button>
+        </div>
+        <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+          <label class="tap-speak-toggle">
+            <input type="checkbox" id="chk-tap-speak" checked />
+            <span>🔈 블록 누를 때 단어 발음</span>
+          </label>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-compare-levels">📊 3단계 표현 비교</button>
+        </div>
       </div>
 
       <div class="progress-track" aria-label="카테고리 진행률">
         <div class="progress-fill" id="progress-fill"></div>
       </div>
 
-      <div class="zone-label">
-        <span>내가 조립한 영어 문장 (카드를 누르면 되돌아가요)</span>
-        <span id="word-count-indicator">0 / 4 단어</span>
-      </div>
-      <div class="answer-zone" id="answer-zone" aria-live="polite"></div>
+      <div id="blocks-mode-wrap">
+        <div class="zone-label">
+          <span>내가 조립한 영어 문장 (카드를 누르면 되돌아가요)</span>
+          <span id="word-count-indicator">0 / 4 단어</span>
+        </div>
+        <div class="answer-zone" id="answer-zone" aria-live="polite"></div>
 
-      <div class="zone-label" style="margin-top: 14px;">
-        <span>영어 단어 블록 (순서대로 클릭해 보세요)</span>
-        <span id="distractor-indicator"></span>
+        <div class="zone-label" style="margin-top: 14px;">
+          <span>영어 단어 블록 (순서대로 클릭해 보세요)</span>
+          <span id="distractor-indicator"></span>
+        </div>
+        <div class="word-bank" id="word-bank"></div>
       </div>
-      <div class="word-bank" id="word-bank"></div>
+
+      <div class="dictation-box" id="dictation-box">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+          <span style="font-size:0.84rem;font-weight:800;color:#1e40af;">⌨️ 발음을 듣고 영어 문장을 직접 입력해 보세요 (스펠링·어순 집중 훈련)</span>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-dict-skeleton">🔤 첫 글자 힌트</button>
+        </div>
+        <input type="text" id="dictation-input" class="dictation-input" placeholder="예: I played soccer today." autocomplete="off" spellcheck="false" />
+        <div class="dictation-skeleton" id="dictation-skeleton" style="display:none;"></div>
+        <div class="dictation-diff" id="dictation-diff"></div>
+      </div>
+
+      <div class="speak-panel" id="speak-panel" aria-live="polite"></div>
+      <div class="compare-panel" id="compare-panel" aria-live="polite"></div>
 
       <div class="hint-panel" id="hint-panel" aria-live="polite"></div>
 
@@ -535,6 +657,20 @@
         <button type="button" class="btn btn-blue" id="btn-print-diary">🖨️ A4 인쇄하기</button>
         <button type="button" class="btn btn-red-soft" id="btn-clear-diary">🗑️ 일기장 비우기</button>
       </div>
+    </section>
+
+    <!-- Personal Vocabulary Flashcards -->
+    <section class="card vocab-card-section" id="vocab-section" aria-label="나만의 영어 단어장">
+      <div class="diary-header" style="border-bottom-color:#ddd6fe;">
+        <h2 style="color:#5b21b6;">📖 나만의 영어 단어장 · 플래시카드</h2>
+        <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+          <span class="stat-pill" id="vocab-count-pill" style="background:#f3ebff;border-color:#d8b4fe;color:#5b21b6;">0단어</span>
+          <button type="button" class="btn btn-purple btn-sm" id="btn-save-cur-vocab">+ 현재 문장 핵심 단어 저장</button>
+          <button type="button" class="btn btn-ghost btn-sm" id="btn-flip-all-vocab">🔄 전체 뒤집기</button>
+        </div>
+      </div>
+      <p style="margin:0;font-size:0.82rem;font-weight:700;color:#64748b;">카드를 클릭하면 <strong>영어 ↔ 한국어 뜻</strong>이 뒤집어지고, 🔊 버튼으로 발음을 들으며 반복 암기할 수 있어요.</p>
+      <div class="vocab-grid" id="vocab-grid"></div>
     </section>
   </div>
 
@@ -604,19 +740,19 @@
           showToast('일기 내용을 클립보드에 복사했어요! 📋');
         } catch (e) { showToast('자동 복사를 지원하지 않는 환경입니다.'); }
       }
-      function safeSpeak(text) {
+      function safeSpeak(text, customRate, silentToast) {
         try {
           if ('speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined') {
             window.speechSynthesis.cancel();
             const utter = new SpeechSynthesisUtterance(text);
             utter.lang = 'en-US';
-            utter.rate = state.vocabLevel === 'elem' ? 0.84 : state.vocabLevel === 'mid' ? 0.92 : 0.98;
+            utter.rate = customRate || (state.vocabLevel === 'elem' ? 0.84 : state.vocabLevel === 'mid' ? 0.92 : 0.98);
             window.speechSynthesis.speak(utter);
-            showToast('원어민 발음을 들려주고 있어요 🔊');
+            if (!silentToast) showToast(customRate && customRate < 0.75 ? '천천히 발음을 들려주고 있어요 🐢' : '원어민 발음을 들려주고 있어요 🔊');
             return;
           }
         } catch (e) {}
-        showToast('이 브라우저에서는 발음 듣기(TTS)를 지원하지 않아요.');
+        if (!silentToast) showToast('이 브라우저에서는 발음 듣기(TTS)를 지원하지 않아요.');
       }
       function safePrint() {
         renderPrintSheet();
@@ -1579,6 +1715,10 @@
 
       const state = {
         vocabLevel: 'elem', // elem | mid | high
+        studyMode: 'blocks', // blocks | dictation
+        tapSpeak: true,
+        showCompare: false,
+        showDictSkeleton: false,
         category: 'all',
         difficulty: 'normal', // easy | normal | challenge
         filteredList: SENTENCES.slice(),
@@ -1594,6 +1734,8 @@
         streak: 0,
         solvedIds: {}, // id + '_' + vocabLevel -> true
         diary: [],
+        savedVocab: [], // { word, ko, level, ex }
+        vocabAllFlipped: false,
         diaryDate: todayIso,
         diaryName: '',
         weather: 'sunny',
@@ -1606,10 +1748,13 @@
         try {
           const saved = JSON.parse(raw);
           if (['elem', 'mid', 'high'].includes(saved.vocabLevel)) state.vocabLevel = saved.vocabLevel;
+          if (['blocks', 'dictation'].includes(saved.studyMode)) state.studyMode = saved.studyMode;
+          if (typeof saved.tapSpeak === 'boolean') state.tapSpeak = saved.tapSpeak;
           if (typeof saved.stars === 'number') state.stars = saved.stars;
           if (typeof saved.streak === 'number') state.streak = saved.streak;
           if (saved.solvedIds && typeof saved.solvedIds === 'object') state.solvedIds = saved.solvedIds;
           if (Array.isArray(saved.diary)) state.diary = saved.diary;
+          if (Array.isArray(saved.savedVocab)) state.savedVocab = saved.savedVocab;
           if (['easy', 'normal', 'challenge'].includes(saved.difficulty)) state.difficulty = saved.difficulty;
           if (saved.diaryDate) state.diaryDate = saved.diaryDate;
           if (typeof saved.diaryName === 'string') state.diaryName = saved.diaryName;
@@ -1622,10 +1767,13 @@
         try {
           safeSetStorage(STORAGE_KEY, JSON.stringify({
             vocabLevel: state.vocabLevel,
+            studyMode: state.studyMode,
+            tapSpeak: state.tapSpeak,
             stars: state.stars,
             streak: state.streak,
             solvedIds: state.solvedIds,
             diary: state.diary,
+            savedVocab: state.savedVocab,
             difficulty: state.difficulty,
             diaryDate: state.diaryDate,
             diaryName: state.diaryName,
@@ -1653,6 +1801,22 @@
         sentenceIndex: document.getElementById('sentence-index'),
         promptKo: document.getElementById('prompt-ko'),
         btnSpeak: document.getElementById('btn-speak'),
+        btnSpeakSlow: document.getElementById('btn-speak-slow'),
+        btnShadow: document.getElementById('btn-shadow'),
+        chkTapSpeak: document.getElementById('chk-tap-speak'),
+        btnCompareLevels: document.getElementById('btn-compare-levels'),
+        blocksModeWrap: document.getElementById('blocks-mode-wrap'),
+        dictationBox: document.getElementById('dictation-box'),
+        dictationInput: document.getElementById('dictation-input'),
+        btnDictSkeleton: document.getElementById('btn-dict-skeleton'),
+        dictationSkeleton: document.getElementById('dictation-skeleton'),
+        dictationDiff: document.getElementById('dictation-diff'),
+        speakPanel: document.getElementById('speak-panel'),
+        comparePanel: document.getElementById('compare-panel'),
+        vocabCountPill: document.getElementById('vocab-count-pill'),
+        btnSaveCurVocab: document.getElementById('btn-save-cur-vocab'),
+        btnFlipAllVocab: document.getElementById('btn-flip-all-vocab'),
+        vocabGrid: document.getElementById('vocab-grid'),
         progressFill: document.getElementById('progress-fill'),
         wordCountIndicator: document.getElementById('word-count-indicator'),
         distractorIndicator: document.getElementById('distractor-indicator'),
@@ -1934,10 +2098,33 @@
             tok.used = true;
             state.selectedUids.push(tok.uid);
             state.checkedStatus = null;
+            if (state.tapSpeak) safeSpeak(stripPunct(tok.text), 0.92, true);
             renderPractice();
           });
           els.wordBank.appendChild(tile);
         });
+
+        // Study mode UI (blocks vs dictation)
+        document.querySelectorAll('.mode-tab').forEach(b => b.classList.toggle('active', b.getAttribute('data-mode') === state.studyMode));
+        if (els.chkTapSpeak) els.chkTapSpeak.checked = state.tapSpeak;
+        if (els.blocksModeWrap) els.blocksModeWrap.style.display = state.studyMode === 'blocks' ? 'block' : 'none';
+        if (els.dictationBox) els.dictationBox.classList.toggle('show', state.studyMode === 'dictation');
+        if (els.dictationSkeleton) {
+          if (state.showDictSkeleton) {
+            const skel = s.words.map(w => {
+              const clean = stripPunct(w);
+              const punct = w.slice(clean.length);
+              return clean.length <= 1 ? w : clean[0] + '_'.repeat(clean.length - 1) + punct;
+            }).join(' ');
+            els.dictationSkeleton.textContent = '🔤 첫 글자 힌트: ' + skel;
+            els.dictationSkeleton.style.display = 'block';
+          } else {
+            els.dictationSkeleton.style.display = 'none';
+          }
+        }
+
+        // 3-Level Comparison Panel
+        renderComparePanel();
 
         if (state.hintStep > 0) {
           els.hintPanel.classList.add('show');
@@ -1947,10 +2134,15 @@
           if (state.hintStep >= 2) html += '<div style="margin-top:4px;">🧩 앞부분 힌트: <strong>' + escapeHtml(halfPreview) + ' ...</strong></div>';
           const vKeys = Object.keys(s.vocab);
           if (vKeys.length > 0) {
-            html += '<div class="vocab-list">' + vKeys.map(k => '<span class="vocab-chip">' + escapeHtml(k) + ' : ' + escapeHtml(s.vocab[k]) + '</span>').join('') + '</div>';
+            html += '<div class="vocab-list">' + vKeys.map(k => '<button type="button" class="vocab-chip-btn" data-save-word="' + escapeHtml(k) + '" data-save-ko="' + escapeHtml(s.vocab[k]) + '">➕ ' + escapeHtml(k) + ' : ' + escapeHtml(s.vocab[k]) + '</button>').join('') + '</div>';
           }
           if (s.note) html += '<div class="grammar-box">📌 표현 포인트: ' + escapeHtml(s.note) + '</div>';
           els.hintPanel.innerHTML = html;
+          els.hintPanel.querySelectorAll('[data-save-word]').forEach(btn => {
+            btn.addEventListener('click', () => {
+              addVocabWord(btn.getAttribute('data-save-word'), btn.getAttribute('data-save-ko'), s.en);
+            });
+          });
         } else {
           els.hintPanel.classList.remove('show');
           els.hintPanel.innerHTML = '';
@@ -2054,6 +2246,164 @@
         });
       }
 
+      function renderComparePanel() {
+        if (!els.comparePanel) return;
+        if (!state.showCompare) {
+          els.comparePanel.classList.remove('show');
+          els.comparePanel.innerHTML = '';
+          return;
+        }
+        const base = getCurrentBase();
+        const rows = ['elem', 'mid', 'high'].map(lv => {
+          const item = base.levels[lv];
+          const meta = VLEVEL_META[lv];
+          return '<div class="compare-row ' + (state.vocabLevel === lv ? 'is-current' : '') + '">' +
+            '<span class="badge ' + meta.badgeCls + '">' + meta.label + '</span>' +
+            '<div class="compare-en">' + escapeHtml(item.en) + '</div>' +
+            '<button type="button" class="btn btn-purple btn-sm" data-cmp-speak="' + escapeHtml(item.en) + '">🔊</button>' +
+            '</div>';
+        }).join('');
+        els.comparePanel.classList.add('show');
+        els.comparePanel.innerHTML = '<div style="font-size:0.84rem;font-weight:800;color:#1e293b;">📊 같은 일기 문장의 초등·중등·고등 수준별 표현 비교</div>' + rows;
+        els.comparePanel.querySelectorAll('[data-cmp-speak]').forEach(b => {
+          b.addEventListener('click', () => safeSpeak(b.getAttribute('data-cmp-speak')));
+        });
+      }
+
+      function addVocabWord(word, ko, ex) {
+        const cleanW = stripPunct(word);
+        if (!cleanW) return;
+        if (state.savedVocab.some(v => v.word.toLowerCase() === cleanW.toLowerCase())) {
+          showToast('"' + cleanW + '" 단어는 이미 단어장에 있어요!');
+          return;
+        }
+        state.savedVocab.unshift({ word: cleanW, ko: ko || '핵심 표현', level: state.vocabLevel, ex: ex || '' });
+        saveState();
+        renderVocabNotebook();
+        showToast('📖 "' + cleanW + '" 단어를 나만의 단어장에 저장했어요!');
+      }
+
+      function saveCurrentSentenceVocab() {
+        const s = getCurrentActive();
+        const keys = Object.keys(s.vocab || {});
+        let added = 0;
+        if (keys.length > 0) {
+          keys.forEach(k => {
+            const cleanW = stripPunct(k);
+            if (cleanW.length >= 2 && !state.savedVocab.some(v => v.word.toLowerCase() === cleanW.toLowerCase())) {
+              state.savedVocab.unshift({ word: cleanW, ko: s.vocab[k], level: state.vocabLevel, ex: s.en });
+              added++;
+            }
+          });
+        } else {
+          // Fallback: save longest content words from live-translated sentences
+          const stop = new Set(['the','and','was','were','for','with','from','that','this','today','very','some','into','over']);
+          s.words.map(stripPunct).filter(w => w.length >= 4 && !stop.has(w.toLowerCase())).slice(0, 3).forEach(w => {
+            if (!state.savedVocab.some(v => v.word.toLowerCase() === w.toLowerCase())) {
+              state.savedVocab.unshift({ word: w, ko: s.ko, level: state.vocabLevel, ex: s.en });
+              added++;
+            }
+          });
+        }
+        saveState();
+        renderVocabNotebook();
+        showToast(added > 0 ? '📖 핵심 단어 ' + added + '개를 단어장에 저장했어요!' : '이미 모두 단어장에 저장되어 있어요!');
+      }
+
+      function renderVocabNotebook() {
+        if (!els.vocabGrid || !els.vocabCountPill) return;
+        els.vocabCountPill.textContent = state.savedVocab.length + '단어';
+        els.vocabGrid.innerHTML = '';
+        if (state.savedVocab.length === 0) {
+          els.vocabGrid.innerHTML = '<div class="diary-empty" style="grid-column:1/-1;border-color:#ddd6fe;background:#fff;color:#6d28d9;">아직 저장된 단어가 없어요. [+ 현재 문장 핵심 단어 저장] 또는 힌트의 단어 버튼을 눌러 나만의 플래시카드를 만들어 보세요!</div>';
+          return;
+        }
+        state.savedVocab.forEach((v, idx) => {
+          const card = document.createElement('div');
+          card.className = 'flashcard' + (state.vocabAllFlipped ? ' flipped' : '');
+          const lvLabel = VLEVEL_META[v.level] ? VLEVEL_META[v.level].label.split(' ')[1] : '초등';
+          card.innerHTML =
+            '<div>' +
+              '<div class="flashcard-word">' + escapeHtml(v.word) + '</div>' +
+              '<div class="flashcard-ko" style="display:' + (state.vocabAllFlipped ? 'block' : 'none') + ';">' + escapeHtml(v.ko) + '</div>' +
+            '</div>' +
+            '<div class="flashcard-foot">' +
+              '<span>' + escapeHtml(lvLabel) + ' · 눌러서 뜻 보기</span>' +
+              '<span style="display:inline-flex;gap:4px;">' +
+                '<button type="button" class="btn btn-purple btn-sm" style="padding:3px 7px;font-size:0.74rem;" data-v-say="1">🔊</button>' +
+                '<button type="button" class="btn btn-red-soft btn-sm" style="padding:3px 7px;font-size:0.74rem;" data-v-del="1">×</button>' +
+              '</span>' +
+            '</div>';
+          card.addEventListener('click', (e) => {
+            if (e.target.closest('[data-v-say]')) { e.stopPropagation(); safeSpeak(v.word, 0.88, true); return; }
+            if (e.target.closest('[data-v-del]')) { e.stopPropagation(); state.savedVocab.splice(idx, 1); saveState(); renderVocabNotebook(); return; }
+            const koEl = card.querySelector('.flashcard-ko');
+            const isOpen = card.classList.toggle('flipped');
+            if (koEl) koEl.style.display = isOpen ? 'block' : 'none';
+          });
+          els.vocabGrid.appendChild(card);
+        });
+        setTimeout(notifyParentHeight, 60);
+      }
+
+      let activeRecognition = null;
+      function startShadowing() {
+        const SR = window.SpeechRecognition || window.webkitSpeechRecognition;
+        if (!SR) {
+          els.speakPanel.classList.add('show');
+          els.speakPanel.innerHTML = '⚠️ 이 브라우저는 음성 인식을 지원하지 않습니다. Chrome 또는 Edge 브라우저에서 <strong>🎙️ 따라 말하기</strong>를 이용해 보세요!';
+          return;
+        }
+        if (activeRecognition) {
+          try { activeRecognition.stop(); } catch (e) {}
+          activeRecognition = null;
+          return;
+        }
+        const s = getCurrentActive();
+        const rec = new SR();
+        activeRecognition = rec;
+        rec.lang = 'en-US';
+        rec.interimResults = false;
+        rec.maxAlternatives = 1;
+
+        els.btnShadow.textContent = '⏹ 듣는 중...';
+        els.speakPanel.classList.add('show');
+        els.speakPanel.innerHTML = '<div class="speak-listening"><strong>🎙️ 지금 영어 문장을 큰 소리로 읽어 보세요!</strong><div style="margin-top:4px;font-size:0.84rem;">목표 문장: "' + escapeHtml(s.en) + '"</div></div>';
+
+        rec.onresult = (ev) => {
+          const spoken = (ev.results[0] && ev.results[0][0] && ev.results[0][0].transcript) ? ev.results[0][0].transcript.trim() : '';
+          const targetWords = s.words.map(w => stripPunct(w).toLowerCase()).filter(Boolean);
+          const spokenSet = new Set(spoken.split(/\s+/).map(w => stripPunct(w).toLowerCase()).filter(Boolean));
+          let hits = 0;
+          const chips = s.words.map(w => {
+            const clean = stripPunct(w).toLowerCase();
+            const ok = spokenSet.has(clean);
+            if (ok) hits++;
+            return '<span class="diff-chip ' + (ok ? 'ok' : 'ng') + '">' + escapeHtml(w) + '</span>';
+          }).join('');
+          const pct = targetWords.length ? Math.round((hits / targetWords.length) * 100) : 0;
+          let bonusMsg = '';
+          if (pct >= 75) {
+            state.stars += 5;
+            saveState();
+            renderStats();
+            bonusMsg = ' (+5⭐ 발음 보너스!)';
+          }
+          els.speakPanel.innerHTML =
+            '<div style="font-weight:800;">🎙️ 인식된 발음: "' + escapeHtml(spoken) + '" — <strong>정확도 ' + pct + '%' + bonusMsg + '</strong></div>' +
+            '<div class="dictation-diff">' + chips + '</div>';
+          setTimeout(notifyParentHeight, 60);
+        };
+        rec.onerror = () => {
+          els.speakPanel.innerHTML = '⚠️ 음성이 잘 들리지 않았어요. 마이크 권한을 허용하고 다시 한 번 또박또박 읽어 보세요!';
+        };
+        rec.onend = () => {
+          activeRecognition = null;
+          els.btnShadow.textContent = '🎙️ 따라 말하기';
+        };
+        try { rec.start(); } catch (e) { activeRecognition = null; els.btnShadow.textContent = '🎙️ 따라 말하기'; }
+      }
+
       function renderAll() {
         renderStats();
         renderVocabLevelButtons();
@@ -2063,11 +2413,44 @@
         renderSentenceGrid();
         renderDiaryMeta();
         renderDiaryList();
+        renderVocabNotebook();
       }
 
       /* ---------------- Actions ---------------- */
       function handleCheckAnswer() {
         const s = getCurrentActive();
+
+        // Dictation (Typing) Mode grading
+        if (state.studyMode === 'dictation') {
+          const typed = (els.dictationInput.value || '').trim();
+          if (!typed) { showToast('발음을 듣고 영어 문장을 입력해 주세요!'); els.dictationInput.focus(); return; }
+          const typedWords = typed.split(/\s+/).map(w => stripPunct(w).toLowerCase()).filter(Boolean);
+          const targetWords = s.words.map(w => stripPunct(w).toLowerCase()).filter(Boolean);
+          let matched = 0;
+          els.dictationDiff.innerHTML = s.words.map((w, i) => {
+            const ok = typedWords[i] === targetWords[i];
+            if (ok) matched++;
+            return '<span class="diff-chip ' + (ok ? 'ok' : 'ng') + '">' + escapeHtml(typedWords[i] || '___') + (ok ? '' : ' → ' + escapeHtml(w)) + '</span>';
+          }).join('');
+          const okAll = typedWords.length === targetWords.length && matched === targetWords.length;
+          if (okAll) {
+            state.checkedStatus = 'correct';
+            if (!state.solvedIds[s.solvedKey]) { state.solvedIds[s.solvedKey] = true; state.stars += 15; }
+            state.streak += 1;
+            saveState();
+            launchConfetti();
+            showToast('받아쓰기 완벽 성공! +15⭐');
+          } else {
+            state.checkedStatus = 'wrong';
+            state.streak = 0;
+            saveState();
+          }
+          renderStats();
+          renderPractice();
+          renderSentenceGrid();
+          return;
+        }
+
         if (state.selectedUids.length === 0) { showToast('먼저 아래 단어 블록을 눌러 문장을 만들어 주세요!'); return; }
         const chosen = state.selectedUids.map(uid => (state.bankTokens.find(t => t.uid === uid) || {}).text || '');
         const ok = chosen.length === s.words.length && chosen.every((w, i) => w === s.words[i]);
@@ -2252,6 +2635,39 @@
         }
       });
       els.btnSpeak.addEventListener('click', () => safeSpeak(getCurrentActive().en));
+      if (els.btnSpeakSlow) els.btnSpeakSlow.addEventListener('click', () => safeSpeak(getCurrentActive().en, 0.65));
+      if (els.btnShadow) els.btnShadow.addEventListener('click', startShadowing);
+      if (els.chkTapSpeak) els.chkTapSpeak.addEventListener('change', () => { state.tapSpeak = els.chkTapSpeak.checked; saveState(); });
+      if (els.btnCompareLevels) els.btnCompareLevels.addEventListener('click', () => {
+        state.showCompare = !state.showCompare;
+        renderComparePanel();
+        setTimeout(notifyParentHeight, 60);
+      });
+      document.querySelectorAll('.mode-tab').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.studyMode = btn.getAttribute('data-mode');
+          state.checkedStatus = null;
+          state.showDictSkeleton = false;
+          if (els.dictationInput) els.dictationInput.value = '';
+          if (els.dictationDiff) els.dictationDiff.innerHTML = '';
+          saveState();
+          renderPractice();
+          if (state.studyMode === 'dictation') {
+            safeSpeak(getCurrentActive().en);
+            setTimeout(() => els.dictationInput && els.dictationInput.focus(), 80);
+          }
+        });
+      });
+      if (els.btnDictSkeleton) els.btnDictSkeleton.addEventListener('click', () => {
+        state.showDictSkeleton = !state.showDictSkeleton;
+        renderPractice();
+      });
+      if (els.dictationInput) els.dictationInput.addEventListener('keydown', e => { if (e.key === 'Enter') handleCheckAnswer(); });
+      if (els.btnSaveCurVocab) els.btnSaveCurVocab.addEventListener('click', saveCurrentSentenceVocab);
+      if (els.btnFlipAllVocab) els.btnFlipAllVocab.addEventListener('click', () => {
+        state.vocabAllFlipped = !state.vocabAllFlipped;
+        renderVocabNotebook();
+      });
       els.btnCheck.addEventListener('click', handleCheckAnswer);
       els.btnHint.addEventListener('click', () => {
         state.hintStep = state.hintStep >= 2 ? 2 : state.hintStep + 1;
