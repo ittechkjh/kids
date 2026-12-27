@@ -301,7 +301,7 @@ class DodamCommunityApp {
   getRouteFromHash(hash) {
     if (!hash) return '';
     const clean = String(hash).replace(/^#\/?/, '').replace(/\/.*$/, '').trim().toLowerCase();
-    const valid = ['board', 'festivals', 'contests', 'food', 'policy', 'school', 'apartments', 'admissions', 'write', 'admin'];
+    const valid = ['board', 'festivals', 'contests', 'food', 'policy', 'school', 'apartments', 'admissions', 'math', 'write', 'admin'];
     if (clean === 'feed') return 'board';
     if (clean === 'events') return 'festivals';
     return valid.includes(clean) ? clean : '';
@@ -2690,11 +2690,48 @@ class DodamCommunityApp {
       this.initApartmentsView();
     } else if (viewId === 'admissions') {
       this.initAdmissionsView();
+    } else if (viewId === 'math') {
+      this.initMathView();
     } else if (viewId === 'write') {
       this.initWritePage();
     } else if (viewId === 'admin') {
       this.initAdminView();
     }
+  }
+
+  initMathView() {
+    const frame = document.getElementById('dodam-math-frame');
+    const extLink = document.getElementById('dodam-math-ext-link');
+    const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    const targetUrl = isLocal ? 'math.html' : '/math';
+    if (extLink) extLink.setAttribute('href', targetUrl);
+    if (frame && !frame.getAttribute('src')) {
+      frame.setAttribute('src', targetUrl);
+    }
+    if (!this._mathHeightBound) {
+      this._mathHeightBound = true;
+      window.addEventListener('message', (ev) => {
+        if (ev.origin !== window.location.origin) return;
+        const data = ev.data;
+        if (data && data.type === 'dodam-math-height' && Number(data.height) > 400) {
+          const f = document.getElementById('dodam-math-frame');
+          if (f) f.style.height = Math.max(900, Math.ceil(Number(data.height)) + 40) + 'px';
+        }
+      });
+    }
+  }
+
+  printMathFrame() {
+    const frame = document.getElementById('dodam-math-frame');
+    try {
+      if (frame && frame.contentWindow) {
+        frame.contentWindow.focus();
+        frame.contentWindow.print();
+        return;
+      }
+    } catch (e) {}
+    const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    window.open(isLocal ? 'math.html' : '/math', '_blank', 'noopener');
   }
 
   // ==========================================

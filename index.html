@@ -207,8 +207,8 @@
         </div>
       </div>
 
-      <!-- 8대 핵심 플랫폼 탭 네비게이션 (모바일 4x2 그리드, 데스크톱 8열) -->
-      <nav class="grid grid-cols-4 lg:grid-cols-8 gap-1 sm:gap-1.5 mt-2 sm:mt-3 pt-2 sm:pt-2.5 border-t border-stone-100">
+      <!-- 9대 핵심 플랫폼 탭 네비게이션 (모바일 3x3 그리드, 데스크톱 9열) -->
+      <nav class="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-1 sm:gap-1.5 mt-2 sm:mt-3 pt-2 sm:pt-2.5 border-t border-stone-100">
         <button data-view="board" onclick="app.switchMainView('board')" class="nav-view-btn flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 py-1.5 px-1 sm:px-2 sm:py-2 rounded-xl text-[11px] sm:text-xs font-extrabold transition bg-slate-900 text-white shadow-sm text-center">
           <i class="fa-solid fa-clipboard-list text-rose-400 text-xs"></i>
           <span class="sm:hidden">육아게시판</span>
@@ -248,6 +248,11 @@
           <i class="fa-solid fa-book-bookmark text-rose-500 text-xs"></i>
           <span class="sm:hidden">입시정보</span>
           <span class="hidden sm:inline">교육부 입시 정보</span>
+        </button>
+        <button data-view="math" onclick="app.switchMainView('math')" class="nav-view-btn flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 py-1.5 px-1 sm:px-2 sm:py-2 rounded-xl text-[11px] sm:text-xs font-bold transition text-slate-600 hover:bg-stone-100 text-center">
+          <i class="fa-solid fa-calculator text-blue-600 text-xs"></i>
+          <span class="sm:hidden">일일 수학</span>
+          <span class="hidden sm:inline">일일 수학</span>
         </button>
       </nav>
     </div>
@@ -2473,6 +2478,44 @@
             <!-- Rendered dynamically -->
           </div>
         </section>
+
+        <!-- ==========================================
+             VIEW 9: 도담톡 일일 수학 (초등 1~6학년 58단원 · 경시반 5단계 문제지 생성기)
+             ========================================== -->
+        <section id="view-math" class="view-section hidden space-y-3">
+          <div class="bg-gradient-to-r from-blue-600 via-indigo-600 to-violet-600 text-white rounded-2xl p-4 sm:p-5 shadow-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div class="space-y-1">
+              <div class="inline-flex items-center gap-1.5 text-[11px] font-extrabold bg-white/15 px-2.5 py-0.5 rounded-full">
+                <i class="fa-solid fa-calculator"></i>
+                <span>도담톡 일일 수학 · 58단원 · 경시반 5단계</span>
+              </div>
+              <h2 class="text-lg sm:text-xl font-black tracking-tight">초등 1~6학년 일일 수학 문제지 자동 생성기</h2>
+              <p class="text-xs sm:text-[13px] text-blue-100 leading-relaxed">
+                오늘의 일일 미션, 온라인 바로 풀기·자동 채점, 연속 학습 스트릭, 틀린 문제 다시 풀기, A4 인쇄 및 QR 채점을 한 번에 이용해 보세요.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button type="button" onclick="app.printMathFrame()" class="px-3.5 py-2 rounded-xl bg-white text-slate-900 hover:bg-blue-50 text-xs font-extrabold shadow-xs transition flex items-center gap-1.5">
+                <i class="fa-solid fa-print text-blue-600"></i>
+                <span>A4 문제지 인쇄</span>
+              </button>
+              <a id="dodam-math-ext-link" href="/math" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/25 text-xs font-extrabold transition flex items-center gap-1.5">
+                <i class="fa-solid fa-up-right-from-square"></i>
+                <span>새창으로 크게 보기</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
+            <iframe
+              id="dodam-math-frame"
+              title="도담톡 일일 수학 초등 문제지 자동 생성기"
+              class="w-full block border-0 bg-slate-100"
+              style="min-height: 1180px; height: 1400px;"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </section>
   
         <!-- ==========================================
              VIEW: 통합 관리자 센터 (ADMIN v2.5)
@@ -3298,19 +3341,19 @@
         <a href="/guides/places" class="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 hover:border-rose-300 hover:text-rose-600 transition">🍽️ 예스키즈존 나들이·맛집</a>
         <a href="/guides/policies" class="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 hover:border-rose-300 hover:text-rose-600 transition">💵 2026 출산·양육 지원금</a>
         <a href="/guides/schools" class="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 hover:border-rose-300 hover:text-rose-600 transition">🏫 전국 학군·입시 분석</a>
-        <a href="/reports/custom-post-1797236192549" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 20년 차 전문가 아빠가 전하는 초등 자기주도…</a>
-        <a href="/reports/custom-post-1797235180409" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 수학적 사고력을 높이는 가정 환경의 4가지 특…</a>
-        <a href="/reports/custom-post-1796982144102" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 엄마 모임 N년차 정신과 의사의 현실 조언 “…</a>
-        <a href="/reports/custom-post-1796981188085" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 지능의 40%를 결정하는 사회성, 느린 아이를…</a>
-        <a href="/reports/custom-post-1796980154996" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 AI 시대, 스스로 길을 만드는 아이를 위한 …</a>
-        <a href="/reports/custom-post-1796954445014" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 마음이 단단하고 지혜로운 아이로 키우는 부모의…</a>
-        <a href="/reports/custom-post-1796953420568" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 AI 시대, 수학적 사고력과 메타인지를 깨우는…</a>
-        <a href="/reports/custom-post-1796951569761" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 초중등 수학 공부법: 단순 암기 대신 원리를 …</a>
-        <a href="/reports/custom-post-1796872315742" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 사람을 키우는 리더와 부모의 공통점, 성장을 …</a>
-        <a href="/reports/custom-post-1796869756687" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 책 좋아하는 아이로 만드는 결정적 시기별 독서…</a>
-        <a href="/reports/custom-post-1796806975053" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 지능과 리더십을 동시에 높이는 부모의 지혜와 …</a>
-        <a href="/reports/custom-post-1796793106057" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 초등 수학, 6가지만 확인하면 성적이 바뀝니다</a>
-        <a href="/posts/daily-ai-post-2026-11-17-1" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 초등 2학년 자기주도 독서 습관 잡기 (학습만…</a>
+        <a href="/reports/custom-post-1798265111786" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 부모의 말 한마디가 결정하는 아이의 성격과 지…</a>
+        <a href="/reports/custom-post-1798207876697" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 아빠의 거친 놀이가 아이의 지능과 사회성을 결…</a>
+        <a href="/reports/custom-post-1798207607312" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 AI 시대, 내 아이를 살리는 진짜 양육의 길…</a>
+        <a href="/reports/custom-post-1798071084796" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 언어 지능 높고 영어 유창한 아이들의 가정 환…</a>
+        <a href="/reports/custom-post-1798070756872" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 초등 시기 공부 지능과 의욕을 결정짓는 단 하…</a>
+        <a href="/reports/custom-post-1798070676878" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 순서만 바꿔도 대입까지 해결되는 초등 중등 영…</a>
+        <a href="/reports/custom-post-1798008660168" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 수학 머리 없어도 1등급 가능한 정유빈 쌤의 …</a>
+        <a href="/reports/custom-post-1798008591193" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 중학생부터 시작하는 완벽한 수학 학습법: 한 …</a>
+        <a href="/reports/custom-post-1797896276292" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 예비 중1 겨울방학 수학 공부 전략, 진도보다…</a>
+        <a href="/reports/custom-post-1797895816300" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 아이의 지능과 사회성을 결정짓는 부모의 말 한…</a>
+        <a href="/reports/custom-post-1797826239763" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 아이의 기질을 알면 공부뇌 효율이 500% 상…</a>
+        <a href="/reports/custom-post-1797826054774" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 5~7세 발달 단계에 맞춘 누리과정 기반 책육…</a>
+        <a href="/posts/daily-ai-post-2026-12-25-1" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 초등 2학년 자기주도 독서 습관 잡기 (학습만…</a>
         <a href="/posts/daily-ai-post-2026-11-14-9" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 형제·자매 싸움 중재할 때 부모가 절대 하지 …</a>
         <a href="/posts/daily-ai-post-2026-11-14-3" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 송도 센트럴파크 아이랑 보트 타고 산책하기 좋…</a>
         <a href="/posts/daily-ai-post-2026-11-13-9" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 아이 자존감 높여주는 칭찬의 기술 (결과보다 …</a>
@@ -4147,7 +4190,7 @@
   <!-- 카카오 공식 인증 SDK 및 설정 -->
   <script src="https://developers.kakao.com/sdk/js/kakao.min.js"></script>
   <script charset="utf-8" src="js/social_config.js?v=20261118_v25"></script>
-  <script charset="utf-8" src="js/app.js?v=20261216_v38"></script>
+  <script charset="utf-8" src="js/app.js?v=20261216_v39"></script>
   
   <!-- ==========================================
        MODAL 8: 교육부 입시 정보 상세 심층 모달
