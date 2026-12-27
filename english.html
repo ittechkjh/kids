@@ -408,7 +408,7 @@
             type="text"
             id="search-input"
             class="search-input"
-            placeholder="일기 문장을 한국어로 써 보세요 (예: 나는 오늘 축구를 했다)"
+            placeholder="어떤 일상 일기든 자유롭게 써 보세요! 여러 문장도 가능 (예: 오늘 아파트 놀이터에서 길고양이에게 간식을 주었다. 너무 귀여웠다.)"
             autocomplete="off"
           />
         </div>
@@ -1374,6 +1374,202 @@
         };
       }
 
+      /* ---------------- Universal Live Translation + 3-Level Lexical Upgrader ---------------- */
+      const TRANSLATE_CACHE = {};
+
+      const MID_UPGRADES = [
+        [/\bso cute\b/gi, 'truly adorable', 'adorable', '사랑스러운'],
+        [/\bvery cute\b/gi, 'truly adorable', 'adorable', '사랑스러운'],
+        [/\bcute\b/gi, 'adorable', 'adorable', '사랑스러운'],
+        [/\bvery happy\b/gi, 'truly joyful', 'joyful', '기쁜'],
+        [/\bhappy\b/gi, 'joyful', 'joyful', '기쁜'],
+        [/\bvery good\b/gi, 'truly wonderful', 'wonderful', '훌륭한'],
+        [/\bgood\b/gi, 'wonderful', 'wonderful', '멋진/훌륭한'],
+        [/\bvery fun\b/gi, 'truly exciting', 'exciting', '신나는'],
+        [/\bfun\b/gi, 'exciting', 'exciting', '흥미진진한'],
+        [/\bvery tired\b/gi, 'completely exhausted', 'exhausted', '지친'],
+        [/\btired\b/gi, 'exhausted', 'exhausted', '지친'],
+        [/\bvery delicious\b/gi, 'especially tasty', 'tasty', '맛있는'],
+        [/\bdelicious\b/gi, 'tasty', 'tasty', '맛있는'],
+        [/\bvery big\b/gi, 'quite large', 'large', '커다란'],
+        [/\bbig\b/gi, 'large', 'large', '큰'],
+        [/\bvery sad\b/gi, 'deeply upset', 'upset', '속상한'],
+        [/\bsad\b/gi, 'upset', 'upset', '속상한'],
+        [/\bangry\b/gi, 'frustrated', 'frustrated', '좌절한/화난'],
+        [/\bhard\b/gi, 'challenging', 'challenging', '도전적인/어려운'],
+        [/\bdifficult\b/gi, 'challenging', 'challenging', '어려운'],
+        [/\binteresting\b/gi, 'engaging', 'engaging', '흥미로운'],
+        [/\bpretty\b/gi, 'lovely', 'lovely', '사랑스러운'],
+        [/\bbeautiful\b/gi, 'gorgeous', 'gorgeous', '매우 아름다운'],
+        [/\bvery\b/gi, 'truly', 'truly', '진심으로'],
+        [/\bate\b/gi, 'enjoyed', 'enjoyed', '즐겨 먹었다'],
+        [/\bwent to\b/gi, 'visited', 'visited', '방문했다'],
+        [/\bsaw\b/gi, 'spotted', 'spotted', '발견했다'],
+        [/\bbought\b/gi, 'picked up', 'picked', '구입했다'],
+        [/\bhelped\b/gi, 'assisted', 'assisted', '도왔다'],
+        [/\bmade\b/gi, 'created', 'created', '만들었다'],
+        [/\bgave\b/gi, 'offered', 'offered', '건네주었다'],
+        [/\bgot\b/gi, 'received', 'received', '받았다'],
+        [/\bwalked\b/gi, 'strolled', 'strolled', '거닐었다'],
+        [/\bran\b/gi, 'sprinted', 'sprinted', '전력 질주했다'],
+        [/\bwatched\b/gi, 'enjoyed watching', 'watching', '감상했다'],
+        [/\bfriend\b/gi, 'close friend', 'close', '친한 친구'],
+        [/\bfriends\b/gi, 'close friends', 'close', '친한 친구들'],
+        [/\bcold\b/gi, 'chilly', 'chilly', '쌀쌀한'],
+        [/\bhot\b/gi, 'warm and sunny', 'warm', '따뜻한/더운'],
+        [/\bclean\b/gi, 'neat and tidy', 'tidy', '깔끔한']
+      ];
+
+      const HIGH_UPGRADES = [
+        [/\bso cute\b/gi, 'remarkably charming', 'charming', '매력적인/귀여운'],
+        [/\bvery cute\b/gi, 'remarkably charming', 'charming', '매력적인'],
+        [/\bcute\b/gi, 'charming', 'charming', '매력적인'],
+        [/\bvery happy\b/gi, 'overwhelmingly delighted', 'delighted', '매우 기쁜'],
+        [/\bhappy\b/gi, 'delighted', 'delighted', '기쁜'],
+        [/\bvery good\b/gi, 'truly extraordinary', 'extraordinary', '비범한/훌륭한'],
+        [/\bgood\b/gi, 'remarkable', 'remarkable', '놀라운/훌륭한'],
+        [/\bfun\b/gi, 'extraordinarily rewarding', 'rewarding', '보람찬'],
+        [/\btired\b/gi, 'mildly fatigued', 'fatigued', '피로한'],
+        [/\bdelicious\b/gi, 'remarkably appetizing', 'appetizing', '입맛을 돋우는'],
+        [/\bbig\b/gi, 'enormous', 'enormous', '거대한'],
+        [/\bsad\b/gi, 'deeply disheartened', 'disheartened', '낙담한'],
+        [/\bangry\b/gi, 'noticeably irritated', 'irritated', '짜증난'],
+        [/\bhard\b/gi, 'demanding', 'demanding', '힘든/까다로운'],
+        [/\bdifficult\b/gi, 'demanding', 'demanding', '까다로운'],
+        [/\binteresting\b/gi, 'fascinating', 'fascinating', '매혹적인'],
+        [/\bbeautiful\b/gi, 'breathtaking', 'breathtaking', '숨 막히게 아름다운'],
+        [/\bpretty\b/gi, 'exquisite', 'exquisite', '우아한/예쁜'],
+        [/\bimportant\b/gi, 'essential', 'essential', '필수적인'],
+        [/\bsurprised\b/gi, 'genuinely astonished', 'astonished', '깜짝 놀란'],
+        [/\bvery\b/gi, 'remarkably', 'remarkably', '눈에 띄게'],
+        [/\bate\b/gi, 'savored', 'savored', '음미했다'],
+        [/\bplayed\b/gi, 'enthusiastically engaged in', 'engaged', '열정적으로 참여했다'],
+        [/\bwent to\b/gi, 'headed to', 'headed', '향했다'],
+        [/\bsaw\b/gi, 'witnessed', 'witnessed', '목격했다'],
+        [/\bbought\b/gi, 'purchased', 'purchased', '구매했다'],
+        [/\bhelped\b/gi, 'willingly supported', 'supported', '지원했다'],
+        [/\bmade\b/gi, 'carefully crafted', 'crafted', '정성껏 만들었다'],
+        [/\bgave\b/gi, 'generously offered', 'generously', '아낌없이 주었다'],
+        [/\bgot\b/gi, 'acquired', 'acquired', '얻었다'],
+        [/\bstarted\b/gi, 'commenced', 'commenced', '시작했다'],
+        [/\bfinished\b/gi, 'accomplished', 'accomplished', '완수했다'],
+        [/\bstudied\b/gi, 'diligently studied', 'diligently', '성실히 공부했다'],
+        [/\bfriend\b/gi, 'close companion', 'companion', '동료/친구'],
+        [/\bfriends\b/gi, 'close companions', 'companions', '동료/친구들']
+      ];
+
+      function generateSmartDistractors(enText) {
+        const traps = [];
+        const pairs = [
+          [/\bplayed\b/i, 'play'], [/\bate\b/i, 'eat'], [/\bwent\b/i, 'go'],
+          [/\bsaw\b/i, 'see'], [/\bfed\b/i, 'feed'], [/\bmade\b/i, 'make'],
+          [/\bgave\b/i, 'give'], [/\bgot\b/i, 'get'], [/\bbought\b/i, 'buy'],
+          [/\bwrote\b/i, 'write'], [/\bdrew\b/i, 'draw'], [/\btook\b/i, 'take'],
+          [/\bwas\b/i, 'is'], [/\bwere\b/i, 'are'], [/\bhad\b/i, 'have'],
+          [/\benjoyed\b/i, 'enjoy'], [/\bvisited\b/i, 'visit'], [/\bsavored\b/i, 'savor'],
+          [/\bwitnessed\b/i, 'witness'], [/\bpurchased\b/i, 'purchase'], [/\bstudied\b/i, 'study'],
+          [/\bat\b/i, 'in'], [/\bin\b/i, 'on'], [/\btoday\b/i, 'yesterday.'], [/\byesterday\b/i, 'today.']
+        ];
+        for (const [re, d] of pairs) {
+          if (re.test(enText) && traps.indexOf(d) === -1) traps.push(d);
+          if (traps.length >= 3) break;
+        }
+        if (traps.length < 2) traps.push('is', 'yesterday.');
+        return traps.slice(0, 3);
+      }
+
+      function applyLexicalUpgrades(baseEn, rules, fallbackPrefix) {
+        let out = baseEn;
+        const vocab = {};
+        let changed = 0;
+        for (const [re, rep, vKey, vKo] of rules) {
+          if (re.test(out)) {
+            out = out.replace(re, rep);
+            vocab[vKey] = vKo;
+            changed++;
+            if (changed >= 3) break;
+          }
+        }
+        if (changed === 0 && fallbackPrefix && !/^(Overall|Honestly|Notably|All in all)/i.test(out)) {
+          out = fallbackPrefix + ' ' + out.charAt(0).toLowerCase() + out.slice(1);
+        }
+        out = out.replace(/\s+/g, ' ').trim();
+        if (!/[.!?]$/.test(out)) out += '.';
+        return { en: out, vocab };
+      }
+
+      function upgradeEnglishTo3Levels(koText, rawEn) {
+        let cleanEn = String(rawEn || '').replace(/\s+/g, ' ').trim();
+        if (!cleanEn) return null;
+        cleanEn = cleanEn.charAt(0).toUpperCase() + cleanEn.slice(1);
+        if (!/[.!?]$/.test(cleanEn)) cleanEn += '.';
+
+        const midRes = applyLexicalUpgrades(cleanEn, MID_UPGRADES, 'Honestly,');
+        const highRes = applyLexicalUpgrades(cleanEn, HIGH_UPGRADES, 'Notably,');
+
+        return {
+          id: 'live_' + Date.now() + '_' + Math.random().toString(16).slice(2, 6),
+          category: 'custom',
+          ko: koText.trim().endsWith('.') || koText.trim().endsWith('!') || koText.trim().endsWith('?') ? koText.trim() : koText.trim() + '.',
+          keywords: [],
+          isCustom: true,
+          isLiveTranslated: true,
+          levels: {
+            elem: {
+              en: cleanEn,
+              words: cleanEn.split(' '),
+              distractors: generateSmartDistractors(cleanEn),
+              vocab: {},
+              note: '초등 단계: 입력한 한국어 일기를 자연스러운 기본 영어 어순으로 변환했어요. 주어와 과거 동사 위치에 집중해 보세요!'
+            },
+            mid: {
+              en: midRes.en,
+              words: midRes.en.split(' '),
+              distractors: generateSmartDistractors(midRes.en),
+              vocab: midRes.vocab,
+              note: '중등 단계: 기본 동사·형용사를 중등 교과서 핵심 어휘와 생생한 표현으로 업그레이드했어요.'
+            },
+            high: {
+              en: highRes.en,
+              words: highRes.en.split(' '),
+              distractors: generateSmartDistractors(highRes.en),
+              vocab: highRes.vocab,
+              note: '고등 단계: 수능·내신 수준의 격식 있는 동사와 고급 형용사·부사 표현으로 다듬었어요.'
+            }
+          }
+        };
+      }
+
+      async function translateKoreanUniversal(koText) {
+        const key = normalizeKo(koText);
+        if (TRANSLATE_CACHE[key]) return TRANSLATE_CACHE[key];
+
+        // 1) Try free CORS-enabled MyMemory API for 100% open-domain Korean diary translation
+        try {
+          const ctrl = new AbortController();
+          const tid = setTimeout(() => ctrl.abort(), 4500);
+          const url = 'https://api.mymemory.translated.net/get?q=' + encodeURIComponent(koText) + '&langpair=ko|en';
+          const resp = await fetch(url, { signal: ctrl.signal });
+          clearTimeout(tid);
+          if (resp.ok) {
+            const data = await resp.json();
+            const txt = data && data.responseData && data.responseData.translatedText;
+            if (txt && typeof txt === 'string' && !/MYMEMORY WARNING|QUERY LENGTH LIMIT/i.test(txt) && /[a-zA-Z]{2,}/.test(txt)) {
+              const built = upgradeEnglishTo3Levels(koText, txt);
+              if (built) {
+                TRANSLATE_CACHE[key] = built;
+                return built;
+              }
+            }
+          }
+        } catch (e) {}
+
+        // 2) Seamless offline fallback (250+ compositional engine)
+        const offline = buildCustomSentence3Levels(koText);
+        if (offline) TRANSLATE_CACHE[key] = offline;
+        return offline;
+      }
+
       /* ---------------- App State ---------------- */
       const STORAGE_KEY = 'dodam_english_diary_v2';
       const todayIso = (function () {
@@ -1388,6 +1584,8 @@
         filteredList: SENTENCES.slice(),
         currentIndex: 0,
         customSentence: null,
+        customQueue: [],
+        customIdx: 0,
         bankTokens: [],
         selectedUids: [],
         hintStep: 0,
@@ -1516,6 +1714,10 @@
       function escapeHtml(str) { return String(str || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
 
       function getCurrentBase() {
+        if (state.customQueue.length > 0) {
+          const safeC = Math.max(0, Math.min(state.customIdx, state.customQueue.length - 1));
+          return state.customQueue[safeC];
+        }
         if (state.customSentence) return state.customSentence;
         if (state.filteredList.length === 0) return SENTENCES[0];
         const safeIdx = Math.max(0, Math.min(state.currentIndex, state.filteredList.length - 1));
@@ -1622,6 +1824,8 @@
           btn.addEventListener('click', () => {
             state.category = cat.id;
             state.customSentence = null;
+            state.customQueue = [];
+            state.customIdx = 0;
             state.filteredList = cat.id === 'all' ? SENTENCES.slice() : SENTENCES.filter(s => s.category === cat.id);
             state.currentIndex = 0;
             els.searchStatus.className = 'search-status';
@@ -1648,6 +1852,8 @@
             '<div class="sentence-item-meta"><span>' + VLEVEL_META[state.vocabLevel].label + '</span><span>' + (solved ? '완료 ⭐' : '도전하기') + '</span></div>';
           btn.addEventListener('click', () => {
             state.customSentence = null;
+            state.customQueue = [];
+            state.customIdx = 0;
             state.currentIndex = idx;
             setupWordBank();
             renderAll();
@@ -1668,7 +1874,11 @@
           (s.isCustom ? '<span class="badge badge-custom">✨ 자유 문장 자동 생성</span>' : '') +
           (state.solvedIds[s.solvedKey] ? '<span class="badge badge-solved">⭐ 완료됨</span>' : '');
 
-        if (s.isCustom) {
+        if (state.customQueue.length > 0) {
+          els.sentenceIndex.textContent = '자유 ' + (state.customIdx + 1) + ' / ' + state.customQueue.length;
+          els.btnPrev.disabled = state.customIdx <= 0;
+          els.btnNext.disabled = state.customIdx >= state.customQueue.length - 1;
+        } else if (s.isCustom) {
           els.sentenceIndex.textContent = '자유 문장';
           els.btnPrev.disabled = true;
           els.btnNext.disabled = true;
@@ -1892,49 +2102,73 @@
         showToast('오늘의 영어 일기장에 문장을 추가했어요! 📓');
       }
 
-      function handleSearch(overrideText) {
+      async function handleSearch(overrideText) {
         const query = (typeof overrideText === 'string' ? overrideText : els.searchInput.value).trim();
         if (typeof overrideText === 'string') els.searchInput.value = overrideText;
         if (!query) { showToast('한국어 일기 문장을 입력해 주세요!'); els.searchInput.focus(); return; }
 
-        const scored = SENTENCES.map(item => ({ item, score: scoreSentenceMatch(query, item) }))
-          .filter(x => x.score > 16).sort((a, b) => b.score - a.score);
+        // Split multi-sentence diary input by ., !, ?, or newline
+        const rawParts = query.split(/[\n.!?]+/).map(s => s.trim()).filter(s => s.length >= 2);
+        const parts = rawParts.length > 0 ? rawParts : [query];
 
-        if (scored.length > 0 && scored[0].score >= 88) {
-          const top = scored[0].item;
-          state.customSentence = null;
-          state.category = 'all';
-          state.filteredList = SENTENCES.slice();
-          state.currentIndex = SENTENCES.findIndex(s => s.id === top.id);
-          setupWordBank();
-          let html = '✅ <strong>' + VLEVEL_META[state.vocabLevel].label + '</strong> 단어 블록을 준비했어요: <strong>"' + escapeHtml(top.ko) + '"</strong>';
-          if (scored.length > 1) {
-            html += '<div class="match-chips">' + scored.slice(0, 4).map(m => '<button type="button" class="match-chip" data-pick-id="' + m.item.id + '">' + escapeHtml(m.item.ko) + '</button>').join('') + '</div>';
+        // Single sentence exact match in built-in curated library -> instant curated 3-level
+        if (parts.length === 1) {
+          const scored = SENTENCES.map(item => ({ item, score: scoreSentenceMatch(parts[0], item) }))
+            .filter(x => x.score > 16).sort((a, b) => b.score - a.score);
+          if (scored.length > 0 && scored[0].score >= 88) {
+            const top = scored[0].item;
+            state.customSentence = null;
+            state.customQueue = [];
+            state.customIdx = 0;
+            state.category = 'all';
+            state.filteredList = SENTENCES.slice();
+            state.currentIndex = SENTENCES.findIndex(s => s.id === top.id);
+            setupWordBank();
+            let html = '✅ <strong>' + VLEVEL_META[state.vocabLevel].label + '</strong> 내장 추천 문장을 준비했어요: <strong>"' + escapeHtml(top.ko) + '"</strong>';
+            if (scored.length > 1) {
+              html += '<div class="match-chips">' + scored.slice(0, 4).map(m => '<button type="button" class="match-chip" data-pick-id="' + m.item.id + '">' + escapeHtml(m.item.ko) + '</button>').join('') + '</div>';
+            }
+            els.searchStatus.className = 'search-status show';
+            els.searchStatus.innerHTML = html;
+            bindMatchChips();
+            renderAll();
+            return;
           }
-          els.searchStatus.className = 'search-status show';
-          els.searchStatus.innerHTML = html;
-          bindMatchChips();
-          renderAll();
-          return;
         }
 
-        const custom = buildCustomSentence3Levels(query);
-        if (custom) {
-          state.customSentence = custom;
-          setupWordBank();
-          let html = '✨ 입력한 문장을 <strong>' + VLEVEL_META[state.vocabLevel].label + '</strong> 영어 단어 블록으로 자동 조립했어요! 상단에서 초등·중등·고등 버튼을 바꾸면 같은 문장의 어휘 수준이 즉시 달라져요.';
-          if (scored.length > 0) {
-            html += '<div class="match-chips">' + scored.slice(0, 3).map(m => '<button type="button" class="match-chip" data-pick-id="' + m.item.id + '">' + escapeHtml(m.item.ko) + '</button>').join('') + '</div>';
-          }
-          els.searchStatus.className = 'search-status show custom';
-          els.searchStatus.innerHTML = html;
-          bindMatchChips();
-          renderAll();
-          return;
-        }
-
+        // Universal Live Translation + 3-Level Upgrade (supports ANY Korean diary sentence & multi-sentence!)
+        els.btnSearch.disabled = true;
+        els.btnSearch.textContent = '변환 중...';
         els.searchStatus.className = 'search-status show custom';
-        els.searchStatus.innerHTML = '😊 <strong>축구, 농구, 자전거, 피자, 치킨, 학교, 공원, 도서관, 영어 공부, 친구, 강아지, 행복</strong> 같은 키워드를 넣어 입력해 보세요!';
+        els.searchStatus.innerHTML = '⏳ 입력하신 일상 일기 ' + parts.length + '문장을 <strong>초등·중등·고등</strong> 영어 단어 블록으로 변환하고 있어요...';
+
+        try {
+          const builtList = [];
+          for (let i = 0; i < Math.min(parts.length, 6); i++) {
+            const item = await translateKoreanUniversal(parts[i]);
+            if (item) builtList.push(item);
+          }
+
+          if (builtList.length > 0) {
+            state.customQueue = builtList;
+            state.customIdx = 0;
+            state.customSentence = builtList[0];
+            setupWordBank();
+            const isLive = builtList.some(x => x.isLiveTranslated);
+            let html = (isLive ? '🌍 ' : '✨ ') +
+              '입력한 <strong>' + builtList.length + '문장</strong>을 <strong>' + VLEVEL_META[state.vocabLevel].label + '</strong> 영어 단어 블록으로 완성했어요! ' +
+              (builtList.length > 1 ? '아래 <strong>[← 이전 / 다음 →]</strong> 버튼으로 문장을 차례대로 조립해 보세요.' : '상단에서 초등·중등·고등 버튼을 바꾸면 같은 문장의 어휘 수준이 즉시 달라져요.');
+            els.searchStatus.className = 'search-status show custom';
+            els.searchStatus.innerHTML = html;
+            renderAll();
+            showToast('자유 일기 ' + builtList.length + '문장 변환 완료! ✨');
+          } else {
+            els.searchStatus.innerHTML = '😊 문장을 조금 더 완전하게(예: 주어 + 한 일) 입력해 보세요!';
+          }
+        } finally {
+          els.btnSearch.disabled = false;
+          els.btnSearch.textContent = '단어 블록 만들기';
+        }
       }
 
       function bindMatchChips() {
@@ -1973,6 +2207,8 @@
       els.btnClearSearch.addEventListener('click', () => {
         els.searchInput.value = '';
         state.customSentence = null;
+        state.customQueue = [];
+        state.customIdx = 0;
         els.searchStatus.className = 'search-status';
         els.searchStatus.innerHTML = '';
         state.category = 'all';
@@ -1983,6 +2219,8 @@
       });
       els.btnRandom.addEventListener('click', () => {
         state.customSentence = null;
+        state.customQueue = [];
+        state.customIdx = 0;
         const pool = state.filteredList.length ? state.filteredList : SENTENCES;
         state.currentIndex = Math.floor(Math.random() * pool.length);
         setupWordBank();
@@ -1999,8 +2237,20 @@
         });
       });
 
-      els.btnPrev.addEventListener('click', () => { if (state.currentIndex > 0) { state.currentIndex--; setupWordBank(); renderPractice(); renderSentenceGrid(); } });
-      els.btnNext.addEventListener('click', () => { if (state.currentIndex < state.filteredList.length - 1) { state.currentIndex++; setupWordBank(); renderPractice(); renderSentenceGrid(); } });
+      els.btnPrev.addEventListener('click', () => {
+        if (state.customQueue.length > 0) {
+          if (state.customIdx > 0) { state.customIdx--; setupWordBank(); renderPractice(); }
+        } else if (state.currentIndex > 0) {
+          state.currentIndex--; setupWordBank(); renderPractice(); renderSentenceGrid();
+        }
+      });
+      els.btnNext.addEventListener('click', () => {
+        if (state.customQueue.length > 0) {
+          if (state.customIdx < state.customQueue.length - 1) { state.customIdx++; setupWordBank(); renderPractice(); }
+        } else if (state.currentIndex < state.filteredList.length - 1) {
+          state.currentIndex++; setupWordBank(); renderPractice(); renderSentenceGrid();
+        }
+      });
       els.btnSpeak.addEventListener('click', () => safeSpeak(getCurrentActive().en));
       els.btnCheck.addEventListener('click', handleCheckAnswer);
       els.btnHint.addEventListener('click', () => {
