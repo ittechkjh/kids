@@ -478,6 +478,12 @@
             <option value="12">12문항</option>
             <option value="16">16문항</option>
             <option value="20">20문항</option>
+            <option value="30">30문항</option>
+            <option value="40">40문항</option>
+            <option value="50">50문항</option>
+            <option value="60">60문항</option>
+            <option value="80">80문항</option>
+            <option value="100">100문항 (대용량)</option>
           </select>
         </label>
 
@@ -2223,7 +2229,7 @@
         if (q.has('g')) state.grade = Math.min(6, Math.max(1, Number(q.get('g')) || 4));
         if (q.has('s')) state.semester = ['all', '1', '2'].includes(q.get('s')) ? q.get('s') : 'all';
         if (q.has('l')) state.level = ['1', '2', '3', '4', '5', 'mix'].includes(q.get('l')) ? q.get('l') : 'mix';
-        if (q.has('n')) state.count = Math.min(20, Math.max(4, Number(q.get('n')) || 10));
+        if (q.has('n')) state.count = Math.min(100, Math.max(4, Number(q.get('n')) || 10));
         if (q.has('u')) state.unit = q.get('u');
         if (q.has('seed')) {
           const parsed = parseSeedHex(q.get('seed'));
