@@ -207,8 +207,8 @@
         </div>
       </div>
 
-      <!-- 9대 핵심 플랫폼 탭 네비게이션 (모바일 3x3 그리드, 데스크톱 9열) -->
-      <nav class="grid grid-cols-3 sm:grid-cols-5 lg:grid-cols-9 gap-1 sm:gap-1.5 mt-2 sm:mt-3 pt-2 sm:pt-2.5 border-t border-stone-100">
+      <!-- 10대 핵심 플랫폼 탭 네비게이션 (모바일 2열/5열, 데스크톱 10열) -->
+      <nav class="grid grid-cols-2 sm:grid-cols-5 lg:grid-cols-10 gap-1 sm:gap-1.5 mt-2 sm:mt-3 pt-2 sm:pt-2.5 border-t border-stone-100">
         <button data-view="board" onclick="app.switchMainView('board')" class="nav-view-btn flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 py-1.5 px-1 sm:px-2 sm:py-2 rounded-xl text-[11px] sm:text-xs font-extrabold transition bg-slate-900 text-white shadow-sm text-center">
           <i class="fa-solid fa-clipboard-list text-rose-400 text-xs"></i>
           <span class="sm:hidden">육아게시판</span>
@@ -218,6 +218,11 @@
           <i class="fa-solid fa-calculator text-blue-600 text-xs"></i>
           <span class="sm:hidden">일일 수학</span>
           <span class="hidden sm:inline">일일 수학</span>
+        </button>
+        <button data-view="english" onclick="app.switchMainView('english')" class="nav-view-btn flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 py-1.5 px-1 sm:px-2 sm:py-2 rounded-xl text-[11px] sm:text-xs font-bold transition text-slate-600 hover:bg-stone-100 text-center">
+          <i class="fa-solid fa-language text-sky-500 text-xs"></i>
+          <span class="sm:hidden">영어 일기</span>
+          <span class="hidden sm:inline">영어 일기</span>
         </button>
         <button data-view="festivals" onclick="app.switchMainView('festivals')" class="nav-view-btn flex flex-col sm:flex-row items-center justify-center gap-0.5 sm:gap-1.5 py-1.5 px-1 sm:px-2 sm:py-2 rounded-xl text-[11px] sm:text-xs font-bold transition text-slate-600 hover:bg-stone-100 text-center">
           <i class="fa-solid fa-person-running text-amber-500 text-xs"></i>
@@ -2516,6 +2521,44 @@
             ></iframe>
           </div>
         </section>
+
+        <!-- ==========================================
+             VIEW 10: 도담톡 영어 일기 조립소 (초등·중등·고등 단어 레벨별 영어 일기)
+             ========================================== -->
+        <section id="view-english" class="view-section hidden space-y-3">
+          <div class="bg-gradient-to-r from-sky-500 via-blue-600 to-purple-600 text-white rounded-2xl p-4 sm:p-5 shadow-md flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
+            <div class="space-y-1">
+              <div class="inline-flex items-center gap-1.5 text-[11px] font-extrabold bg-white/15 px-2.5 py-0.5 rounded-full">
+                <i class="fa-solid fa-language"></i>
+                <span>도담톡 영어 일기 · 초등 · 중등 · 고등 단어 레벨</span>
+              </div>
+              <h2 class="text-lg sm:text-xl font-black tracking-tight">영어 일기 단어 블록 조립소</h2>
+              <p class="text-xs sm:text-[13px] text-sky-100 leading-relaxed">
+                한국어 일기 문장을 입력하면 초등·중등·고등 수준별 영어 단어 블록이 나열되어 톡톡 눌러 문장을 완성하고, 원어민 발음 듣기·A4 인쇄까지 할 수 있어요.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-2 shrink-0">
+              <button type="button" onclick="app.printEnglishFrame()" class="px-3.5 py-2 rounded-xl bg-white text-slate-900 hover:bg-sky-50 text-xs font-extrabold shadow-xs transition flex items-center gap-1.5">
+                <i class="fa-solid fa-print text-sky-600"></i>
+                <span>A4 일기장 인쇄</span>
+              </button>
+              <a id="dodam-english-ext-link" href="/english" target="_blank" rel="noopener" class="px-3.5 py-2 rounded-xl bg-white/15 hover:bg-white/25 text-white border border-white/25 text-xs font-extrabold transition flex items-center gap-1.5">
+                <i class="fa-solid fa-up-right-from-square"></i>
+                <span>새창으로 크게 보기</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl border border-stone-200 shadow-xs overflow-hidden">
+            <iframe
+              id="dodam-english-frame"
+              title="도담톡 영어 일기 조립소"
+              class="w-full block border-0 bg-sky-50"
+              style="min-height: 1180px; height: 1450px;"
+              loading="lazy"
+            ></iframe>
+          </div>
+        </section>
   
         <!-- ==========================================
              VIEW: 통합 관리자 센터 (ADMIN v2.5)
@@ -3341,6 +3384,7 @@
         <a href="/guides/places" class="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 hover:border-rose-300 hover:text-rose-600 transition">🍽️ 예스키즈존 나들이·맛집</a>
         <a href="/guides/policies" class="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 hover:border-rose-300 hover:text-rose-600 transition">💵 2026 출산·양육 지원금</a>
         <a href="/guides/schools" class="px-2.5 py-1 rounded-lg bg-stone-50 border border-stone-200 hover:border-rose-300 hover:text-rose-600 transition">🏫 전국 학군·입시 분석</a>
+        <a href="/reports/custom-post-1798291609279" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 초등 수학의 본질, 연산·개념·논리·집요함으로…</a>
         <a href="/reports/custom-post-1798265111786" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 부모의 말 한마디가 결정하는 아이의 성격과 지…</a>
         <a href="/reports/custom-post-1798207876697" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 아빠의 거친 놀이가 아이의 지능과 사회성을 결…</a>
         <a href="/reports/custom-post-1798207607312" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 AI 시대, 내 아이를 살리는 진짜 양육의 길…</a>
@@ -3352,7 +3396,6 @@
         <a href="/reports/custom-post-1797896276292" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 예비 중1 겨울방학 수학 공부 전략, 진도보다…</a>
         <a href="/reports/custom-post-1797895816300" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 아이의 지능과 사회성을 결정짓는 부모의 말 한…</a>
         <a href="/reports/custom-post-1797826239763" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 아이의 기질을 알면 공부뇌 효율이 500% 상…</a>
-        <a href="/reports/custom-post-1797826054774" class="px-2.5 py-1 rounded-lg bg-emerald-50/70 border border-emerald-200 text-emerald-800 hover:bg-emerald-100 transition">📖 5~7세 발달 단계에 맞춘 누리과정 기반 책육…</a>
         <a href="/posts/daily-ai-post-2026-12-25-1" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 초등 2학년 자기주도 독서 습관 잡기 (학습만…</a>
         <a href="/posts/daily-ai-post-2026-11-14-9" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 형제·자매 싸움 중재할 때 부모가 절대 하지 …</a>
         <a href="/posts/daily-ai-post-2026-11-14-3" class="px-2.5 py-1 rounded-lg bg-amber-50/70 border border-amber-200 text-amber-900 hover:bg-amber-100 transition">💬 송도 센트럴파크 아이랑 보트 타고 산책하기 좋…</a>
@@ -4190,7 +4233,7 @@
   <!-- 카카오 공식 인증 SDK 및 설정 -->
   <script src="https://developers.kakao.com/sdk/js/kakao.min.js"></script>
   <script charset="utf-8" src="js/social_config.js?v=20261118_v25"></script>
-  <script charset="utf-8" src="js/app.js?v=20261216_v39"></script>
+  <script charset="utf-8" src="js/app.js?v=20261227_v40"></script>
   
   <!-- ==========================================
        MODAL 8: 교육부 입시 정보 상세 심층 모달

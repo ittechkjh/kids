@@ -991,6 +991,7 @@ def main():
     sitemap_urls = [
         (f"{BASE_URL}/", "daily", "1.0"),
         (f"{BASE_URL}/math", "daily", "0.9"),
+        (f"{BASE_URL}/english", "daily", "0.9"),
         (f"{BASE_URL}/guides", "daily", "0.9"),
         (f"{BASE_URL}/guides/community", "daily", "0.9"),
         (f"{BASE_URL}/guides/events", "daily", "0.9"),
@@ -1023,6 +1024,7 @@ def main():
     # 5. Update rss.xml
     rss_items = [
         (f"{BASE_URL}/math", "도담톡 일일 수학 — 초등 1~6학년 58단원·경시반 문제지 자동 생성기", "오늘의 일일 미션, 온라인 자동 채점, 연속 학습 스트릭, 틀린 문제 다시 풀기, A4 인쇄 및 QR 채점을 지원하는 초등 수학 문제지"),
+        (f"{BASE_URL}/english", "도담톡 영어 일기 조립소 — 초등·중등·고등 단어 레벨별 영어 문장 만들기", "한국어 일기 문장을 입력하면 초등·중등·고등 수준별 영어 단어 블록으로 문장을 조립하고 원어민 발음 듣기·A4 인쇄를 지원하는 무료 영어 일기 학습 앱"),
         (f"{BASE_URL}/guides/community", "도담톡 육아 커뮤니티·Q&A·실전 육아 꿀팁 모음", "부모님들이 직접 나누는 육아 고민, 소아과 추천, 학습 습관 및 나들이 후기 모음"),
         (f"{BASE_URL}/guides/events", "전국 가족 행사·어린이 축제 일정 총정리", "전국 17개 시·도 실시간 가족 축제·체험·대회 일정 아카이브"),
         (f"{BASE_URL}/guides/places", "전국 예스키즈존 맛집·아이와 가볼만한곳 나들이 명소", "실존 검증된 전국 예스키즈존 안심식당과 가족 나들이 명소 추천"),

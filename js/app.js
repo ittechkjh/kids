@@ -301,7 +301,7 @@ class DodamCommunityApp {
   getRouteFromHash(hash) {
     if (!hash) return '';
     const clean = String(hash).replace(/^#\/?/, '').replace(/\/.*$/, '').trim().toLowerCase();
-    const valid = ['board', 'festivals', 'contests', 'food', 'policy', 'school', 'apartments', 'admissions', 'math', 'write', 'admin'];
+    const valid = ['board', 'festivals', 'contests', 'food', 'policy', 'school', 'apartments', 'admissions', 'math', 'english', 'write', 'admin'];
     if (clean === 'feed') return 'board';
     if (clean === 'events') return 'festivals';
     return valid.includes(clean) ? clean : '';
@@ -2692,6 +2692,8 @@ class DodamCommunityApp {
       this.initAdmissionsView();
     } else if (viewId === 'math') {
       this.initMathView();
+    } else if (viewId === 'english') {
+      this.initEnglishView();
     } else if (viewId === 'write') {
       this.initWritePage();
     } else if (viewId === 'admin') {
@@ -2732,6 +2734,41 @@ class DodamCommunityApp {
     } catch (e) {}
     const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
     window.open(isLocal ? 'math.html' : '/math', '_blank', 'noopener');
+  }
+
+  initEnglishView() {
+    const frame = document.getElementById('dodam-english-frame');
+    const extLink = document.getElementById('dodam-english-ext-link');
+    const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    const targetUrl = isLocal ? 'english.html' : '/english';
+    if (extLink) extLink.setAttribute('href', targetUrl);
+    if (frame && !frame.getAttribute('src')) {
+      frame.setAttribute('src', targetUrl);
+    }
+    if (!this._englishHeightBound) {
+      this._englishHeightBound = true;
+      window.addEventListener('message', (ev) => {
+        if (ev.origin !== window.location.origin) return;
+        const data = ev.data;
+        if (data && data.type === 'dodam-english-height' && Number(data.height) > 400) {
+          const f = document.getElementById('dodam-english-frame');
+          if (f) f.style.height = Math.max(950, Math.ceil(Number(data.height)) + 40) + 'px';
+        }
+      });
+    }
+  }
+
+  printEnglishFrame() {
+    const frame = document.getElementById('dodam-english-frame');
+    try {
+      if (frame && frame.contentWindow) {
+        frame.contentWindow.focus();
+        frame.contentWindow.print();
+        return;
+      }
+    } catch (e) {}
+    const isLocal = location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+    window.open(isLocal ? 'english.html' : '/english', '_blank', 'noopener');
   }
 
   // ==========================================
