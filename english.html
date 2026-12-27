@@ -930,82 +930,266 @@
           ['내일', '열심', '노력'])
       ];
 
-      /* ---------------- 3-Level Rule-Based Korean -> English Builder ---------------- */
+      /* ---------------- 3-Level Compositional Korean -> English Engine (250+ Concepts!) ---------------- */
       const RULE_SUBJECTS = [
-        { k: ['우리는', '우리가', '우리 가족은', '저희는'], elem: 'We', mid: 'We', high: 'We', ko: '우리는', d: 'They' },
-        { k: ['엄마는', '엄마가', '어머니는'], elem: 'My mom', mid: 'My mom', high: 'My mother', ko: '엄마는', d: 'My dad' },
-        { k: ['아빠는', '아빠가', '아버지는'], elem: 'My dad', mid: 'My dad', high: 'My father', ko: '아빠는', d: 'My mom' },
-        { k: ['친구와', '친구랑'], elem: 'My friend and I', mid: 'My close friend and I', high: 'My companion and I', ko: '친구와 나는', d: 'My friend' },
-        { k: ['가족과', '가족이랑'], elem: 'My family and I', mid: 'My whole family and I', high: 'My entire family and I', ko: '가족과 나는', d: 'My family' },
-        { k: ['친구는', '친구가'], elem: 'My friend', mid: 'My close friend', high: 'My companion', ko: '친구는', d: 'My friends' },
+        { k: ['우리는', '우리가', '우리 가족은', '저희는', '우리 반은'], elem: 'We', mid: 'We', high: 'We', ko: '우리는', d: 'They' },
+        { k: ['엄마는', '엄마가', '어머니는', '어머니께서'], elem: 'My mom', mid: 'My mom', high: 'My mother', ko: '엄마는', d: 'My dad' },
+        { k: ['아빠는', '아빠가', '아버지는', '아버지께서'], elem: 'My dad', mid: 'My dad', high: 'My father', ko: '아빠는', d: 'My mom' },
+        { k: ['부모님은', '부모님께서'], elem: 'My parents', mid: 'My parents', high: 'My parents', ko: '부모님은', d: 'My family' },
+        { k: ['할머니는', '할머니가', '할머니께서'], elem: 'My grandma', mid: 'My grandmother', high: 'My grandmother', ko: '할머니는', d: 'My grandpa' },
+        { k: ['할아버지는', '할아버지가', '할아버지께서'], elem: 'My grandpa', mid: 'My grandfather', high: 'My grandfather', ko: '할아버지는', d: 'My grandma' },
+        { k: ['선생님은', '선생님이', '선생님께서'], elem: 'My teacher', mid: 'My teacher', high: 'My instructor', ko: '선생님은', d: 'My friend' },
+        { k: ['친구는', '친구가', '친구들은', '친구들이'], elem: 'My friend', mid: 'My close friend', high: 'My companion', ko: '친구는', d: 'My friends' },
         { k: ['동생은', '동생이'], elem: 'My little brother', mid: 'My younger sibling', high: 'My younger sibling', ko: '동생은', d: 'My sister' },
+        { k: ['형은', '형이', '오빠는', '오빠가'], elem: 'My brother', mid: 'My older brother', high: 'My elder brother', ko: '형/오빠는', d: 'My sister' },
+        { k: ['누나는', '누나가', '언니는', '언니가'], elem: 'My sister', mid: 'My older sister', high: 'My elder sister', ko: '누나/언니는', d: 'My brother' },
         { k: ['강아지는', '강아지가'], elem: 'My puppy', mid: 'My energetic puppy', high: 'My adorable puppy', ko: '강아지는', d: 'My cat' },
+        { k: ['고양이는', '고양이가'], elem: 'My cat', mid: 'My cute cat', high: 'My gentle cat', ko: '고양이는', d: 'My puppy' },
         { k: ['나는', '내가', '저는', '제가'], elem: 'I', mid: 'I', high: 'I', ko: '나는', d: 'We' }
       ];
 
-      const RULE_ACTIONS = [
-        { k: ['축구'], elem: 'played soccer', mid: 'enjoyed a soccer match', high: 'competed enthusiastically in a soccer match', d: 'play', ko: '축구를 했다' },
-        { k: ['농구'], elem: 'played basketball', mid: 'enjoyed a lively basketball game', high: 'participated actively in a basketball match', d: 'play', ko: '농구를 했다' },
-        { k: ['야구'], elem: 'played baseball', mid: 'played an exciting baseball game', high: 'competed eagerly in a baseball game', d: 'play', ko: '야구를 했다' },
-        { k: ['배드민턴'], elem: 'played badminton', mid: 'had a fun badminton match', high: 'engaged in an energetic badminton match', d: 'play', ko: '배드민턴을 쳤다' },
-        { k: ['피아노'], elem: 'played the piano', mid: 'practiced a new piece on the piano', high: 'refined my technique on the piano', d: 'play', ko: '피아노를 쳤다' },
-        { k: ['게임'], elem: 'played games', mid: 'enjoyed playing video games', high: 'unwound by playing strategic games', d: 'play', ko: '게임을 했다' },
-        { k: ['수영'], elem: 'went swimming', mid: 'practiced swimming laps', high: 'improved my stamina by swimming vigorously', d: 'go', ko: '수영을 했다' },
-        { k: ['자전거'], elem: 'rode a bike', mid: 'went cycling happily', high: 'cycled briskly along the path', d: 'ride', ko: '자전거를 탔다' },
-        { k: ['줄넘기'], elem: 'jumped rope', mid: 'practiced jumping rope steadily', high: 'built endurance by jumping rope', d: 'jump', ko: '줄넘기를 했다' },
-        { k: ['산책'], elem: 'took a walk', mid: 'went for a pleasant walk', high: 'strolled leisurely along the trail', d: 'take', ko: '산책을 했다' },
-        { k: ['피자'], elem: 'ate pizza', mid: 'enjoyed delicious pizza', high: 'savored freshly baked pizza', d: 'eat', ko: '피자를 먹었다' },
-        { k: ['치킨'], elem: 'ate chicken', mid: 'enjoyed crispy fried chicken', high: 'savored golden crispy chicken', d: 'eat', ko: '치킨을 먹었다' },
-        { k: ['떡볶이'], elem: 'ate tteokbokki', mid: 'enjoyed spicy tteokbokki', high: 'savored flavorful spicy tteokbokki', d: 'eat', ko: '떡볶이를 먹었다' },
-        { k: ['라면'], elem: 'ate ramen', mid: 'had a warm bowl of ramen', high: 'enjoyed a steaming bowl of savory ramen', d: 'eat', ko: '라면을 먹었다' },
-        { k: ['김밥'], elem: 'ate gimbap', mid: 'ate freshly rolled gimbap', high: 'savored nutritious homemade gimbap', d: 'eat', ko: '김밥을 먹었다' },
-        { k: ['아이스크림'], elem: 'ate ice cream', mid: 'enjoyed creamy ice cream', high: 'indulged in refreshing ice cream', d: 'eat', ko: '아이스크림을 먹었다' },
-        { k: ['사과'], elem: 'ate an apple', mid: 'ate a crisp red apple', high: 'enjoyed a fresh organic apple', d: 'eat', ko: '사과를 먹었다' },
-        { k: ['우유'], elem: 'drank milk', mid: 'drank a glass of fresh milk', high: 'consumed a chilled glass of nutritious milk', d: 'drink', ko: '우유를 마셨다' },
-        { k: ['영어', '공부'], elem: 'studied English hard', mid: 'focused deeply on studying English', high: 'dedicated sincere effort to mastering English', d: 'study', ko: '영어를 공부했다' },
-        { k: ['수학'], elem: 'studied math hard', mid: 'focused on solving math problems', high: 'tackled challenging mathematical concepts', d: 'study', ko: '수학을 공부했다' },
-        { k: ['숙제'], elem: 'did my homework', mid: 'completed all of my assignments', high: 'diligently accomplished my academic assignments', d: 'do', ko: '숙제를 했다' },
-        { k: ['책', '읽었', '독서'], elem: 'read a book', mid: 'read an interesting novel', high: 'immersed myself in an engrossing book', d: 'reading', ko: '책을 읽었다' },
-        { k: ['그림', '그렸'], elem: 'drew a picture', mid: 'sketched a lovely drawing', high: 'illustrated an expressive artwork', d: 'draw', ko: '그림을 그렸다' },
-        { k: ['영화', '봤', '보았'], elem: 'watched a movie', mid: 'watched an exciting film', high: 'was captivated by a gripping film', d: 'watch', ko: '영화를 보았다' },
-        { k: ['노래'], elem: 'sang a song', mid: 'sang my favorite song joyfully', high: 'performed a melodious song passionately', d: 'sing', ko: '노래를 불렀다' },
-        { k: ['청소', '정리'], elem: 'cleaned my room', mid: 'tidied up my room neatly', high: 'meticulously organized my living space', d: 'clean', ko: '청소했다' },
-        { k: ['일기'], elem: 'wrote my diary', mid: 'wrote in my English journal', high: 'composed a thoughtful journal entry', d: 'write', ko: '일기를 썼다' },
-        { k: ['놀았'], elem: 'played happily', mid: 'had a wonderful time playing', high: 'spent quality time socializing joyfully', d: 'play', ko: '신나게 놀았다' },
-        { k: ['먹었'], elem: 'ate delicious food', mid: 'enjoyed a tasty meal', high: 'savored a remarkably appetizing meal', d: 'eat', ko: '맛있는 음식을 먹었다' }
+      const RULE_WITH = [
+        { k: ['친구들과', '친구들이랑'], elem: 'with my friends', mid: 'with my close friends', high: 'alongside my companions', ko: '친구들과' },
+        { k: ['친구와', '친구랑'], elem: 'with my friend', mid: 'with my best friend', high: 'with my close companion', ko: '친구와' },
+        { k: ['가족과', '가족이랑', '가족들과'], elem: 'with my family', mid: 'with my whole family', high: 'with my entire family', ko: '가족과' },
+        { k: ['엄마와', '엄마랑', '어머니와'], elem: 'with my mom', mid: 'with my mom', high: 'with my mother', ko: '엄마와' },
+        { k: ['아빠와', '아빠랑', '아버지와'], elem: 'with my dad', mid: 'with my dad', high: 'with my father', ko: '아빠와' },
+        { k: ['부모님과', '부모님이랑'], elem: 'with my parents', mid: 'with my parents', high: 'accompanied by my parents', ko: '부모님과' },
+        { k: ['동생과', '동생이랑'], elem: 'with my little brother', mid: 'with my younger sibling', high: 'with my younger sibling', ko: '동생과' },
+        { k: ['형과', '형이랑', '오빠와', '오빠랑'], elem: 'with my brother', mid: 'with my older brother', high: 'with my elder brother', ko: '형/오빠와' },
+        { k: ['누나와', '누나랑', '언니와', '언니랑'], elem: 'with my sister', mid: 'with my older sister', high: 'with my elder sister', ko: '누나/언니와' },
+        { k: ['할머니와', '할머니랑'], elem: 'with my grandma', mid: 'with my grandmother', high: 'with my grandmother', ko: '할머니와' },
+        { k: ['강아지와', '강아지랑'], elem: 'with my puppy', mid: 'with my energetic puppy', high: 'accompanied by my puppy', ko: '강아지와' },
+        { k: ['고양이와', '고양이랑'], elem: 'with my cat', mid: 'with my cute cat', high: 'with my gentle cat', ko: '고양이와' },
+        { k: ['혼자', '혼자서'], elem: 'by myself', mid: 'on my own', high: 'independently on my own', ko: '혼자서' }
       ];
 
+      /* 115+ Everyday Objects (kind: food|drink|sport|game|instrument|study|media|item|event|health|nature) */
+      const RULE_OBJECTS = [
+        // Foods
+        { k: ['떡볶이'], elem: 'tteokbokki', mid: 'spicy tteokbokki', high: 'flavorful spicy tteokbokki', kind: 'food', ko: '떡볶이' },
+        { k: ['삼겹살'], elem: 'pork belly', mid: 'grilled pork belly', high: 'sizzling grilled pork belly', kind: 'food', ko: '삼겹살' },
+        { k: ['돈까스', '돈가스'], elem: 'pork cutlet', mid: 'crispy pork cutlet', high: 'golden crispy pork cutlet', kind: 'food', ko: '돈까스' },
+        { k: ['스파게티', '파스타'], elem: 'spaghetti', mid: 'creamy pasta', high: 'rich artisanal pasta', kind: 'food', ko: '파스타' },
+        { k: ['햄버거', '버거'], elem: 'a hamburger', mid: 'a juicy burger', high: 'a savory gourmet burger', kind: 'food', ko: '햄버거' },
+        { k: ['아이스크림'], elem: 'ice cream', mid: 'creamy ice cream', high: 'refreshing velvety ice cream', kind: 'food', ko: '아이스크림' },
+        { k: ['피자'], elem: 'pizza', mid: 'freshly baked pizza', high: 'artisanal cheese pizza', kind: 'food', ko: '피자' },
+        { k: ['치킨', '닭고기'], elem: 'chicken', mid: 'crispy fried chicken', high: 'golden seasoned chicken', kind: 'food', ko: '치킨' },
+        { k: ['라면'], elem: 'ramen', mid: 'a warm bowl of ramen', high: 'a steaming bowl of savory ramen', kind: 'food', ko: '라면' },
+        { k: ['김밥'], elem: 'gimbap', mid: 'freshly rolled gimbap', high: 'nutritious homemade gimbap', kind: 'food', ko: '김밥' },
+        { k: ['떡국'], elem: 'rice cake soup', mid: 'warm rice cake soup', high: 'traditional Korean rice cake soup', kind: 'food', ko: '떡국' },
+        { k: ['김치찌개', '된장찌개', '찌개'], elem: 'Korean stew', mid: 'warm Korean stew', high: 'hearty traditional stew', kind: 'food', ko: '찌개' },
+        { k: ['불고기'], elem: 'bulgogi', mid: 'tender bulgogi', high: 'savory marinated bulgogi', kind: 'food', ko: '불고기' },
+        { k: ['초밥', '스시'], elem: 'sushi', mid: 'fresh sushi', high: 'delicate assorted sushi', kind: 'food', ko: '초밥' },
+        { k: ['국수', '우동', '짜장면', '짬뽕'], elem: 'noodles', mid: 'a warm bowl of noodles', high: 'a savory bowl of noodles', kind: 'food', ko: '국수/면' },
+        { k: ['카레'], elem: 'curry', mid: 'warm curry and rice', high: 'aromatic spiced curry', kind: 'food', ko: '카레' },
+        { k: ['케이크'], elem: 'cake', mid: 'sweet birthday cake', high: 'a slice of rich cake', kind: 'food', ko: '케이크' },
+        { k: ['쿠키'], elem: 'cookies', mid: 'chocolate chip cookies', high: 'fragrant homemade cookies', kind: 'food', ko: '쿠키' },
+        { k: ['초콜릿', '초코'], elem: 'chocolate', mid: 'sweet chocolate', high: 'rich dark chocolate', kind: 'food', ko: '초콜릿' },
+        { k: ['사탕', '젤리'], elem: 'candy', mid: 'sweet candy', high: 'assorted sweet treats', kind: 'food', ko: '사탕/젤리' },
+        { k: ['과자', '간식'], elem: 'snacks', mid: 'tasty snacks', high: 'light afternoon refreshments', kind: 'food', ko: '과자/간식' },
+        { k: ['빵', '샌드위치', '토스트'], elem: 'bread', mid: 'freshly baked bread', high: 'warm bakery bread', kind: 'food', ko: '빵' },
+        { k: ['딸기'], elem: 'strawberries', mid: 'sweet fresh strawberries', high: 'juicy ripe strawberries', kind: 'food', ko: '딸기' },
+        { k: ['사과'], elem: 'an apple', mid: 'a crisp red apple', high: 'a fresh organic apple', kind: 'food', ko: '사과' },
+        { k: ['바나나'], elem: 'a banana', mid: 'a sweet banana', high: 'a ripe nutritious banana', kind: 'food', ko: '바나나' },
+        { k: ['수박'], elem: 'watermelon', mid: 'cool sweet watermelon', high: 'refreshing juicy watermelon', kind: 'food', ko: '수박' },
+        { k: ['포도', '귤', '오렌지', '과일'], elem: 'fruit', mid: 'fresh sweet fruit', high: 'seasonal ripe fruit', kind: 'food', ko: '과일' },
+        { k: ['급식'], elem: 'school lunch', mid: 'a tasty school lunch', high: 'a nutritious cafeteria meal', kind: 'food', ko: '급식' },
+        { k: ['아침밥', '점심밥', '저녁밥', '밥', '음식'], elem: 'a meal', mid: 'a delicious meal', high: 'a hearty homemade meal', kind: 'food', ko: '밥/음식' },
+        // Drinks
+        { k: ['우유'], elem: 'milk', mid: 'a glass of fresh milk', high: 'a chilled glass of nutritious milk', kind: 'drink', ko: '우유' },
+        { k: ['주스', '쥬스'], elem: 'juice', mid: 'fresh orange juice', high: 'refreshing freshly squeezed juice', kind: 'drink', ko: '주스' },
+        { k: ['코코아', '차', '음료수', '콜라'], elem: 'a drink', mid: 'a refreshing drink', high: 'a soothing beverage', kind: 'drink', ko: '음료' },
+        { k: ['물'], elem: 'water', mid: 'plenty of fresh water', high: 'enough cold water', kind: 'drink', ko: '물' },
+        // Sports & Play
+        { k: ['축구'], elem: 'soccer', mid: 'a soccer match', high: 'an intense soccer match', kind: 'sport', ko: '축구' },
+        { k: ['농구'], elem: 'basketball', mid: 'a lively basketball game', high: 'a competitive basketball match', kind: 'sport', ko: '농구' },
+        { k: ['야구'], elem: 'baseball', mid: 'an exciting baseball game', high: 'a spirited baseball match', kind: 'sport', ko: '야구' },
+        { k: ['배드민턴'], elem: 'badminton', mid: 'a fun badminton match', high: 'an energetic badminton rally', kind: 'sport', ko: '배드민턴' },
+        { k: ['탁구'], elem: 'table tennis', mid: 'a fast table tennis match', high: 'a competitive table tennis rally', kind: 'sport', ko: '탁구' },
+        { k: ['테니스'], elem: 'tennis', mid: 'a tennis match', high: 'an energizing tennis match', kind: 'sport', ko: '테니스' },
+        { k: ['피구'], elem: 'dodgeball', mid: 'an exciting dodgeball game', high: 'a thrilling game of dodgeball', kind: 'sport', ko: '피구' },
+        { k: ['태권도'], elem: 'Taekwondo', mid: 'Taekwondo kicks', high: 'disciplined Taekwondo training', kind: 'sport', ko: '태권도' },
+        { k: ['수영'], elem: 'swimming', mid: 'swimming laps', high: 'vigorous swimming practice', kind: 'sport', ko: '수영' },
+        { k: ['줄넘기'], elem: 'jump rope', mid: 'jumping rope steadily', high: 'endurance jump rope training', kind: 'sport', ko: '줄넘기' },
+        { k: ['자전거'], elem: 'a bike', mid: 'my bicycle', high: 'my bicycle briskly', kind: 'ride', ko: '자전거' },
+        { k: ['킥보드', '인라인', '스케이트', '롤러스케이트'], elem: 'my scooter', mid: 'inline skates', high: 'roller skates smoothly', kind: 'ride', ko: '킥보드/스케이트' },
+        { k: ['롤러코스터', '놀이기구', '그네', '미끄럼틀'], elem: 'a fun ride', mid: 'a thrilling roller coaster', high: 'an exhilarating amusement ride', kind: 'ride', ko: '놀이기구/그네' },
+        { k: ['보드게임'], elem: 'a board game', mid: 'a fun board game', high: 'a strategic board game', kind: 'game', ko: '보드게임' },
+        { k: ['숨바꼭질', '술래잡기'], elem: 'hide and seek', mid: 'a fun game of hide and seek', high: 'a lively game of hide and seek', kind: 'game', ko: '숨바꼭질' },
+        { k: ['레고', '블록'], elem: 'Lego', mid: 'a creative Lego set', high: 'an intricate Lego model', kind: 'game', ko: '레고' },
+        { k: ['퍼즐'], elem: 'a puzzle', mid: 'a challenging puzzle', high: 'a complex jigsaw puzzle', kind: 'game', ko: '퍼즐' },
+        { k: ['로블록스', '마인크래프트', '컴퓨터 게임', '게임'], elem: 'a game', mid: 'a fun video game', high: 'an engaging strategic game', kind: 'game', ko: '게임' },
+        // Instruments
+        { k: ['피아노'], elem: 'the piano', mid: 'a new piece on the piano', high: 'a classical piece on the piano', kind: 'instrument', ko: '피아노' },
+        { k: ['바이올린'], elem: 'the violin', mid: 'a lovely melody on the violin', high: 'an expressive violin piece', kind: 'instrument', ko: '바이올린' },
+        { k: ['기타'], elem: 'the guitar', mid: 'a song on the guitar', high: 'an acoustic melody on the guitar', kind: 'instrument', ko: '기타' },
+        { k: ['리코더', '플루트', '드럼'], elem: 'an instrument', mid: 'a musical instrument', high: 'a melodic piece on my instrument', kind: 'instrument', ko: '악기' },
+        // Study & Hobbies
+        { k: ['영어'], elem: 'English', mid: 'English vocabulary', high: 'advanced English expressions', kind: 'study', ko: '영어' },
+        { k: ['수학'], elem: 'math', mid: 'challenging math problems', high: 'complex mathematical concepts', kind: 'study', ko: '수학' },
+        { k: ['과학', '실험'], elem: 'science', mid: 'a science experiment', high: 'a fascinating scientific concept', kind: 'study', ko: '과학' },
+        { k: ['국어', '사회', '역사', '한국사'], elem: 'history', mid: 'school subjects', high: 'academic subjects thoroughly', kind: 'study', ko: '공부 과목' },
+        { k: ['숙제'], elem: 'my homework', mid: 'all of my assignments', high: 'my academic assignments', kind: 'study', ko: '숙제' },
+        { k: ['시험'], elem: 'a test', mid: 'an important exam', high: 'a challenging examination', kind: 'study', ko: '시험' },
+        { k: ['발표'], elem: 'a presentation', mid: 'a class presentation', high: 'a confident oral presentation', kind: 'study', ko: '발표' },
+        { k: ['만화책'], elem: 'a comic book', mid: 'a funny comic book', high: 'an entertaining graphic novel', kind: 'media', ko: '만화책' },
+        { k: ['동화책', '소설', '책', '독서'], elem: 'a book', mid: 'an interesting novel', high: 'an engrossing book', kind: 'media', ko: '책' },
+        { k: ['유튜브', '영상', '동영상'], elem: 'a video', mid: 'an interesting video', high: 'an informative online video', kind: 'media', ko: '유튜브/영상' },
+        { k: ['영화', '애니메이션', '만화', '드라마'], elem: 'a movie', mid: 'an exciting film', high: 'a captivating film', kind: 'media', ko: '영화/영상' },
+        { k: ['그림', '미술'], elem: 'a picture', mid: 'a lovely drawing', high: 'an expressive artwork', kind: 'art', ko: '그림' },
+        { k: ['종이접기'], elem: 'origami', mid: 'paper crafts', high: 'intricate origami figures', kind: 'art', ko: '종이접기' },
+        { k: ['노래', '음악'], elem: 'a song', mid: 'my favorite song', high: 'a melodious piece of music', kind: 'art', ko: '노래/음악' },
+        { k: ['춤'], elem: 'a dance', mid: 'an energetic dance', high: 'a lively dance routine', kind: 'art', ko: '춤' },
+        { k: ['코딩'], elem: 'coding', mid: 'a simple coding project', high: 'a creative programming project', kind: 'study', ko: '코딩' },
+        { k: ['사진'], elem: 'pictures', mid: 'memorable photos', high: 'vivid photographs', kind: 'item', ko: '사진' },
+        { k: ['일기'], elem: 'my diary', mid: 'my English journal', high: 'a thoughtful journal entry', kind: 'item', ko: '일기' },
+        { k: ['편지', '카드'], elem: 'a letter', mid: 'a heartfelt letter', high: 'a sincere handwritten letter', kind: 'item', ko: '편지' },
+        // Daily items & events
+        { k: ['생일 선물', '선물'], elem: 'a gift', mid: 'a wonderful gift', high: 'a thoughtful present', kind: 'item', ko: '선물' },
+        { k: ['생일 파티', '생일', '파티'], elem: 'a birthday party', mid: 'a joyful birthday celebration', high: 'a memorable birthday gathering', kind: 'event', ko: '생일/파티' },
+        { k: ['용돈'], elem: 'pocket money', mid: 'my allowance', high: 'my weekly allowance', kind: 'item', ko: '용돈' },
+        { k: ['장난감', '인형'], elem: 'a toy', mid: 'a new toy', high: 'a charming new collectible', kind: 'item', ko: '장난감/인형' },
+        { k: ['옷', '신발', '운동화', '가방', '모자'], elem: 'new clothes', mid: 'stylish new shoes', high: 'a fashionable new item', kind: 'item', ko: '옷/신발/가방' },
+        { k: ['연필', '지우개', '공책', '필통'], elem: 'a pencil', mid: 'new stationery', high: 'useful school supplies', kind: 'item', ko: '학용품' },
+        { k: ['우산'], elem: 'an umbrella', mid: 'my umbrella', high: 'a sturdy umbrella', kind: 'item', ko: '우산' },
+        { k: ['양치', '이빨', '이를'], elem: 'my teeth', mid: 'my teeth carefully', high: 'my teeth thoroughly', kind: 'daily', ko: '양치' },
+        { k: ['샤워', '목욕'], elem: 'a warm shower', mid: 'a refreshing warm shower', high: 'a soothing warm shower', kind: 'daily', ko: '샤워' },
+        { k: ['청소', '정리', '설거지'], elem: 'my room', mid: 'my room neatly', high: 'my living space meticulously', kind: 'daily', ko: '청소/정리' },
+        { k: ['산책'], elem: 'a walk', mid: 'a pleasant walk', high: 'a leisurely stroll', kind: 'event', ko: '산책' },
+        { k: ['여행', '캠핑', '소풍', '체험학습'], elem: 'a fun trip', mid: 'an exciting outing', high: 'a rejuvenating excursion', kind: 'event', ko: '여행/소풍' },
+        { k: ['운동회', '학예회', '축제'], elem: 'the school festival', mid: 'the exciting school event', high: 'the vibrant annual festival', kind: 'event', ko: '운동회/축제' },
+        { k: ['감기'], elem: 'a cold', mid: 'a mild cold', high: 'a seasonal cold', kind: 'health', ko: '감기' },
+        { k: ['주사', '약'], elem: 'some medicine', mid: 'my prescribed medicine', high: 'medical treatment', kind: 'health', ko: '약/주사' },
+        { k: ['눈사람'], elem: 'a snowman', mid: 'a cute snowman', high: 'a charming winter snowman', kind: 'nature', ko: '눈사람' },
+        { k: ['모래성'], elem: 'a sandcastle', mid: 'a big sandcastle', high: 'an elaborate sandcastle', kind: 'nature', ko: '모래성' },
+        { k: ['꽃', '무지개', '별', '달'], elem: 'beautiful stars', mid: 'a lovely sight in nature', high: 'breathtaking natural scenery', kind: 'nature', ko: '자연/별/꽃' },
+        { k: ['꿈'], elem: 'a sweet dream', mid: 'a vivid dream', high: 'a remarkably vivid dream', kind: 'event', ko: '꿈' }
+      ];
+
+      /* 40+ Verbs (3 levels) */
+      const RULE_VERBS = [
+        { k: ['먹었', '먹고', '먹어'], elem: 'ate', mid: 'enjoyed', high: 'savored', d: 'eat', ko: '먹었다' },
+        { k: ['마셨', '마시'], elem: 'drank', mid: 'had', high: 'consumed', d: 'drink', ko: '마셨다' },
+        { k: ['다녀왔', '갔', '가서', '갔다'], elem: 'went to', mid: 'visited', high: 'headed to', d: 'go', ko: '갔다', isGo: true },
+        { k: ['읽었', '읽고'], elem: 'read', mid: 'spent time reading', high: 'immersed myself in', d: 'reading', ko: '읽었다' },
+        { k: ['봤', '보았', '시청'], elem: 'watched', mid: 'enjoyed watching', high: 'observed', d: 'watch', ko: '보았다' },
+        { k: ['그렸', '그리고'], elem: 'drew', mid: 'sketched', high: 'illustrated', d: 'draw', ko: '그렸다' },
+        { k: ['만들었', '만들고', '지었'], elem: 'made', mid: 'created', high: 'crafted', d: 'make', ko: '만들었다' },
+        { k: ['구웠', '요리'], elem: 'baked', mid: 'prepared', high: 'cooked', d: 'bake', ko: '요리했다' },
+        { k: ['샀', '구입', '쇼핑'], elem: 'bought', mid: 'picked up', high: 'purchased', d: 'buy', ko: '샀다' },
+        { k: ['받았', '받고'], elem: 'got', mid: 'received', high: 'was given', d: 'get', ko: '받았다' },
+        { k: ['주었', '줬', '선물했'], elem: 'gave', mid: 'offered', high: 'presented', d: 'give', ko: '주었다' },
+        { k: ['배웠', '배우'], elem: 'learned', mid: 'practiced', high: 'acquired', d: 'learn', ko: '배웠다' },
+        { k: ['연습'], elem: 'practiced', mid: 'trained hard on', high: 'refined', d: 'practice', ko: '연습했다' },
+        { k: ['공부'], elem: 'studied', mid: 'focused on studying', high: 'dedicated effort to', d: 'study', ko: '공부했다' },
+        { k: ['탔', '타고'], elem: 'rode', mid: 'enjoyed riding', high: 'rode smoothly on', d: 'ride', ko: '탔다' },
+        { k: ['쳤', '치고'], elem: 'played', mid: 'enjoyed playing', high: 'performed', d: 'play', ko: '쳤다' },
+        { k: ['불렀', '부르'], elem: 'sang', mid: 'performed', high: 'sang passionately', d: 'sing', ko: '불렀다' },
+        { k: ['췄', '추었'], elem: 'danced', mid: 'performed', high: 'danced energetically to', d: 'dance', ko: '췄다' },
+        { k: ['찍었', '찍고'], elem: 'took', mid: 'captured', high: 'photographed', d: 'take', ko: '찍었다' },
+        { k: ['썼', '적었'], elem: 'wrote', mid: 'recorded', high: 'composed', d: 'write', ko: '썼다' },
+        { k: ['도왔', '도와'], elem: 'helped', mid: 'gladly assisted', high: 'willingly supported', d: 'help', ko: '도왔다' },
+        { k: ['청소', '정리', '치웠'], elem: 'cleaned', mid: 'tidied up', high: 'organized', d: 'clean', ko: '정리했다' },
+        { k: ['닦았', '닦고'], elem: 'brushed', mid: 'carefully brushed', high: 'thoroughly brushed', d: 'brush', ko: '닦았다' },
+        { k: ['빌렸', '빌려'], elem: 'borrowed', mid: 'checked out', high: 'borrowed', d: 'borrow', ko: '빌렸다' },
+        { k: ['찾았', '발견'], elem: 'found', mid: 'discovered', high: 'located', d: 'find', ko: '찾았다' },
+        { k: ['잃어버렸', '분실'], elem: 'lost', mid: 'misplaced', high: 'accidentally lost', d: 'lose', ko: '잃어버렸다' },
+        { k: ['이겼', '우승'], elem: 'won', mid: 'achieved victory in', high: 'triumphed in', d: 'win', ko: '이겼다' },
+        { k: ['졌', '패했'], elem: 'lost', mid: 'was defeated in', high: 'suffered a setback in', d: 'lose', ko: '졌다' },
+        { k: ['걸렸', '걸려'], elem: 'caught', mid: 'came down with', high: 'contracted', d: 'catch', ko: '걸렸다' },
+        { k: ['만났', '만나'], elem: 'met', mid: 'caught up with', high: 'encountered', d: 'meet', ko: '만났다' },
+        { k: ['이야기', '얘기', '대화', '말했'], elem: 'talked happily', mid: 'chatted warmly', high: 'had a meaningful conversation', d: 'talk', ko: '이야기했다', intransitive: true },
+        { k: ['싸웠', '다투'], elem: 'argued', mid: 'had a disagreement', high: 'had a brief conflict', d: 'argue', ko: '다투었다', intransitive: true },
+        { k: ['사과'], elem: 'said sorry', mid: 'apologized sincerely', high: 'offered a sincere apology', d: 'apologize', ko: '사과했다', intransitive: true },
+        { k: ['웃었', '웃고'], elem: 'laughed a lot', mid: 'laughed cheerfully', high: 'burst into joyful laughter', d: 'laugh', ko: '웃었다', intransitive: true },
+        { k: ['울었', '울고'], elem: 'cried', mid: 'shed tears', high: 'wept quietly', d: 'cry', ko: '울었다', intransitive: true },
+        { k: ['뛰었', '달렸'], elem: 'ran fast', mid: 'sprinted energetically', high: 'dashed vigorously', d: 'run', ko: '뛰었다', intransitive: true },
+        { k: ['걸었', '걷고'], elem: 'walked', mid: 'strolled pleasantly', high: 'wandered leisurely', d: 'walk', ko: '걸었다', intransitive: true },
+        { k: ['잤', '잠을', '잠들'], elem: 'slept well', mid: 'got plenty of rest', high: 'rested deeply', d: 'sleep', ko: '잤다', intransitive: true },
+        { k: ['일어났', '기상'], elem: 'woke up early', mid: 'got up refreshed', high: 'awakened early', d: 'wake', ko: '일어났다', intransitive: true },
+        { k: ['놀았', '놀고'], elem: 'played happily', mid: 'had a wonderful time playing', high: 'spent quality time socializing', d: 'play', ko: '놀았다', intransitive: true },
+        { k: ['쉬었', '휴식'], elem: 'took a rest', mid: 'relaxed comfortably', high: 'recharged my energy', d: 'rest', ko: '쉬었다', intransitive: true }
+      ];
+
+      /* 30+ Places (matches both ~에서 and ~에) */
       const RULE_PLACES = [
-        { k: ['학교에서'], elem: 'at school', mid: 'at school', high: 'on the school campus', ko: '학교에서' },
-        { k: ['교실에서'], elem: 'in the classroom', mid: 'in our classroom', high: 'inside the classroom', ko: '교실에서' },
-        { k: ['집에서'], elem: 'at home', mid: 'at home', high: 'in the comfort of home', ko: '집에서' },
-        { k: ['공원에서'], elem: 'at the park', mid: 'at the neighborhood park', high: 'at the scenic local park', ko: '공원에서' },
-        { k: ['운동장에서'], elem: 'on the playground', mid: 'across the schoolyard', high: 'on the expansive athletic field', ko: '운동장에서' },
-        { k: ['도서관에서'], elem: 'at the library', mid: 'at the quiet library', high: 'in the tranquil public library', ko: '도서관에서' },
-        { k: ['식당에서'], elem: 'at a restaurant', mid: 'at a cozy restaurant', high: 'at a renowned restaurant', ko: '식당에서' },
-        { k: ['바다에서'], elem: 'at the beach', mid: 'along the sunny beach', high: 'along the picturesque coastline', ko: '바다에서' },
-        { k: ['수영장에서'], elem: 'at the pool', mid: 'at the local pool', high: 'at the aquatic center', ko: '수영장에서' },
-        { k: ['영화관에서'], elem: 'at the theater', mid: 'at the cinema', high: 'at the local cinema', ko: '영화관에서' }
+        { k: ['영어 학원'], at: ['at English academy', 'at my English academy', 'at the language institute'], to: ['English academy', 'my English academy', 'the language institute'], ko: '영어 학원' },
+        { k: ['수학 학원'], at: ['at math academy', 'at my math academy', 'at the math institute'], to: ['math academy', 'my math academy', 'the math institute'], ko: '수학 학원' },
+        { k: ['미술 학원'], at: ['at art academy', 'at my art studio', 'at the fine arts studio'], to: ['art academy', 'my art studio', 'the fine arts studio'], ko: '미술 학원' },
+        { k: ['피아노 학원'], at: ['at piano academy', 'at my music academy', 'at the music conservatory'], to: ['piano academy', 'my music academy', 'the music conservatory'], ko: '피아노 학원' },
+        { k: ['태권도 학원', '태권도장'], at: ['at Taekwondo gym', 'at the Taekwondo studio', 'at the martial arts academy'], to: ['Taekwondo gym', 'the Taekwondo studio', 'the martial arts academy'], ko: '태권도 학원' },
+        { k: ['학원'], at: ['at the academy', 'at my after-school academy', 'at the private institute'], to: ['the academy', 'my after-school academy', 'the private institute'], ko: '학원' },
+        { k: ['할머니 댁', '할머니 집'], at: ['at my grandma\'s house', 'at my grandmother\'s home', 'at my grandparents\' residence'], to: ['my grandma\'s house', 'my grandmother\'s home', 'my grandparents\' residence'], ko: '할머니 댁' },
+        { k: ['친구 집'], at: ['at my friend\'s house', 'at my close friend\'s home', 'at my companion\'s residence'], to: ['my friend\'s house', 'my close friend\'s home', 'my companion\'s residence'], ko: '친구 집' },
+        { k: ['놀이공원', '에버랜드', '롯데월드'], at: ['at the amusement park', 'at the lively theme park', 'at the bustling amusement park'], to: ['the amusement park', 'the lively theme park', 'the bustling amusement park'], ko: '놀이공원' },
+        { k: ['영화관', '극장'], at: ['at the theater', 'at the cinema', 'at the local multiplex'], to: ['the theater', 'the cinema', 'the local multiplex'], ko: '영화관' },
+        { k: ['도서관'], at: ['at the library', 'at the quiet library', 'in the tranquil public library'], to: ['the library', 'the quiet library', 'the tranquil public library'], ko: '도서관' },
+        { k: ['박물관'], at: ['at the museum', 'at the history museum', 'at the national museum'], to: ['the museum', 'the history museum', 'the national museum'], ko: '박물관' },
+        { k: ['미술관', '전시회'], at: ['at the art gallery', 'at the modern art museum', 'at the art exhibition'], to: ['the art gallery', 'the modern art museum', 'the art exhibition'], ko: '미술관' },
+        { k: ['동물원'], at: ['at the zoo', 'at the wildlife zoo', 'at the zoological park'], to: ['the zoo', 'the wildlife zoo', 'the zoological park'], ko: '동물원' },
+        { k: ['수영장'], at: ['at the pool', 'at the local swimming pool', 'at the aquatic center'], to: ['the pool', 'the local swimming pool', 'the aquatic center'], ko: '수영장' },
+        { k: ['운동장'], at: ['on the playground', 'across the schoolyard', 'on the expansive athletic field'], to: ['the playground', 'the schoolyard', 'the athletic field'], ko: '운동장' },
+        { k: ['놀이터'], at: ['at the playground', 'at the neighborhood playground', 'at the local playground'], to: ['the playground', 'the neighborhood playground', 'the local playground'], ko: '놀이터' },
+        { k: ['교실'], at: ['in the classroom', 'in our classroom', 'inside the classroom'], to: ['the classroom', 'our classroom', 'the classroom'], ko: '교실' },
+        { k: ['학교'], at: ['at school', 'at school', 'on the school campus'], to: ['school', 'school', 'the school campus'], ko: '학교' },
+        { k: ['치과'], at: ['at the dentist', 'at the dental clinic', 'at the dental clinic'], to: ['the dentist', 'the dental clinic', 'the dental clinic'], ko: '치과' },
+        { k: ['병원', '소아과'], at: ['at the hospital', 'at the medical clinic', 'at the hospital'], to: ['the hospital', 'the medical clinic', 'the hospital'], ko: '병원' },
+        { k: ['서점'], at: ['at the bookstore', 'at the neighborhood bookstore', 'at an independent bookstore'], to: ['the bookstore', 'the neighborhood bookstore', 'an independent bookstore'], ko: '서점' },
+        { k: ['식당', '레스토랑'], at: ['at a restaurant', 'at a cozy restaurant', 'at a renowned restaurant'], to: ['a restaurant', 'a cozy restaurant', 'a renowned restaurant'], ko: '식당' },
+        { k: ['카페'], at: ['at a cafe', 'at a cozy cafe', 'at a charming cafe'], to: ['a cafe', 'a cozy cafe', 'a charming cafe'], ko: '카페' },
+        { k: ['백화점', '쇼핑몰'], at: ['at the mall', 'at the department store', 'at the shopping complex'], to: ['the mall', 'the department store', 'the shopping complex'], ko: '백화점/쇼핑몰' },
+        { k: ['마트', '슈퍼', '편의점', '시장'], at: ['at the market', 'at the grocery store', 'at the local market'], to: ['the market', 'the grocery store', 'the local market'], ko: '마트/시장' },
+        { k: ['공원'], at: ['at the park', 'at the neighborhood park', 'at the scenic local park'], to: ['the park', 'the neighborhood park', 'the scenic local park'], ko: '공원' },
+        { k: ['바다', '해변', '해수욕장'], at: ['at the beach', 'along the sunny beach', 'along the picturesque coastline'], to: ['the beach', 'the sunny beach', 'the picturesque coastline'], ko: '바다' },
+        { k: ['캠핑장'], at: ['at the campsite', 'at the forest campsite', 'at the scenic campground'], to: ['the campsite', 'the forest campsite', 'the scenic campground'], ko: '캠핑장' },
+        { k: ['산에', '산에서', '등산'], at: ['on the mountain', 'along the mountain trail', 'on the scenic mountain'], to: ['the mountain', 'the mountain trail', 'the scenic mountain'], ko: '산' },
+        { k: ['방에서', '내 방'], at: ['in my room', 'in my cozy room', 'inside my bedroom'], to: ['my room', 'my cozy room', 'my bedroom'], ko: '방' },
+        { k: ['집에서', '집에'], at: ['at home', 'at home', 'in the comfort of home'], to: ['home', 'home', 'home'], ko: '집' }
       ];
 
       const RULE_TIMES = [
         { k: ['어제'], elem: 'yesterday', mid: 'yesterday', high: 'yesterday', ko: '어제' },
         { k: ['오늘 밤', '오늘밤'], elem: 'tonight', mid: 'this evening', high: 'later this evening', ko: '오늘 밤' },
-        { k: ['오늘'], elem: 'today', mid: 'today', high: 'today', ko: '오늘' },
-        { k: ['아침에'], elem: 'in the morning', mid: 'early in the morning', high: 'during the crisp morning hours', ko: '아침에' },
-        { k: ['오후에'], elem: 'in the afternoon', mid: 'during the afternoon', high: 'throughout the afternoon', ko: '오후에' },
-        { k: ['저녁에'], elem: 'in the evening', mid: 'for dinner', high: 'during the evening', ko: '저녁에' },
-        { k: ['방과 후에', '방과후에'], elem: 'after school', mid: 'right after school', high: 'immediately after dismissal', ko: '방과 후에' },
-        { k: ['주말에'], elem: 'on the weekend', mid: 'over the weekend', high: 'throughout the weekend', ko: '주말에' }
+        { k: ['방과 후', '방과후'], elem: 'after school', mid: 'right after school', high: 'immediately after dismissal', ko: '방과 후' },
+        { k: ['쉬는 시간'], elem: 'during break', mid: 'during the school break', high: 'between classes', ko: '쉬는 시간' },
+        { k: ['아침에', '아침'], elem: 'in the morning', mid: 'early in the morning', high: 'during the crisp morning hours', ko: '아침에' },
+        { k: ['점심에', '점심'], elem: 'at lunch', mid: 'during lunchtime', high: 'over the midday break', ko: '점심에' },
+        { k: ['오후에', '오후'], elem: 'in the afternoon', mid: 'during the afternoon', high: 'throughout the afternoon', ko: '오후에' },
+        { k: ['저녁에', '저녁'], elem: 'in the evening', mid: 'in the evening', high: 'during the evening', ko: '저녁에' },
+        { k: ['밤에'], elem: 'at night', mid: 'late at night', high: 'late into the evening', ko: '밤에' },
+        { k: ['주말에', '주말'], elem: 'on the weekend', mid: 'over the weekend', high: 'throughout the weekend', ko: '주말에' },
+        { k: ['토요일'], elem: 'on Saturday', mid: 'on Saturday', high: 'this past Saturday', ko: '토요일에' },
+        { k: ['일요일'], elem: 'on Sunday', mid: 'on Sunday', high: 'this past Sunday', ko: '일요일에' },
+        { k: ['방학'], elem: 'during vacation', mid: 'during the school break', high: 'over the seasonal recess', ko: '방학에' },
+        { k: ['오늘'], elem: 'today', mid: 'today', high: 'today', ko: '오늘' }
+      ];
+
+      const RULE_CAUSES = [
+        { k: ['비가 와서', '비가와서'], elem: 'because it rained', mid: 'because it was raining outside', high: 'due to the heavy rainfall', ko: '비가 와서' },
+        { k: ['눈이 와서', '눈이와서'], elem: 'because it snowed', mid: 'because snow fell softly', high: 'amid the gentle snowfall', ko: '눈이 와서' },
+        { k: ['날씨가 좋아서', '날씨가 맑아서'], elem: 'because the weather was nice', mid: 'since the weather was clear', high: 'thanks to the radiant weather', ko: '날씨가 좋아서' },
+        { k: ['추워서'], elem: 'because it was cold', mid: 'because the air was chilly', high: 'due to the brisk cold weather', ko: '추워서' },
+        { k: ['더워서'], elem: 'because it was hot', mid: 'because the weather was sweltering', high: 'amid the scorching heat', ko: '더워서' },
+        { k: ['감기에 걸려서', '아파서'], elem: 'because I had a cold', mid: 'because I caught a cold', high: 'since I came down with a cold', ko: '감기에 걸려서' }
       ];
 
       const RULE_FEELINGS = [
-        { k: ['행복', '기뻤', '기뻐'], elem: 'and felt happy', mid: 'and felt truly joyful', high: 'and experienced genuine fulfillment', ko: '행복했다' },
-        { k: ['재미', '신났', '즐거'], elem: 'and it was fun', mid: 'and had a blast', high: 'and found it extraordinarily rewarding', ko: '재미있었다' },
+        { k: ['행복', '기뻤', '기뻐', '기분이 좋'], elem: 'and felt happy', mid: 'and felt truly joyful', high: 'and experienced genuine fulfillment', ko: '행복했다' },
+        { k: ['재미', '신났', '즐거', '재밌'], elem: 'and it was fun', mid: 'and had a wonderful time', high: 'and found it extraordinarily rewarding', ko: '재미있었다' },
+        { k: ['뿌듯', '자랑'], elem: 'and felt proud', mid: 'and felt deeply proud', high: 'and felt a deep sense of accomplishment', ko: '뿌듯했다' },
+        { k: ['감사', '고마'], elem: 'and felt thankful', mid: 'and felt truly grateful', high: 'and felt profound gratitude', ko: '감사했다' },
         { k: ['맛있'], elem: 'and it was yummy', mid: 'and it was truly delicious', high: 'and found it remarkably appetizing', ko: '맛있었다' },
-        { k: ['피곤'], elem: 'and felt tired', mid: 'and felt somewhat exhausted', high: 'and felt mildly fatigued', ko: '피곤했다' },
-        { k: ['슬펐', '속상'], elem: 'and felt sad', mid: 'and felt a bit upset', high: 'and felt deeply disheartened', ko: '슬펐다' },
-        { k: ['좋았'], elem: 'and it was great', mid: 'and felt really satisfied', high: 'and felt thoroughly refreshed', ko: '좋았다' }
+        { k: ['멋졌', '최고', '좋았'], elem: 'and it was great', mid: 'and felt really satisfied', high: 'and felt thoroughly refreshed', ko: '좋았다' },
+        { k: ['피곤', '졸렸', '지쳤'], elem: 'and felt tired', mid: 'and felt somewhat exhausted', high: 'and felt mildly fatigued', ko: '피곤했다' },
+        { k: ['힘들었', '어려웠'], elem: 'and it was hard', mid: 'and it was quite challenging', high: 'and found it rather demanding', ko: '힘들었다' },
+        { k: ['슬펐', '속상', '우울'], elem: 'and felt sad', mid: 'and felt a bit upset', high: 'and felt deeply disheartened', ko: '슬펐다' },
+        { k: ['화났', '짜증'], elem: 'and felt angry', mid: 'and felt frustrated', high: 'and felt noticeably irritated', ko: '화났다' },
+        { k: ['무서웠', '떨렸', '긴장'], elem: 'and felt nervous', mid: 'and felt a little anxious', high: 'and felt slightly apprehensive', ko: '긴장되었다' },
+        { k: ['깜짝', '놀랐', '신기'], elem: 'and was surprised', mid: 'and was truly amazed', high: 'and was genuinely astonished', ko: '놀랐다' },
+        { k: ['심심', '지루'], elem: 'and felt bored', mid: 'and felt a little bored', high: 'and felt somewhat restless', ko: '심심했다' },
+        { k: ['아쉬웠'], elem: 'and felt sorry', mid: 'and felt a bit disappointed', high: 'and felt a tinge of regret', ko: '아쉬웠다' },
+        { k: ['설렜', '기대'], elem: 'and felt excited', mid: 'and felt eagerly excited', high: 'and felt filled with anticipation', ko: '설렜다' }
       ];
 
       function normalizeKo(str) {
@@ -1037,50 +1221,142 @@
         return null;
       }
 
+      function inferDefaultVerb(obj, lv) {
+        if (!obj) return { elem: 'had a good time', mid: 'spent a memorable time', high: 'experienced a meaningful day', d: 'have', noObj: true }[lv];
+        const map = {
+          food:       { elem: 'ate', mid: 'enjoyed', high: 'savored' },
+          drink:      { elem: 'drank', mid: 'had', high: 'consumed' },
+          sport:      { elem: 'played', mid: 'enjoyed', high: 'competed enthusiastically in' },
+          game:       { elem: 'played', mid: 'enjoyed playing', high: 'engaged in' },
+          ride:       { elem: 'rode', mid: 'enjoyed riding', high: 'rode smoothly on' },
+          instrument: { elem: 'played', mid: 'practiced', high: 'performed' },
+          study:      { elem: 'studied', mid: 'focused on', high: 'dedicated sincere effort to' },
+          media:      { elem: 'enjoyed', mid: 'spent time enjoying', high: 'was captivated by' },
+          art:        { elem: 'made', mid: 'created', high: 'expressed myself through' },
+          daily:      { elem: 'did', mid: 'finished', high: 'completed' },
+          health:     { elem: 'had', mid: 'dealt with', high: 'experienced' },
+          event:      { elem: 'enjoyed', mid: 'participated in', high: 'took part in' },
+          nature:     { elem: 'saw', mid: 'admired', high: 'witnessed' },
+          item:       { elem: 'got', mid: 'prepared', high: 'acquired' }
+        };
+        return (map[obj.kind] || { elem: 'had', mid: 'enjoyed', high: 'experienced' })[lv];
+      }
+
       function buildCustomSentence3Levels(query) {
         const q = normalizeKo(query);
+        if (!q || q.length < 2) return null;
+
         const subj = findFirstRule(q, RULE_SUBJECTS) || { elem: 'I', mid: 'I', high: 'I', ko: '나는', d: 'We' };
-        const act = findFirstRule(q, RULE_ACTIONS);
+        const comp = findFirstRule(q, RULE_WITH);
+        const obj = findFirstRule(q, RULE_OBJECTS);
+        const verb = findFirstRule(q, RULE_VERBS);
         const place = findFirstRule(q, RULE_PLACES);
         const time = findFirstRule(q, RULE_TIMES);
+        const cause = findFirstRule(q, RULE_CAUSES);
         const feel = findFirstRule(q, RULE_FEELINGS);
-        if (!act && !place && !time && !feel) return null;
+        const effObj = (cause && obj && obj.kind === 'health') ? null : obj;
+        const isNeg = /(안\s|못\s|지 않았|않았|못했)/.test(q);
+        const isFuture = /(할 것이다|할 거야|할거야|내일은|가고 싶다|먹고 싶다)/.test(q);
+
+        // Almost ANY Korean diary sentence with at least 1 cue (or even general diary text) succeeds!
+        const lvIdx = { elem: 0, mid: 1, high: 2 };
 
         function makeForLevel(lv) {
           const parts = [subj[lv]];
           const vocab = {};
           vocab[subj[lv].split(' ')[0]] = subj.ko;
-          if (act) {
-            parts.push(act[lv]);
-            vocab[act[lv].split(' ')[0]] = act.ko;
+          let distractorVerb = (verb && verb.d) ? verb.d : 'have';
+
+          // 1) Pure feeling sentence (no object, no verb, no place)
+          if (!effObj && !verb && !place && feel) {
+            const fCore = feel[lv].replace(/^and\s+/, '');
+            if (fCore.startsWith('it was ')) {
+              parts[0] = 'Today';
+              parts.push(fCore.replace(/^it /, ''));
+            } else {
+              parts.push(fCore);
+            }
+          } else if (verb && verb.isGo && place && !effObj) {
+            // "병원에 갔다", "할머니 댁에 다녀왔다"
+            parts.push(verb[lv]);
+            parts.push(place.to[lvIdx[lv]]);
+            vocab[verb[lv].split(' ')[0]] = verb.ko;
+            const pw = place.to[lvIdx[lv]].split(' ');
+            vocab[pw[pw.length - 1]] = place.ko;
+          } else if (verb && verb.intransitive && !effObj) {
+            parts.push(verb[lv]);
+            vocab[verb[lv].split(' ')[0]] = verb.ko;
+          } else if (effObj) {
+            let vPhrase = verb ? verb[lv] : inferDefaultVerb(effObj, lv);
+            if (isNeg && lv === 'elem') vPhrase = "didn't " + (verb && verb.d ? verb.d : 'do');
+            if (verb && verb.isGo) {
+              vPhrase = lv === 'elem' ? 'went on' : lv === 'mid' ? 'enjoyed' : 'embarked on';
+            }
+            parts.push(vPhrase);
+            parts.push(effObj[lv]);
+            vocab[vPhrase.split(' ')[0]] = verb ? verb.ko : '했다';
+            const ow = effObj[lv].split(' ');
+            vocab[ow[ow.length - 1]] = effObj.ko;
+          } else if (place) {
+            const goV = lv === 'elem' ? 'went to' : lv === 'mid' ? 'visited' : 'headed to';
+            parts.push(goV);
+            parts.push(place.to[lvIdx[lv]]);
+            vocab[goV.split(' ')[0]] = '갔다';
+            const pw = place.to[lvIdx[lv]].split(' ');
+            vocab[pw[pw.length - 1]] = place.ko;
+            distractorVerb = 'go';
+          } else if (verb) {
+            parts.push(verb[lv]);
+            vocab[verb[lv].split(' ')[0]] = verb.ko;
           } else {
-            parts.push(lv === 'elem' ? 'had a good time' : lv === 'mid' ? 'spent a memorable time' : 'experienced a meaningful day');
+            parts.push(lv === 'elem' ? 'had a special day' : lv === 'mid' ? 'had a memorable experience' : 'experienced a meaningful moment');
           }
-          if (place) {
-            parts.push(place[lv]);
-            const pw = place[lv].split(' ');
+
+          // 2) Companion (with my friend / family)
+          if (comp) {
+            parts.push(comp[lv]);
+            const cw = comp[lv].split(' ');
+            vocab[cw[cw.length - 1]] = comp.ko;
+          }
+
+          // 3) Place (if not already used as destination of go/visit)
+          const usedAsDest = (place && ((verb && verb.isGo && !effObj) || (!effObj && !verb)));
+          if (place && !usedAsDest) {
+            parts.push(place.at[lvIdx[lv]]);
+            const pw = place.at[lvIdx[lv]].split(' ');
             vocab[pw[pw.length - 1]] = place.ko;
           }
+
+          // 4) Time
           if (time) {
             parts.push(time[lv]);
             const tw = time[lv].split(' ');
             vocab[tw[tw.length - 1]] = time.ko;
+          } else if (isFuture) {
+            parts.push('tomorrow');
+            vocab.tomorrow = '내일';
           }
-          if (feel) {
+
+          // 5) Cause clause
+          if (cause) {
+            parts.push(cause[lv]);
+            vocab[cause[lv].split(' ')[0]] = cause.ko;
+          }
+
+          // 6) Feeling clause (if not already main predicate)
+          if (feel && (effObj || verb || place)) {
             parts.push(feel[lv]);
             const fw = feel[lv].split(' ');
             vocab[fw[fw.length - 1]] = feel.ko;
           }
-          const en = parts.join(' ') + '.';
-          const d = [];
-          if (act && act.d) d.push(act.d);
-          d.push(subj.d || 'We');
-          d.push(time && time.elem === 'yesterday' ? 'today.' : 'yesterday.');
+
+          const en = parts.join(' ').replace(/\s+/g, ' ').trim() + '.';
+          const d = [distractorVerb, subj.d || 'We', (time && time.elem === 'yesterday') ? 'today.' : 'yesterday.'];
           const note = lv === 'elem'
-            ? '초등 단계: 주어 + 과거 동사 + 장소 + 시간 순서로 기본 문장을 만들어요.'
+            ? '초등 단계: 주어 + 과거 동사 + (함께한 사람) + 장소 + 시간 순서로 자연스럽게 조립해요.'
             : lv === 'mid'
-              ? '중등 단계: 구체적인 형용사·부사와 풍부한 동사 표현으로 문장을 확장했어요.'
-              : '고등 단계: 격식 있는 고급 동사와 부사구·연어를 활용해 세련된 문장으로 완성했어요.';
+              ? '중등 단계: 구체적인 형용사·부사와 교과서 핵심 동사·전치사구로 문장을 풍부하게 확장했어요.'
+              : '고등 단계: 격식 있는 고급 동사와 수식어·연어 표현을 결합해 세련된 영어 일기 문장으로 완성했어요.';
           return { en, words: en.split(' '), distractors: d, vocab, note };
         }
 
