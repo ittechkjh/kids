@@ -557,6 +557,11 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
 
+  <!-- Firebase App & Cloud Firestore SDK (Compat v9) -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script charset="utf-8" src="js/firebase_config.js?v=20261228"></script>
+
   <script>
     (function () {
       'use strict';
@@ -2398,25 +2403,74 @@
       }
 
       // ============================================================
-      // 10. 일일 학습 연속 스트릭 (localStorage) & 타이머
+      // 10. 일일 학습 연속 스트릭 (Cloud Firestore DB 저장) & 타이머
       // ============================================================
-      const STREAK_KEY = 'dodam_daily_math_streak_v1';
-      function loadStreak() {
+      let mathFsDb = null;
+      let mathUid = 'guest_default';
+      let streakCache = { count: 0, lastDate: '' };
+
+      function initMathFirestore() {
         try {
-          const raw = JSON.parse(localStorage.getItem(STREAK_KEY) || '{}');
-          return { count: Number(raw.count || 0), lastDate: raw.lastDate || '' };
-        } catch (e) { return { count: 0, lastDate: '' }; }
+          const raw = (window.sessionStorage && window.sessionStorage.getItem('dodam_current_user')) ||
+                      (window.localStorage && window.localStorage.getItem('dodam_persistent_session'));
+          if (raw) {
+            const u = JSON.parse(raw);
+            if (u && (u.id || u.username || u.email)) {
+              mathUid = String(u.id || u.username || u.email).replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 48);
+            }
+          }
+          if (mathUid === 'guest_default') {
+            let gid = window.localStorage ? (window.localStorage.getItem('dodam_guest_uid') || '') : '';
+            if (!gid) {
+              gid = 'guest_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 8);
+              if (window.localStorage) window.localStorage.setItem('dodam_guest_uid', gid);
+            }
+            mathUid = gid;
+          }
+          if (typeof firebase !== 'undefined' && window.isFirebaseConfigured && window.isFirebaseConfigured()) {
+            if (!firebase.apps || firebase.apps.length === 0) firebase.initializeApp(window.FIREBASE_CONFIG);
+            mathFsDb = firebase.firestore();
+            mathFsDb.collection('community_posts').doc('sys_math_streak_' + mathUid).get().then(snap => {
+              if (snap.exists) {
+                const raw = snap.data() || {};
+                const d = typeof raw.content === 'string' ? JSON.parse(raw.content) : raw;
+                streakCache = { count: Number(d.count || 0), lastDate: d.lastDate || '' };
+                renderStreakBadge();
+              }
+            }).catch(() => {});
+          }
+        } catch (e) {}
       }
+
+      function loadStreak() { return streakCache; }
       function recordTodayCompletion() {
         const today = getTodayDateKey();
-        const cur = loadStreak();
+        const cur = streakCache;
         if (cur.lastDate === today) return cur;
         const yest = new Date(); yest.setDate(yest.getDate() - 1);
         const yKey = `${yest.getFullYear()}-${String(yest.getMonth() + 1).padStart(2, '0')}-${String(yest.getDate()).padStart(2, '0')}`;
         const nextCount = cur.lastDate === yKey ? cur.count + 1 : 1;
-        const next = { count: nextCount, lastDate: today };
-        try { localStorage.setItem(STREAK_KEY, JSON.stringify(next)); } catch (e) {}
-        return next;
+        streakCache = { count: nextCount, lastDate: today };
+        if (mathFsDb) {
+          const docId = 'sys_math_streak_' + mathUid;
+          mathFsDb.collection('community_posts').doc(docId).set({
+            id: docId,
+            title: '__SYS_MATH_STREAK__',
+            content: JSON.stringify({ uid: mathUid, count: nextCount, lastDate: today, updatedAt: Date.now() }),
+            category: '__sys_db__',
+            region: ('math_' + mathUid).slice(0, 45),
+            author: { nickname: 'DodamSystemDB', childBadge: 'System', level: 'System', avatarBg: 'bg-slate-900 text-white' },
+            reactions: { like: 0, hug: 0, tip: 0 },
+            comments: [],
+            tags: ['__sys_db__', 'math_streak'],
+            views: 0,
+            isHot: false,
+            createdAt: new Date().toISOString().slice(0, 19),
+            timestamp: Date.now(),
+            userReaction: null
+          }).catch(() => {});
+        }
+        return streakCache;
       }
       function renderStreakBadge() {
         const st = loadStreak();
@@ -2425,6 +2479,7 @@
         const doneToday = st.lastDate === getTodayDateKey();
         el.textContent = doneToday ? `🔥 연속 ${st.count}일 · 오늘 완료!` : `🔥 연속 ${st.count}일`;
       }
+      initMathFirestore();
 
       // Timer state
       let timerSec = 0, timerId = null;

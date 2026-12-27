@@ -469,6 +469,7 @@
         </div>
       </div>
       <div class="stats-row">
+        <span class="stat-pill" id="stat-db" style="background:#eef2ff;border-color:#c7d2fe;color:#3730a3;" title="Cloud Firestore 데이터베이스 실시간 저장 상태">☁️ DB 연결 중...</span>
         <span class="stat-pill stars" id="stat-stars">⭐ 0점</span>
         <span class="stat-pill streak" id="stat-streak">🔥 0연속</span>
         <span class="stat-pill done" id="stat-done">✅ 0문장 완료</span>
@@ -709,19 +710,102 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
+  <!-- Firebase App & Cloud Firestore SDK (Compat v9) -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+  <script charset="utf-8" src="js/firebase_config.js?v=20261228"></script>
+
   <script>
     (function () {
       'use strict';
 
-      /* ---------------- Safe Helpers ---------------- */
-      const memoryStorage = {};
-      function safeGetStorage(key) {
-        try { if (window.localStorage) return window.localStorage.getItem(key); } catch (e) {}
-        return Object.prototype.hasOwnProperty.call(memoryStorage, key) ? memoryStorage[key] : null;
+      /* ---------------- Cloud Firestore DB Helper (replaces localStorage persistence) ---------------- */
+      let fsDb = null;
+      let dbSaveTimer = null;
+      let currentUserIdentity = { uid: 'guest_default', label: '게스트', isLoggedIn: false };
+
+      function resolveUserIdentity() {
+        try {
+          const raw = (window.sessionStorage && window.sessionStorage.getItem('dodam_current_user')) ||
+                      (window.localStorage && window.localStorage.getItem('dodam_persistent_session'));
+          if (raw) {
+            const u = JSON.parse(raw);
+            if (u && (u.id || u.username || u.email)) {
+              const rawId = String(u.id || u.username || u.email).replace(/[^a-zA-Z0-9_-]/g, '_').slice(0, 48);
+              const label = u.nickname || u.name || u.username || '회원';
+              return { uid: rawId, label: String(label).slice(0, 12), isLoggedIn: true };
+            }
+          }
+        } catch (e) {}
+        // Anonymous guest device ID (only stores a tiny ID pointer; actual data lives in Cloud Firestore!)
+        let gid = '';
+        try {
+          gid = window.localStorage ? (window.localStorage.getItem('dodam_guest_uid') || '') : '';
+          if (!gid) {
+            gid = 'guest_' + Date.now().toString(36) + '_' + Math.random().toString(36).slice(2, 8);
+            if (window.localStorage) window.localStorage.setItem('dodam_guest_uid', gid);
+          }
+        } catch (e) {
+          gid = 'guest_session';
+        }
+        return { uid: gid, label: '게스트', isLoggedIn: false };
       }
-      function safeSetStorage(key, value) {
-        try { if (window.localStorage) { window.localStorage.setItem(key, value); return; } } catch (e) {}
-        memoryStorage[key] = String(value);
+
+      function setDbBadge(text, bg, border, color) {
+        const el = document.getElementById('stat-db');
+        if (!el) return;
+        el.textContent = text;
+        if (bg) el.style.background = bg;
+        if (border) el.style.borderColor = border;
+        if (color) el.style.color = color;
+      }
+
+      function initFirestoreDb() {
+        currentUserIdentity = resolveUserIdentity();
+        try {
+          if (typeof firebase !== 'undefined' && window.isFirebaseConfigured && window.isFirebaseConfigured()) {
+            if (!firebase.apps || firebase.apps.length === 0) {
+              firebase.initializeApp(window.FIREBASE_CONFIG);
+            }
+            fsDb = firebase.firestore();
+            const who = currentUserIdentity.isLoggedIn ? ' (' + currentUserIdentity.label + ')' : '';
+            setDbBadge('☁️ DB 연결됨' + who, '#ecfdf5', '#a7f3d0', '#065f46');
+            return true;
+          }
+        } catch (e) {
+          console.warn('[DodamEnglish] Firestore init error:', e);
+        }
+        setDbBadge('⚠️ DB 오프라인', '#fff7ed', '#fed7aa', '#9a3412');
+        return false;
+      }
+
+      function getDbDocId() {
+        return 'sys_eng_diary_' + currentUserIdentity.uid;
+      }
+
+      function buildSysPayload(docId, dataObj) {
+        const jsonStr = JSON.stringify(dataObj || {}).slice(0, 48000);
+        return {
+          id: docId,
+          title: '__SYS_ENG_DIARY__',
+          content: jsonStr.length > 0 ? jsonStr : '{}',
+          category: '__sys_db__',
+          region: ('eng_' + currentUserIdentity.uid).slice(0, 45),
+          author: {
+            nickname: 'DodamSystemDB',
+            childBadge: 'System',
+            level: 'System',
+            avatarBg: 'bg-slate-900 text-white'
+          },
+          reactions: { like: 0, hug: 0, tip: 0 },
+          comments: [],
+          tags: ['__sys_db__', 'eng_diary'],
+          views: 0,
+          isHot: false,
+          createdAt: new Date().toISOString().slice(0, 19),
+          timestamp: Date.now(),
+          userReaction: null
+        };
       }
       function safeCopyText(text) {
         try {
@@ -1742,11 +1826,14 @@
         mood: 'happy'
       };
 
-      function loadState() {
-        const raw = safeGetStorage(STORAGE_KEY);
-        if (!raw) return;
+      async function loadStateFromDb() {
+        if (!fsDb) return;
         try {
-          const saved = JSON.parse(raw);
+          const docId = getDbDocId();
+          const snap = await fsDb.collection('community_posts').doc(docId).get();
+          if (!snap.exists) return;
+          const raw = snap.data() || {};
+          const saved = typeof raw.content === 'string' ? JSON.parse(raw.content) : raw;
           if (['elem', 'mid', 'high'].includes(saved.vocabLevel)) state.vocabLevel = saved.vocabLevel;
           if (['blocks', 'dictation'].includes(saved.studyMode)) state.studyMode = saved.studyMode;
           if (typeof saved.tapSpeak === 'boolean') state.tapSpeak = saved.tapSpeak;
@@ -1760,27 +1847,47 @@
           if (typeof saved.diaryName === 'string') state.diaryName = saved.diaryName;
           if (saved.weather) state.weather = saved.weather;
           if (saved.mood) state.mood = saved.mood;
-        } catch (e) {}
+          const who = currentUserIdentity.isLoggedIn ? ' (' + currentUserIdentity.label + ')' : '';
+          setDbBadge('☁️ DB 동기화 완료' + who, '#ecfdf5', '#a7f3d0', '#065f46');
+        } catch (e) {
+          console.warn('[DodamEnglish] Firestore load error:', e);
+          setDbBadge('⚠️ DB 불러오기 실패', '#fff7ed', '#fed7aa', '#9a3412');
+        }
       }
 
       function saveState() {
-        try {
-          safeSetStorage(STORAGE_KEY, JSON.stringify({
-            vocabLevel: state.vocabLevel,
-            studyMode: state.studyMode,
-            tapSpeak: state.tapSpeak,
-            stars: state.stars,
-            streak: state.streak,
-            solvedIds: state.solvedIds,
-            diary: state.diary,
-            savedVocab: state.savedVocab,
-            difficulty: state.difficulty,
-            diaryDate: state.diaryDate,
-            diaryName: state.diaryName,
-            weather: state.weather,
-            mood: state.mood
-          }));
-        } catch (e) {}
+        if (!fsDb) return;
+        clearTimeout(dbSaveTimer);
+        setDbBadge('☁️ DB 저장 중...', '#eef2ff', '#c7d2fe', '#3730a3');
+        dbSaveTimer = setTimeout(async () => {
+          try {
+            const docId = getDbDocId();
+            const dataObj = {
+              uid: currentUserIdentity.uid,
+              userLabel: currentUserIdentity.label,
+              vocabLevel: state.vocabLevel,
+              studyMode: state.studyMode,
+              tapSpeak: state.tapSpeak,
+              stars: state.stars,
+              streak: state.streak,
+              solvedIds: state.solvedIds,
+              diary: state.diary,
+              savedVocab: state.savedVocab,
+              difficulty: state.difficulty,
+              diaryDate: state.diaryDate,
+              diaryName: state.diaryName,
+              weather: state.weather,
+              mood: state.mood,
+              updatedAt: Date.now()
+            };
+            await fsDb.collection('community_posts').doc(docId).set(buildSysPayload(docId, dataObj));
+            const who = currentUserIdentity.isLoggedIn ? ' (' + currentUserIdentity.label + ')' : '';
+            setDbBadge('☁️ DB 저장됨' + who, '#ecfdf5', '#a7f3d0', '#065f46');
+          } catch (e) {
+            console.warn('[DodamEnglish] Firestore save error:', e);
+            setDbBadge('⚠️ DB 저장 오류', '#fef2f2', '#fecaca', '#991b1b');
+          }
+        }, 200);
       }
 
       /* ---------------- DOM Refs ---------------- */
@@ -2702,10 +2809,14 @@
       window.addEventListener('resize', () => setTimeout(notifyParentHeight, 100));
 
       /* ---------------- Boot ---------------- */
-      loadState();
       state.currentIndex = 0; // "나는 오늘 축구를 했다."
+      initFirestoreDb();
       setupWordBank();
       renderAll();
+      loadStateFromDb().then(() => {
+        setupWordBank();
+        renderAll();
+      });
     })();
   </script>
 </body>
