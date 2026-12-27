@@ -585,9 +585,13 @@
       </div>
 
       <div class="dictation-box" id="dictation-box">
-        <div style="display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
-          <span style="font-size:0.84rem;font-weight:800;color:#1e40af;">⌨️ 발음을 듣고 영어 문장을 직접 입력해 보세요 (스펠링·어순 집중 훈련)</span>
-          <button type="button" class="btn btn-ghost btn-sm" id="btn-dict-skeleton">🔤 첫 글자 힌트</button>
+        <div style="display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-bottom:8px;">
+          <span style="font-size:0.84rem;font-weight:800;color:#1e40af;">⌨️ 발음을 듣고 영어 문장을 직접 입력해 보세요</span>
+          <div style="display:flex;gap:5px;flex-wrap:wrap;">
+            <button type="button" class="btn btn-purple btn-sm" id="btn-dict-replay">🔊 다시 듣기</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-dict-slow">🐢 느리게</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-dict-skeleton">🔤 첫 글자 힌트</button>
+          </div>
         </div>
         <input type="text" id="dictation-input" class="dictation-input" placeholder="예: I played soccer today." autocomplete="off" spellcheck="false" />
         <div class="dictation-skeleton" id="dictation-skeleton" style="display:none;"></div>
@@ -651,9 +655,11 @@
         </div>
       </div>
 
+      <div class="diary-date-tabs" id="diary-date-tabs" style="display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px;"></div>
       <div class="diary-list" id="diary-list"></div>
 
       <div class="diary-actions">
+        <button type="button" class="btn btn-purple" id="btn-speak-all-diary">🔊 일기 전체 듣기</button>
         <button type="button" class="btn btn-ghost" id="btn-copy-diary">📋 전체 복사</button>
         <button type="button" class="btn btn-blue" id="btn-print-diary">🖨️ A4 인쇄하기</button>
         <button type="button" class="btn btn-red-soft" id="btn-clear-diary">🗑️ 일기장 비우기</button>
@@ -1821,6 +1827,7 @@
         savedVocab: [], // { word, ko, level, ex }
         vocabAllFlipped: false,
         diaryDate: todayIso,
+        diaryFilterDate: 'all', // 'all' | 'YYYY-MM-DD'
         diaryName: '',
         weather: 'sunny',
         mood: 'happy'
@@ -1915,6 +1922,8 @@
         blocksModeWrap: document.getElementById('blocks-mode-wrap'),
         dictationBox: document.getElementById('dictation-box'),
         dictationInput: document.getElementById('dictation-input'),
+        btnDictReplay: document.getElementById('btn-dict-replay'),
+        btnDictSlow: document.getElementById('btn-dict-slow'),
         btnDictSkeleton: document.getElementById('btn-dict-skeleton'),
         dictationSkeleton: document.getElementById('dictation-skeleton'),
         dictationDiff: document.getElementById('dictation-diff'),
@@ -1948,6 +1957,8 @@
         weatherSelector: document.getElementById('weather-selector'),
         moodSelector: document.getElementById('mood-selector'),
         diaryList: document.getElementById('diary-list'),
+        diaryDateTabs: document.getElementById('diary-date-tabs'),
+        btnSpeakAllDiary: document.getElementById('btn-speak-all-diary'),
         btnCopyDiary: document.getElementById('btn-copy-diary'),
         btnPrintDiary: document.getElementById('btn-print-diary'),
         btnClearDiary: document.getElementById('btn-clear-diary'),
@@ -2270,9 +2281,13 @@
         } else if (state.checkedStatus === 'wrong') {
           els.feedbackBanner.classList.add('show', 'wrong');
           els.feedbackTitle.textContent = '아쉬워요! 다시 한 번 맞춰 볼까요?';
-          els.feedbackSub.textContent = state.selectedUids.length !== s.words.length
-            ? '단어 수가 맞지 않아요. 총 ' + s.words.length + '개 단어를 골라 주세요!'
-            : '빨간색 테두리 단어의 위치나 함정 단어를 확인해 보세요.';
+          if (state.studyMode === 'dictation') {
+            els.feedbackSub.textContent = '위 빨간색 단어의 철자나 순서를 확인하고 다시 입력해 보세요!';
+          } else {
+            els.feedbackSub.textContent = state.selectedUids.length !== s.words.length
+              ? '단어 수가 맞지 않아요. 총 ' + s.words.length + '개 단어를 골라 주세요!'
+              : '빨간색 테두리 단어의 위치나 함정 단어를 확인해 보세요.';
+          }
         }
 
         setTimeout(notifyParentHeight, 60);
@@ -2301,30 +2316,68 @@
         });
       }
 
+      function getFilteredDiary() {
+        if (!state.diaryFilterDate || state.diaryFilterDate === 'all') return state.diary;
+        return state.diary.filter(e => (e.date || state.diaryDate || todayIso) === state.diaryFilterDate);
+      }
+
       function renderDiaryList() {
-        els.diaryCountPill.textContent = state.diary.length + '문장';
+        // Build date archive tabs
+        if (els.diaryDateTabs) {
+          const dateCounts = {};
+          state.diary.forEach(e => {
+            const d = e.date || state.diaryDate || todayIso;
+            dateCounts[d] = (dateCounts[d] || 0) + 1;
+          });
+          const dates = Object.keys(dateCounts).sort((a, b) => b.localeCompare(a));
+          if (dates.length > 0) {
+            let html = '<button type="button" class="ex-chip" data-dfilter="all" style="' + (state.diaryFilterDate === 'all' ? 'background:#1cb0f6;color:#fff;border-color:#148ec8;' : '') + '">📅 전체 (' + state.diary.length + ')</button>';
+            dates.forEach(d => {
+              const active = state.diaryFilterDate === d;
+              html += '<button type="button" class="ex-chip" data-dfilter="' + escapeHtml(d) + '" style="' + (active ? 'background:#1cb0f6;color:#fff;border-color:#148ec8;' : '') + '">' + escapeHtml(d) + ' (' + dateCounts[d] + ')</button>';
+            });
+            els.diaryDateTabs.innerHTML = html;
+            els.diaryDateTabs.querySelectorAll('[data-dfilter]').forEach(b => {
+              b.addEventListener('click', () => {
+                state.diaryFilterDate = b.getAttribute('data-dfilter');
+                if (state.diaryFilterDate !== 'all') {
+                  state.diaryDate = state.diaryFilterDate;
+                  if (els.diaryDate) els.diaryDate.value = state.diaryDate;
+                }
+                renderDiaryList();
+              });
+            });
+          } else {
+            els.diaryDateTabs.innerHTML = '';
+          }
+        }
+
+        const visible = getFilteredDiary();
+        els.diaryCountPill.textContent = visible.length + '문장';
         els.diaryList.innerHTML = '';
-        if (state.diary.length === 0) {
+        if (visible.length === 0) {
           els.diaryList.innerHTML = '<div class="diary-empty">아직 일기장이 비어 있어요. 위에서 영어 문장을 완성하고 [일기장에 추가]를 눌러 보세요!</div>';
           renderPrintSheet();
           setTimeout(notifyParentHeight, 60);
           return;
         }
-        state.diary.forEach((entry, idx) => {
+        visible.forEach((entry, vIdx) => {
+          const idx = state.diary.indexOf(entry);
           const row = document.createElement('div');
           row.className = 'diary-entry';
           const lvBadge = entry.vocabLevel ? ' · ' + VLEVEL_META[entry.vocabLevel].label : '';
+          const dateTag = entry.date ? ' · 📅 ' + entry.date : '';
           row.innerHTML =
-            '<div class="diary-entry-num">' + (idx + 1) + '</div>' +
-            '<div class="diary-entry-body"><div class="diary-entry-en">' + escapeHtml(entry.en) + '</div><div class="diary-entry-ko">' + escapeHtml(entry.ko) + escapeHtml(lvBadge) + '</div></div>';
+            '<div class="diary-entry-num">' + (vIdx + 1) + '</div>' +
+            '<div class="diary-entry-body"><div class="diary-entry-en">' + escapeHtml(entry.en) + '</div><div class="diary-entry-ko">' + escapeHtml(entry.ko) + escapeHtml(lvBadge + dateTag) + '</div></div>';
           const actions = document.createElement('div');
           actions.className = 'diary-entry-actions';
           const mkBtn = (cls, txt, disabled, fn) => {
             const b = document.createElement('button'); b.type = 'button'; b.className = 'btn ' + cls + ' btn-sm';
             b.textContent = txt; b.disabled = disabled; b.addEventListener('click', fn); return b;
           };
-          actions.appendChild(mkBtn('btn-ghost', '↑', idx === 0, () => { const t = state.diary[idx - 1]; state.diary[idx - 1] = state.diary[idx]; state.diary[idx] = t; saveState(); renderDiaryList(); }));
-          actions.appendChild(mkBtn('btn-ghost', '↓', idx === state.diary.length - 1, () => { const t = state.diary[idx + 1]; state.diary[idx + 1] = state.diary[idx]; state.diary[idx] = t; saveState(); renderDiaryList(); }));
+          actions.appendChild(mkBtn('btn-ghost', '↑', idx <= 0, () => { const t = state.diary[idx - 1]; state.diary[idx - 1] = state.diary[idx]; state.diary[idx] = t; saveState(); renderDiaryList(); }));
+          actions.appendChild(mkBtn('btn-ghost', '↓', idx >= state.diary.length - 1, () => { const t = state.diary[idx + 1]; state.diary[idx + 1] = state.diary[idx]; state.diary[idx] = t; saveState(); renderDiaryList(); }));
           actions.appendChild(mkBtn('btn-purple', '🔊', false, () => safeSpeak(entry.en)));
           actions.appendChild(mkBtn('btn-red-soft', '삭제', false, () => { state.diary.splice(idx, 1); saveState(); renderDiaryList(); showToast('문장을 삭제했어요.'); }));
           row.appendChild(actions);
@@ -2337,17 +2390,18 @@
       function renderPrintSheet() {
         const wObj = WEATHER_OPTIONS.find(w => w.id === state.weather) || WEATHER_OPTIONS[0];
         const mObj = MOOD_OPTIONS.find(m => m.id === state.mood) || MOOD_OPTIONS[0];
-        els.psDate.textContent = 'Date: ' + (state.diaryDate || todayIso);
+        const printList = getFilteredDiary();
+        els.psDate.textContent = 'Date: ' + (state.diaryFilterDate !== 'all' ? state.diaryFilterDate : (state.diaryDate || todayIso));
         els.psWeather.textContent = 'Weather: ' + wObj.icon + ' ' + wObj.label;
         els.psMood.textContent = 'Mood: ' + mObj.icon + ' ' + mObj.label;
         els.psName.textContent = 'Name: ' + (state.diaryName.trim() || '__________________');
         els.psStars.textContent = 'Stars: ' + state.stars + '점';
         els.psEntries.innerHTML = '';
-        if (state.diary.length === 0) {
+        if (printList.length === 0) {
           for (let i = 0; i < 4; i++) els.psEntries.innerHTML += '<div class="ps-entry"><div class="ps-trace-line"></div><div class="ps-trace-line"></div></div>';
           return;
         }
-        state.diary.forEach((entry, idx) => {
+        printList.forEach((entry, idx) => {
           els.psEntries.innerHTML +=
             '<div class="ps-entry"><div class="ps-en-line">' + (idx + 1) + '. ' + escapeHtml(entry.en) + '</div><div class="ps-trace-line"></div><div class="ps-ko-line">' + escapeHtml(entry.ko) + '</div></div>';
         });
@@ -2546,6 +2600,7 @@
             state.streak += 1;
             saveState();
             launchConfetti();
+            safeSpeak(s.en, null, true);
             showToast('받아쓰기 완벽 성공! +15⭐');
           } else {
             state.checkedStatus = 'wrong';
@@ -2570,6 +2625,7 @@
           state.streak += 1;
           saveState();
           launchConfetti();
+          safeSpeak(s.en, null, true);
           showToast('정답이에요! +10⭐ 별을 모았어요!');
         } else {
           state.checkedStatus = 'wrong';
@@ -2583,13 +2639,14 @@
 
       function handleAddDiary() {
         const s = getCurrentActive();
-        if (state.diary.some(item => item.en === s.en && item.ko === s.ko)) {
-          showToast('이미 오늘의 일기장에 들어 있는 문장이에요!'); return;
+        const targetDate = state.diaryDate || todayIso;
+        if (state.diary.some(item => item.en === s.en && (item.date || targetDate) === targetDate)) {
+          showToast('이미 ' + targetDate + ' 일기장에 들어 있는 문장이에요!'); return;
         }
-        state.diary.push({ uid: 'd_' + Date.now(), id: s.id, en: s.en, ko: s.ko, vocabLevel: state.vocabLevel });
+        state.diary.push({ uid: 'd_' + Date.now(), id: s.id, date: targetDate, en: s.en, ko: s.ko, vocabLevel: state.vocabLevel });
         saveState();
         renderDiaryList();
-        showToast('오늘의 영어 일기장에 문장을 추가했어요! 📓');
+        showToast('📅 ' + targetDate + ' 영어 일기장에 추가했어요! 📓');
       }
 
       async function handleSearch(overrideText) {
@@ -2765,9 +2822,27 @@
           }
         });
       });
+      if (els.btnDictReplay) els.btnDictReplay.addEventListener('click', () => safeSpeak(getCurrentActive().en));
+      if (els.btnDictSlow) els.btnDictSlow.addEventListener('click', () => safeSpeak(getCurrentActive().en, 0.65));
       if (els.btnDictSkeleton) els.btnDictSkeleton.addEventListener('click', () => {
         state.showDictSkeleton = !state.showDictSkeleton;
         renderPractice();
+      });
+      if (els.btnSpeakAllDiary) els.btnSpeakAllDiary.addEventListener('click', () => {
+        const list = getFilteredDiary();
+        if (list.length === 0) { showToast('읽어 줄 일기 문장이 아직 없어요.'); return; }
+        safeSpeak(list.map(e => e.en).join(' '), null, true);
+        showToast('🔊 일기 ' + list.length + '문장을 차례대로 읽어 드려요!');
+      });
+      // Sync automatically when user logs in/out in DodamTalk parent tab
+      window.addEventListener('storage', (ev) => {
+        if (ev.key === 'dodam_persistent_session' || ev.key === 'dodam_current_user') {
+          const nextId = resolveUserIdentity();
+          if (nextId.uid !== currentUserIdentity.uid) {
+            currentUserIdentity = nextId;
+            loadStateFromDb().then(() => { setupWordBank(); renderAll(); });
+          }
+        }
       });
       if (els.dictationInput) els.dictationInput.addEventListener('keydown', e => { if (e.key === 'Enter') handleCheckAnswer(); });
       if (els.btnSaveCurVocab) els.btnSaveCurVocab.addEventListener('click', saveCurrentSentenceVocab);
