@@ -416,10 +416,10 @@
           <div>
             <div class="brand-title-row">
               <h1 class="brand-title">도담톡 일일 수학</h1>
-              <span class="brand-pill">58단원 · 경시반 5단계</span>
+              <span class="brand-pill">58단원 · 400+ 유형 · 최대 100문항</span>
               <span id="streakBadge" class="streak-pill" title="매일 1회 이상 채점 완료 시 연속 학습일이 쌓입니다">🔥 연속 0일</span>
             </div>
-            <p class="brand-sub">초등 1~6학년(1·2학기) · 오늘의 일일 문제 · 온라인 바로 풀기 &amp; 자동 채점 · A4 인쇄 · QR 채점</p>
+            <p class="brand-sub">초등 1~6학년(1·2학기) · 연산·개념·문장제·서술형·사고력 5단계 · 온라인 자동 채점 · A4 인쇄 · QR 채점</p>
           </div>
         </div>
         <div class="btn-row">
@@ -1804,6 +1804,336 @@
       };
 
       // ============================================================
+      // 7-2. 초등 수학 문제집 핵심 유형 확장 은행 (연산·개념·문장제·서술형·실생활·사고력 60종)
+      //      모든 문항은 교육과정 표준 원리 기반 자체 알고리즘으로 실시간 생성됨
+      // ============================================================
+      const WORKBOOK_BANK = {
+        12: {
+          1: [
+            makeBankEntry('wb12_make10', '10 만들기', (rng) => {
+              const a = rng.int(1, 9);
+              return mp({ prompt: '10이 되도록 □ 안에 알맞은 수를 쓰세요.', formulaHtml: `${a} + <span class="blank-box"></span> = 10`, answerDisplay: String(10 - a), solutionSteps: [`10에서 ${a}를 빼면 ${10 - a}입니다.`], dedupeKey: `wb12_m10:${a}` });
+            }),
+            makeBankEntry('wb12_three_add', '세 수의 덧셈', (rng) => {
+              const a = rng.int(2, 8), b = 10 - a, c = rng.int(1, 9);
+              const arr = rng.shuffle([a, b, c]);
+              return mp({ prompt: '합이 10이 되는 두 수를 먼저 더해 계산하세요.', formulaHtml: `${arr[0]} + ${arr[1]} + ${arr[2]} = <span class="blank-box"></span>`, answerDisplay: String(10 + c), solutionSteps: [`${a} + ${b} = 10을 먼저 계산합니다.`, `10 + ${c} = ${10 + c}`], dedupeKey: `wb12_3a:${arr.join(':')}` });
+            }),
+            makeBankEntry('wb12_even_odd', '짝수·홀수', (rng) => {
+              const base = rng.int(10, 40);
+              const nums = [base, base + 1, base + 2, base + 3, base + 4];
+              const askEven = rng.int(0, 1) === 1;
+              const hits = nums.filter(x => askEven ? x % 2 === 0 : x % 2 === 1);
+              return mp({ prompt: `다음 수 중에서 ${askEven ? '짝수' : '홀수'}는 모두 몇 개인가요?`, formulaHtml: nums.join(', '), answerDisplay: `${hits.length}개`, solutionSteps: [`${askEven ? '짝수' : '홀수'}: ${hits.join(', ')} → 모두 ${hits.length}개`], dedupeKey: `wb12_eo:${base}:${askEven}` });
+            }),
+            makeBankEntry('wb12_shape_sides', '도형 변의 수', (rng) => {
+              const tri = rng.int(1, 3), quad = rng.int(1, 3);
+              return mp({ prompt: `삼각형 ${tri}개와 사각형 ${quad}개의 변은 모두 합쳐 몇 개인가요?`, answerDisplay: `${tri * 3 + quad * 4}개`, solutionSteps: [`삼각형 변: 3×${tri}=${tri * 3}개, 사각형 변: 4×${quad}=${quad * 4}개`, `합계: ${tri * 3 + quad * 4}개`], dedupeKey: `wb12_shs:${tri}:${quad}` });
+            })
+          ],
+          2: [
+            makeBankEntry('wb12_coin_sum', '동전 금액', (rng) => {
+              const c100 = rng.int(2, 7), c50 = rng.int(1, 3), c10 = rng.int(1, 8);
+              const tot = c100 * 100 + c50 * 50 + c10 * 10;
+              return mp({ prompt: `100원 동전 ${c100}개, 50원 동전 ${c50}개, 10원 동전 ${c10}개를 모두 합하면 얼마인가요?`, answerDisplay: `${tot}원`, solutionSteps: [`${c100 * 100} + ${c50 * 50} + ${c10 * 10} = ${tot}원`], dedupeKey: `wb12_coin:${c100}:${c50}:${c10}` });
+            }),
+            makeBankEntry('wb12_gugu_blank', '빈칸 추론 연산', (rng, grade) => {
+              if (grade === 1) {
+                const a = rng.int(12, 45), b = rng.int(5, 29);
+                return mp({ prompt: '□ 안에 알맞은 수를 쓰세요.', formulaHtml: `${a} + <span class="blank-box"></span> = ${a + b}`, answerDisplay: String(b), solutionSteps: [`${a + b} − ${a} = ${b}`], dedupeKey: `wb12_addb:${a}:${b}` });
+              }
+              const a = rng.int(3, 9), b = rng.int(2, 9);
+              return mp({ prompt: '□ 안에 알맞은 수를 쓰세요.', formulaHtml: `${a} × <span class="blank-box"></span> = ${a * b}`, answerDisplay: String(b), solutionSteps: [`${a}단 곱셈구구에서 ${a} × ${b} = ${a * b}입니다.`], dedupeKey: `wb12_ggb:${a}:${b}` });
+            }),
+            makeBankEntry('wb12_cm_m_conv', '길이 단위 변환', (rng) => {
+              const m = rng.int(1, 5), cm = rng.int(5, 95);
+              return mp({ prompt: `${m}m ${cm}cm는 모두 몇 cm인가요?`, answerDisplay: `${m * 100 + cm}cm`, solutionSteps: [`1m = 100cm이므로 ${m}m = ${m * 100}cm`, `${m * 100} + ${cm} = ${m * 100 + cm}cm`], dedupeKey: `wb12_cmm:${m}:${cm}` });
+            }),
+            makeBankEntry('wb12_clock_elapsed', '경과 시각', (rng) => {
+              const h = rng.int(1, 8), m = rng.pick([10, 15, 20, 25]), add = rng.pick([20, 30, 40]);
+              const totM = h * 60 + m + add, nh = Math.floor(totM / 60), nm = totM % 60;
+              return mp({ prompt: `${h}시 ${m}분부터 ${add}분 동안 책을 읽었습니다. 책 읽기가 끝난 시각은 몇 시 몇 분인가요?`, visualHtml: SvgViz.clock(h, m), answerDisplay: nm === 0 ? `${nh}시` : `${nh}시 ${nm}분`, solutionSteps: [`${m}분 + ${add}분 = ${m + add}분`, nm === 0 ? `${nh}시 정각` : `${nh}시 ${nm}분`], dedupeKey: `wb12_clk:${h}:${m}:${add}` });
+            })
+          ],
+          3: [
+            makeBankEntry('wb12_shop_change', '문구점 거스름돈', (rng) => {
+              const p1 = rng.int(3, 8) * 100, p2 = rng.int(2, 6) * 100, pay = 2000;
+              const sum = p1 + p2, ch = pay - sum;
+              return mp({ prompt: `연필(${p1}원)과 공책(${p2}원)을 사고 ${fmtNum(pay)}원을 냈습니다. 거스름돈은 얼마인가요?`, answerDisplay: `${ch}원`, solutionSteps: [`물건값 합계: ${p1} + ${p2} = ${sum}원`, `거스름돈: ${pay} − ${sum} = ${ch}원`], dedupeKey: `wb12_sh:${p1}:${p2}` });
+            }),
+            makeBankEntry('wb12_bus_riders', '버스 승하차', (rng) => {
+              const start = rng.int(15, 32), off = rng.int(4, 12), on = rng.int(3, 14);
+              const res = start - off + on;
+              return mp({ prompt: `버스에 승객이 ${start}명 타고 있었습니다. 정류장에서 ${off}명이 내리고 ${on}명이 탔다면 지금 버스에는 몇 명이 타고 있나요?`, answerDisplay: `${res}명`, solutionSteps: [`내린 뒤: ${start} − ${off} = ${start - off}명`, `탄 뒤: ${start - off} + ${on} = ${res}명`], dedupeKey: `wb12_bus:${start}:${off}:${on}` });
+            }),
+            makeBankEntry('wb12_book_pages', '책 쪽수 문장제', (rng) => {
+              const tot = rng.int(60, 95), d1 = rng.int(15, 28), d2 = rng.int(14, 26);
+              return mp({ prompt: `전체 ${tot}쪽인 동화책을 어제 ${d1}쪽, 오늘 ${d2}쪽 읽었습니다. 남은 쪽수는 몇 쪽인가요?`, answerDisplay: `${tot - d1 - d2}쪽`, solutionSteps: [`읽은 쪽수: ${d1} + ${d2} = ${d1 + d2}쪽`, `남은 쪽수: ${tot} − ${d1 + d2} = ${tot - d1 - d2}쪽`], dedupeKey: `wb12_bk:${tot}:${d1}:${d2}` });
+            }),
+            makeBankEntry('wb12_number_pattern', '규칙 찾기 수열', (rng) => {
+              const s = rng.int(5, 20), d = rng.int(3, 9);
+              return mp({ prompt: '규칙을 찾아 □ 안에 알맞은 수를 쓰세요.', formulaHtml: `${s}, ${s + d}, ${s + 2 * d}, <span class="blank-box"></span>, ${s + 4 * d}`, answerDisplay: String(s + 3 * d), solutionSteps: [`${d}씩 커지는 규칙입니다.`, `${s + 2 * d} + ${d} = ${s + 3 * d}`], dedupeKey: `wb12_np:${s}:${d}` });
+            })
+          ],
+          4: [
+            makeBankEntry('wb12_ribbon_cut', '리본 자르기', (rng) => {
+              const piece = rng.int(4, 8), cnt = rng.int(4, 7), rem = rng.int(1, piece - 1);
+              const tot = piece * cnt + rem;
+              return mp({ prompt: `길이 ${tot}cm 리본을 ${piece}cm씩 자르면 최대 몇 도막을 만들 수 있나요?`, answerDisplay: `${cnt}도막`, solutionSteps: [`${piece} × ${cnt} = ${piece * cnt}cm (${rem}cm 남음)`, `따라서 최대 ${cnt}도막입니다.`], dedupeKey: `wb12_rb:${piece}:${cnt}:${rem}` });
+            }),
+            makeBankEntry('wb12_give_equal', '똑같이 나누기', (rng) => {
+              const diff = rng.int(3, 11) * 2, b = rng.int(10, 25), a = b + diff;
+              const nm1 = rng.pick(NAMES), nm2 = rng.pick(NAMES.filter(x => x !== nm1));
+              return mp({ prompt: `${nm1}이는 스티커 ${a}장, ${nm2}이는 ${b}장을 가지고 있습니다. ${nm1}이가 ${nm2}이에게 몇 장을 주면 두 사람의 스티커 수가 같아지나요?`, answerDisplay: `${diff / 2}장`, solutionSteps: [`두 사람의 차: ${a} − ${b} = ${diff}장`, `차의 절반인 ${diff / 2}장을 주면 둘 다 ${b + diff / 2}장으로 같아집니다.`], dedupeKey: `wb12_ge:${a}:${b}` });
+            }),
+            makeBankEntry('wb12_crypt_add', '복면산 덧셈', (rng) => {
+              const a = rng.int(2, 6), b = rng.int(1, 5), o1 = rng.int(2, 4), t2 = rng.int(1, 3);
+              const top = a * 10 + o1, bot = t2 * 10 + b, sum = top + bot;
+              return mp({ prompt: `두 자리 수 덧셈 [☆${o1} + ${t2}♡ = ${sum}] 에서 ☆ + ♡의 값을 구하세요.`, answerDisplay: String(a + b), solutionSteps: [`일의 자리: ${o1} + ♡ = ${o1 + b} → ♡ = ${b}`, `십의 자리: ☆ + ${t2} = ${a + t2} → ☆ = ${a}`, `☆ + ♡ = ${a} + ${b} = ${a + b}`], dedupeKey: `wb12_ca:${a}:${b}:${o1}:${t2}` });
+            }),
+            makeBankEntry('wb12_page_digits', '쪽수 숫자 세기', (rng) => {
+              const n = rng.int(15, 35);
+              const digits = 9 + (n - 9) * 2;
+              return mp({ prompt: `1쪽부터 ${n}쪽까지 있는 공책에 쪽수를 모두 쓰려면 숫자를 모두 몇 번 써야 하나요?`, answerDisplay: `${digits}번`, solutionSteps: [`한 자리(1~9): 9번`, `두 자리(10~${n}): ${n - 9}개 × 2 = ${(n - 9) * 2}번`, `합계: ${digits}번`], dedupeKey: `wb12_pd:${n}` });
+            })
+          ],
+          5: [
+            makeBankEntry('wb12_handshake', '서로 악수하기', (rng) => {
+              const n = rng.int(4, 8), ans = n * (n - 1) / 2;
+              return mp({ prompt: `[사고력] 친구 ${n}명이 모여서 서로 한 번씩 모두 악수를 했습니다. 악수는 모두 몇 번 했나요?`, answerDisplay: `${ans}번`, solutionSteps: [`1+2+...+${n - 1} = ${ans}번`], dedupeKey: `wb12_hs:${n}` });
+            }),
+            makeBankEntry('wb12_age_mul', '나이 배수 추론', (rng) => {
+              const k = rng.pick([3, 4]), diff = rng.int(8, 12) * (k - 1), targetChild = diff / (k - 1);
+              const nowChild = rng.int(4, targetChild - 2), nowMom = nowChild + diff;
+              return mp({ prompt: `[사고력] 지금 어머니는 ${nowMom}살, 아이는 ${nowChild}살입니다. 몇 년 뒤에 어머니 나이가 아이 나이의 ${k}배가 되나요?`, answerDisplay: `${targetChild - nowChild}년`, solutionSteps: [`나이 차 ${diff}살은 변하지 않습니다.`, `어머니가 ${k}배일 때 아이 나이는 ${diff} ÷ ${k - 1} = ${targetChild}살`, `${targetChild} − ${nowChild} = ${targetChild - nowChild}년 뒤`], dedupeKey: `wb12_am:${nowMom}:${nowChild}:${k}` });
+            })
+          ]
+        },
+        34: {
+          1: [
+            makeBankEntry('wb34_div_check', '나눗셈 검산', (rng) => {
+              const d = rng.int(4, 9), q = rng.int(11, 28), r = rng.int(1, d - 1);
+              return mp({ prompt: '나눗셈의 검산 식을 이용해 □ 안에 알맞은 수를 구하세요.', formulaHtml: `<span class="blank-box"></span> ÷ ${d} = ${q} … ${r}`, answerDisplay: String(d * q + r), solutionSteps: [`□ = ${d} × ${q} + ${r} = ${d * q} + ${r} = ${d * q + r}`], dedupeKey: `wb34_dc:${d}:${q}:${r}` });
+            }),
+            makeBankEntry('wb34_frac_of_num', '전체의 분수', (rng) => {
+              const d = rng.pick([3, 4, 5, 6, 8]), mul = rng.int(3, 9), tot = d * mul, n = rng.int(1, d - 1);
+              return mp({ prompt: `사과 ${tot}개의 ${n}/${d}은(는) 몇 개인가요?`, answerDisplay: `${mul * n}개`, solutionSteps: [`${tot}을 ${d}등분하면 한 묶음에 ${mul}개`, `${n}묶음은 ${mul} × ${n} = ${mul * n}개`], dedupeKey: `wb34_fon:${tot}:${n}:${d}` });
+            }),
+            makeBankEntry('wb34_mixed_improper', '대분수→가분수', (rng) => {
+              const w = rng.int(2, 6), d = rng.int(3, 9), n = rng.int(1, d - 1);
+              return mp({ prompt: `대분수 ${w}과 ${n}/${d}을 가분수로 나타낼 때, 분자는 얼마인가요?`, formulaHtml: `${fmtFracHtml(w * d + n, d, true)} = <span class="frac"><span class="num">□</span><span class="den">${d}</span></span>`, answerDisplay: String(w * d + n), solutionSteps: [`${w} × ${d} + ${n} = ${w * d + n}`], dedupeKey: `wb34_mi:${w}:${n}:${d}` });
+            }),
+            makeBankEntry('wb34_dec_place', '소수의 자릿값', (rng) => {
+              const a = rng.int(1, 9), b = rng.int(1, 9), c = rng.int(1, 9);
+              const val = (a * 1 + b * 0.1 + c * 0.01).toFixed(2);
+              return mp({ prompt: `1이 ${a}개, 0.1이 ${b}개, 0.01이 ${c}개인 소수를 쓰세요.`, answerDisplay: val, solutionSteps: [`${a} + ${b * 0.1} + ${(c * 0.01).toFixed(2)} = ${val}`], dedupeKey: `wb34_dp:${a}${b}${c}` });
+            })
+          ],
+          2: [
+            makeBankEntry('wb34_weight_conv', '무게 단위 계산', (rng) => {
+              const kg = rng.int(1, 4), g1 = rng.int(200, 800), g2 = rng.int(300, 900);
+              const tot = kg * 1000 + g1 + g2;
+              return mp({ prompt: `${kg}kg ${g1}g에 ${g2}g을 더하면 모두 몇 g인가요?`, answerDisplay: `${tot}g`, solutionSteps: [`${kg}kg ${g1}g = ${kg * 1000 + g1}g`, `${kg * 1000 + g1} + ${g2} = ${tot}g`], dedupeKey: `wb34_wt:${kg}:${g1}:${g2}` });
+            }),
+            makeBankEntry('wb34_cap_conv', '들이 단위 계산', (rng) => {
+              const l = rng.int(2, 5), ml1 = rng.int(100, 600), ml2 = rng.int(400, 900);
+              const ans = l * 1000 + ml1 - ml2;
+              return mp({ prompt: `${l}L ${ml1}mL의 물에서 ${ml2}mL를 마셨습니다. 남은 물은 몇 mL인가요?`, answerDisplay: `${ans}mL`, solutionSteps: [`${l * 1000 + ml1}mL − ${ml2}mL = ${ans}mL`], dedupeKey: `wb34_cp:${l}:${ml1}:${ml2}` });
+            }),
+            makeBankEntry('wb34_time_sec', '시간 덧셈(분·초)', (rng) => {
+              const m1 = rng.int(2, 5), s1 = rng.int(20, 50), m2 = rng.int(1, 4), s2 = rng.int(20, 50);
+              const tot = (m1 + m2) * 60 + s1 + s2;
+              return mp({ prompt: `${m1}분 ${s1}초와 ${m2}분 ${s2}초를 합하면 모두 몇 초인가요?`, answerDisplay: `${tot}초`, solutionSteps: [`(${m1}+${m2})분 = ${(m1 + m2) * 60}초`, `${(m1 + m2) * 60} + ${s1} + ${s2} = ${tot}초`], dedupeKey: `wb34_ts:${m1}:${s1}:${m2}:${s2}` });
+            }),
+            makeBankEntry('wb34_rect_peri', '직사각형 둘레 역산', (rng) => {
+              const w = rng.int(7, 18), h = rng.int(4, 14), p = 2 * (w + h);
+              return mp({ prompt: `둘레가 ${p}cm이고 가로가 ${w}cm인 직사각형의 세로 길이는 몇 cm인가요?`, answerDisplay: `${h}cm`, solutionSteps: [`가로+세로 = ${p} ÷ 2 = ${w + h}cm`, `세로 = ${w + h} − ${w} = ${h}cm`], dedupeKey: `wb34_rp:${w}:${h}` });
+            })
+          ],
+          3: [
+            makeBankEntry('wb34_shop_bundle', '묶음 할인 계산', (rng) => {
+              const single = rng.int(6, 12) * 100, bundle = single * 3 - rng.int(2, 5) * 100;
+              const qty = rng.pick([7, 8, 10, 11]), bCnt = Math.floor(qty / 3), rem = qty % 3;
+              const cost = bCnt * bundle + rem * single;
+              return mp({ prompt: `음료수 1병은 ${fmtNum(single)}원이고, 3병 묶음은 ${fmtNum(bundle)}원입니다. ${qty}병을 가장 싸게 사려면 얼마가 필요한가요?`, answerDisplay: `${fmtNum(cost)}원`, solutionSteps: [`3병 묶음 ${bCnt}개(${fmtNum(bCnt * bundle)}원) + 낱개 ${rem}병(${fmtNum(rem * single)}원)`, `합계: ${fmtNum(cost)}원`], dedupeKey: `wb34_sb:${single}:${bundle}:${qty}` });
+            }),
+            makeBankEntry('wb34_mistake_muldiv', '잘못 계산한 식', (rng) => {
+              const d = rng.int(3, 8), res = rng.int(4, 15), orig = d * res;
+              return mp({ prompt: `어떤 수에 ${d}를 곱해야 하는데 잘못하여 ${d}로 나누었더니 ${res}가 되었습니다. 바르게 계산한 답은 얼마인가요?`, answerDisplay: String(orig * d), solutionSteps: [`어떤 수 = ${res} × ${d} = ${orig}`, `바른 계산 = ${orig} × ${d} = ${orig * d}`], dedupeKey: `wb34_mm:${d}:${res}` });
+            }),
+            makeBankEntry('wb34_iso_tri_angle', '이등변삼각형 각도', (rng) => {
+              const base = rng.int(35, 75), top = 180 - 2 * base;
+              return mp({ prompt: `두 변의 길이가 같은 이등변삼각형에서 한 밑각이 ${base}°일 때, 꼭지각의 크기는 몇 도인가요?`, answerDisplay: `${top}°`, solutionSteps: [`이등변삼각형의 두 밑각은 같으므로 ${base}° × 2 = ${2 * base}°`, `꼭지각 = 180° − ${2 * base}° = ${top}°`], dedupeKey: `wb34_iso:${base}` });
+            }),
+            makeBankEntry('wb34_rest_box', '상자 포장(올림)', (rng) => {
+              const per = rng.int(6, 12), boxes = rng.int(5, 14), rem = rng.int(1, per - 1), tot = per * boxes + rem;
+              return mp({ prompt: `사과 ${tot}개를 한 상자에 ${per}개씩 담으려고 합니다. 사과를 남김없이 모두 담으려면 상자는 최소 몇 개 필요한가요?`, answerDisplay: `${boxes + 1}개`, solutionSteps: [`${tot} ÷ ${per} = ${boxes} … ${rem}`, `남은 ${rem}개도 담아야 하므로 ${boxes} + 1 = ${boxes + 1}상자`], dedupeKey: `wb34_bx:${per}:${boxes}:${rem}` });
+            }),
+            makeBankEntry('wb34_calendar_days', '기간 일수 계산', (rng) => {
+              const d1 = rng.int(3, 14), d2 = d1 + rng.int(7, 15);
+              return mp({ prompt: `5월 ${d1}일부터 5월 ${d2}일까지 체험 학습을 진행합니다. 체험 학습 기간은 모두 며칠인가요?`, answerDisplay: `${d2 - d1 + 1}일`, solutionSteps: [`시작일과 끝일을 모두 포함하므로 ${d2} − ${d1} + 1 = ${d2 - d1 + 1}일`], dedupeKey: `wb34_cd:${d1}:${d2}` });
+            })
+          ],
+          4: [
+            makeBankEntry('wb34_quad_peri_join', '정사각형 이어붙이기', (rng) => {
+              const s = rng.int(3, 8), n = rng.int(4, 9);
+              return mp({ prompt: `한 변이 ${s}cm인 정사각형 ${n}개를 겹치지 않게 한 줄로 이어 붙였습니다. 만든 큰 직사각형의 둘레는 몇 cm인가요?`, answerDisplay: `${2 * (s * n + s)}cm`, solutionSteps: [`가로 ${s * n}cm, 세로 ${s}cm`, `둘레 = (${s * n} + ${s}) × 2 = ${2 * (s * n + s)}cm`], dedupeKey: `wb34_qp:${s}:${n}` });
+            }),
+            makeBankEntry('wb34_frac_ribbon', '분수 끈 문장제', (rng) => {
+              const d = rng.pick([6, 8, 10, 12]), a = rng.int(4, d - 1), b = rng.int(1, a - 1), c = rng.int(1, d - 1);
+              const res = reduceFrac(a - b + c, d);
+              return mp({ prompt: `길이가 ${a}/${d}m인 끈에서 ${b}/${d}m를 잘라 쓰고, 다시 ${c}/${d}m를 이어 붙였습니다. 끈의 전체 길이는? (기약분수 또는 대분수)`, answerDisplay: `${fmtFracText(res.n, res.d, true)}m`, solutionSteps: [`(${a} − ${b} + ${c})/${d} = ${a - b + c}/${d} = ${fmtFracText(res.n, res.d, true)}m`], dedupeKey: `wb34_frb:${d}:${a}:${b}:${c}` });
+            }),
+            makeBankEntry('wb34_tile_count', '바둑돌 규칙', (rng) => {
+              const step = rng.int(6, 12);
+              return mp({ prompt: `정사각형 테두리 모양으로 1단계는 4개, 2단계는 8개, 3단계는 12개... 바둑돌을 놓습니다. ${step}단계에 필요한 바둑돌은 모두 몇 개인가요?`, answerDisplay: `${4 * step}개`, solutionSteps: [`n단계 바둑돌 수 = 4 × n`, `${step}단계: 4 × ${step} = ${4 * step}개`], dedupeKey: `wb34_tc:${step}` });
+            }),
+            makeBankEntry('wb34_cut_log', '통나무 자르기', (rng) => {
+              const pieces = rng.int(5, 9), t = rng.int(3, 6), rest = rng.int(1, 2);
+              const cuts = pieces - 1, total = cuts * t + (cuts - 1) * rest;
+              return mp({ prompt: `긴 통나무를 ${pieces}도막으로 자르려고 합니다. 한 번 자르는 데 ${t}분이 걸리고, 한 번 자른 뒤 ${rest}분씩 쉰다면 모두 자르는 데 몇 분이 걸리나요?`, answerDisplay: `${total}분`, solutionSteps: [`${pieces}도막을 만들려면 ${cuts}번 자르고, 중간에 ${cuts - 1}번 쉽니다.`, `${cuts}×${t} + ${cuts - 1}×${rest} = ${total}분`], dedupeKey: `wb34_log:${pieces}:${t}:${rest}` });
+            })
+          ],
+          5: [
+            makeBankEntry('wb34_overlap_venn', '포함·배제 원리', (rng) => {
+              const tot = rng.int(28, 36), a = rng.int(15, 22), b = rng.int(14, 20), both = rng.int(6, Math.min(a, b) - 2);
+              const none = tot - (a + b - both);
+              if (none < 0) return mp({ prompt: `[사고력] 학생 ${a + b - both + 3}명 중 축구를 좋아하는 학생이 ${a}명, 농구를 좋아하는 학생이 ${b}명, 둘 다 좋아하는 학생이 ${both}명입니다. 둘 다 좋아하지 않는 학생은 몇 명인가요?`, answerDisplay: '3명', solutionSteps: [`적어도 하나 좋아함: ${a}+${b}−${both}=${a + b - both}명`, `나머지: 3명`], dedupeKey: `wb34_vn:${a}:${b}:${both}` });
+              return mp({ prompt: `[사고력] 반 학생 ${tot}명 중 축구를 좋아하는 학생이 ${a}명, 농구를 좋아하는 학생이 ${b}명, 둘 다 좋아하는 학생이 ${both}명입니다. 둘 다 좋아하지 않는 학생은 몇 명인가요?`, answerDisplay: `${none}명`, solutionSteps: [`축구 또는 농구: ${a} + ${b} − ${both} = ${a + b - both}명`, `둘 다 X: ${tot} − ${a + b - both} = ${none}명`], dedupeKey: `wb34_vn:${tot}:${a}:${b}:${both}` });
+            }),
+            makeBankEntry('wb34_magic_sq3', '3×3 마방진', (rng) => {
+              const center = rng.int(5, 15);
+              return mp({ prompt: `[사고력] 가로·세로·대각선의 합이 모두 같은 3×3 마방진에서 한가운데 칸의 수가 ${center}일 때, 마방진 안의 9개 수의 총합은 얼마인가요?`, answerDisplay: String(center * 9), solutionSteps: [`3×3 마방진에서 한 줄의 합은 가운데 수의 3배(${center * 3})입니다.`, `3줄의 총합 = ${center * 3} × 3 = ${center * 9}`], dedupeKey: `wb34_ms3:${center}` });
+            })
+          ]
+        },
+        56: {
+          1: [
+            makeBankEntry('wb56_order_ops', '혼합 계산', (rng) => {
+              const c = rng.int(2, 7), e = rng.int(2, 5), k = rng.int(2, 6), d = e * k, b = c + rng.int(3, 9), a = rng.int(10, 35);
+              const ans = a + (b - c) * d / e;
+              return mp({ prompt: '계산 순서에 맞게 값을 구하세요.', formulaHtml: `${a} + (${b} − ${c}) × ${d} ÷ ${e} = <span class="blank-box"></span>`, answerDisplay: String(ans), solutionSteps: [`괄호: ${b}−${c}=${b - c}`, `곱셈·나눗셈: ${b - c}×${d}÷${e}=${(b - c) * k}`, `덧셈: ${a} + ${(b - c) * k} = ${ans}`], dedupeKey: `wb56_op:${a}:${b}:${c}:${d}:${e}` });
+            }),
+            makeBankEntry('wb56_gcd_lcm_pair', '약수·배수 기초', (rng) => {
+              const g = rng.int(3, 8), x = rng.pick([2, 3, 5]), y = rng.pick([3, 4, 5, 7].filter(v => gcd(v, x) === 1));
+              const a = g * x, b = g * y, l = g * x * y;
+              return mp({ prompt: `두 수 ${a}와 ${b}의 최대공약수와 최소공배수의 합은 얼마인가요?`, answerDisplay: String(g + l), solutionSteps: [`최대공약수=${g}, 최소공배수=${l}`, `합: ${g} + ${l} = ${g + l}`], dedupeKey: `wb56_gl:${a}:${b}` });
+            }),
+            makeBankEntry('wb56_percent_basic', '백분율 구하기', (rng) => {
+              const base = rng.pick([200, 250, 400, 500, 800]), pct = rng.pick([15, 20, 25, 30, 40, 60]);
+              const part = base * pct / 100;
+              return mp({ prompt: `전체 ${base}명 중 ${part}명은 전체의 몇 %인가요?`, answerDisplay: `${pct}%`, solutionSteps: [`(${part} ÷ ${base}) × 100 = ${pct}%`], dedupeKey: `wb56_pb:${base}:${pct}` });
+            }),
+            makeBankEntry('wb56_ratio_solve', '비례식 풀기', (rng) => {
+              const a = rng.int(2, 7), b = rng.int(3, 9), k = rng.int(3, 8);
+              return mp({ prompt: '비례식의 성질을 이용해 □ 안에 알맞은 수를 구하세요.', formulaHtml: `${a} : ${b} = ${a * k} : <span class="blank-box"></span>`, answerDisplay: String(b * k), solutionSteps: [`전항에 ${k}를 곱했으므로 후항도 ${b} × ${k} = ${b * k}`], dedupeKey: `wb56_rs:${a}:${b}:${k}` });
+            })
+          ],
+          2: [
+            makeBankEntry('wb56_area_rhombus', '마름모 넓이', (rng) => {
+              const d1 = rng.int(3, 10) * 2, d2 = rng.int(4, 15);
+              return mp({ prompt: `두 대각선의 길이가 각각 ${d1}cm, ${d2}cm인 마름모의 넓이는 몇 cm²인가요?`, answerDisplay: `${d1 * d2 / 2}cm²`, solutionSteps: [`마름모 넓이 = (${d1} × ${d2}) ÷ 2 = ${d1 * d2 / 2}cm²`], dedupeKey: `wb56_rh:${d1}:${d2}` });
+            }),
+            makeBankEntry('wb56_avg_basic', '평균 구하기', (rng) => {
+              const avg = rng.int(75, 92), d1 = rng.int(2, 8), d2 = rng.int(1, 6);
+              const scores = rng.shuffle([avg - d1, avg + d1, avg - d2, avg + d2, avg]);
+              return mp({ prompt: `5과목 시험 점수가 [${scores.join(', ')}]점일 때, 평균은 몇 점인가요?`, answerDisplay: `${avg}점`, solutionSteps: [`총점 ${avg * 5}점 ÷ 5 = ${avg}점`], dedupeKey: `wb56_av:${avg}:${d1}:${d2}` });
+            }),
+            makeBankEntry('wb56_prism_edges', '각기둥·각뿔 구성요소', (rng) => {
+              const n = rng.int(5, 9), isPyr = rng.int(0, 1) === 1;
+              const faces = isPyr ? n + 1 : n + 2, edges = isPyr ? 2 * n : 3 * n, verts = isPyr ? n + 1 : 2 * n;
+              return mp({ prompt: `${n}각${isPyr ? '뿔' : '기둥'}의 면, 모서리, 꼭짓점의 개수를 모두 합하면 얼마인가요?`, answerDisplay: `${faces + edges + verts}개`, solutionSteps: [`면 ${faces} + 모서리 ${edges} + 꼭짓점 ${verts} = ${faces + edges + verts}개`], dedupeKey: `wb56_pe:${n}:${isPyr}` });
+            }),
+            makeBankEntry('wb56_frac_div_mixed', '분수 나눗셈 응용', (rng) => {
+              const a = rng.int(2, 7), b = rng.int(3, 8), c = rng.int(2, 6);
+              const r = reduceFrac(a * c, b);
+              return mp({ prompt: '분수의 나눗셈을 계산해 기약분수(또는 대분수)로 나타내세요.', formulaHtml: `${fmtFracRawHtml(a, b)} ÷ ${fmtFracRawHtml(1, c)} = <span class="blank-box"></span>`, answerDisplay: fmtFracText(r.n, r.d, true), solutionSteps: [`${a}/${b} × ${c} = ${fmtFracText(r.n, r.d, true)}`], dedupeKey: `wb56_fd:${a}:${b}:${c}` });
+            })
+          ],
+          3: [
+            makeBankEntry('wb56_discount_price', '할인 가격 계산', (rng) => {
+              const price = rng.pick([12000, 15000, 20000, 25000, 30000, 40000]), disc = rng.pick([10, 15, 20, 25, 30]);
+              const sale = price * (100 - disc) / 100;
+              return mp({ prompt: `정가가 ${fmtNum(price)}원인 운동화를 ${disc}% 할인해서 샀습니다. 실제로 지불한 금액은 얼마인가요?`, answerDisplay: `${fmtNum(sale)}원`, solutionSteps: [`할인율 ${disc}% → 정가의 ${100 - disc}%`, `${fmtNum(price)} × ${(100 - disc) / 100} = ${fmtNum(sale)}원`], dedupeKey: `wb56_dp:${price}:${disc}` });
+            }),
+            makeBankEntry('wb56_map_scale', '축척 거리 계산', (rng) => {
+              const scaleK = rng.pick([20000, 25000, 50000, 100000]), cm = rng.pick([4, 6, 8, 10, 12]);
+              const km = (cm * scaleK) / 100000;
+              return mp({ prompt: `축척이 1 : ${fmtNum(scaleK)}인 지도에서 두 지점 사이의 거리가 ${cm}cm입니다. 실제 거리는 몇 km인가요?`, answerDisplay: `${fmtFixed(km, 2)}km`, solutionSteps: [`실제 거리 = ${cm} × ${fmtNum(scaleK)} = ${fmtNum(cm * scaleK)}cm`, `1km = 100,000cm이므로 ${fmtFixed(km, 2)}km`], dedupeKey: `wb56_ms:${scaleK}:${cm}` });
+            }),
+            makeBankEntry('wb56_lcm_bus', '배차 간격 동시 출발', (rng) => {
+              const a = rng.pick([6, 8, 10, 12]), b = rng.pick([9, 12, 15, 18].filter(x => x !== a));
+              const m = lcm(a, b);
+              return mp({ prompt: `오전 8시에 동시에 출발한 A버스(${a}분 간격)와 B버스(${b}분 간격)가 처음으로 다시 동시에 출발하는 것은 몇 분 뒤인가요?`, answerDisplay: `${m}분`, solutionSteps: [`${a}와 ${b}의 최소공배수 = ${m}분`], dedupeKey: `wb56_bus:${a}:${b}` });
+            }),
+            makeBankEntry('wb56_prop_share', '비례배분 문장제', (rng) => {
+              const a = rng.int(2, 5), b = rng.int(3, 7), unit = rng.int(10, 25) * 100, tot = (a + b) * unit;
+              const diff = Math.abs(a - b) * unit;
+              return mp({ prompt: `상금 ${fmtNum(tot)}원을 두 사람이 ${a} : ${b}로 비례배분할 때, 더 많이 받는 사람은 더 적게 받는 사람보다 얼마를 더 받나요?`, answerDisplay: `${fmtNum(diff)}원`, solutionSteps: [`1비율당 금액 = ${fmtNum(tot)} ÷ ${a + b} = ${fmtNum(unit)}원`, `차이 = |${a}−${b}| × ${fmtNum(unit)} = ${fmtNum(diff)}원`], dedupeKey: `wb56_ps:${a}:${b}:${unit}` });
+            }),
+            makeBankEntry('wb56_box_water', '수조 물의 높이', (rng) => {
+              const w = rng.int(4, 10) * 5, d = rng.int(3, 8) * 5, h = rng.int(4, 14);
+              const vol = w * d * h;
+              return mp({ prompt: `밑면의 가로가 ${w}cm, 세로가 ${d}cm인 직육면체 수조에 물 ${fmtNum(vol)}cm³를 부었습니다. 물의 높이는 몇 cm인가요?`, answerDisplay: `${h}cm`, solutionSteps: [`밑넓이 = ${w} × ${d} = ${w * d}cm²`, `높이 = ${fmtNum(vol)} ÷ ${w * d} = ${h}cm`], dedupeKey: `wb56_bw:${w}:${d}:${h}` });
+            })
+          ],
+          4: [
+            makeBankEntry('wb56_cost_profit', '원가·정가·판매가', (rng) => {
+              const cost = rng.pick([10000, 20000, 30000, 40000]), markup = rng.pick([20, 25, 30, 40]), disc = rng.pick([10, 20]);
+              const list = cost * (100 + markup) / 100;
+              const sale = list * (100 - disc) / 100;
+              const profit = sale - cost;
+              return mp({ prompt: `원가가 ${fmtNum(cost)}원인 물건에 ${markup}%의 이익을 붙여 정가를 매긴 뒤, 정가에서 ${disc}% 할인해 팔았습니다. 판매 가격(원)은 얼마인가요?`, answerDisplay: `${fmtNum(sale)}원`, solutionSteps: [`정가 = ${fmtNum(cost)} × ${(100 + markup) / 100} = ${fmtNum(list)}원`, `판매가 = ${fmtNum(list)} × ${(100 - disc) / 100} = ${fmtNum(sale)}원 (순이익 ${fmtNum(profit)}원)`], dedupeKey: `wb56_cp:${cost}:${markup}:${disc}` });
+            }),
+            makeBankEntry('wb56_gcd_tile', '최대공약수 타일', (rng) => {
+              const g = rng.pick([6, 8, 9, 12, 15]), a = rng.pick([2, 3, 4, 5]), b = rng.pick([3, 5, 7].filter(x => gcd(x, a) === 1));
+              const w = g * a, h = g * b;
+              return mp({ prompt: `가로 ${w}cm, 세로 ${h}cm인 직사각형 벽에 남는 부분 없이 가장 큰 정사각형 타일을 붙이려고 합니다. 필요한 타일은 최소 몇 장인가요?`, answerDisplay: `${a * b}장`, solutionSteps: [`타일 한 변 = gcd(${w}, ${h}) = ${g}cm`, `가로 ${a}장 × 세로 ${b}장 = ${a * b}장`], dedupeKey: `wb56_gt:${w}:${h}` });
+            }),
+            makeBankEntry('wb56_circle_track', '바퀴 회전 거리', (rng) => {
+              const r = rng.pick([10, 15, 20, 25, 30]), turns = rng.pick([5, 10, 20]);
+              const dist = fmtFixed(2 * r * 3.14 * turns, 2);
+              return mp({ prompt: `반지름이 ${r}cm인 자전거 바퀴가 ${turns}바퀴 굴러갔습니다. 이동한 거리는 몇 cm인가요? (원주율 3.14)`, answerDisplay: `${dist}cm`, solutionSteps: [`1바퀴 원주 = 2 × ${r} × 3.14 = ${fmtFixed(2 * r * 3.14, 2)}cm`, `${turns}바퀴 = ${dist}cm`], dedupeKey: `wb56_ct:${r}:${turns}` });
+            }),
+            makeBankEntry('wb56_speed_avg', '왕복 평균 속력', (rng) => {
+              const pairs = [[30, 60, 40], [20, 60, 30], [40, 60, 48], [60, 120, 80], [15, 30, 20]];
+              const [v1, v2, ans] = rng.pick(pairs);
+              return mp({ prompt: `학교까지 갈 때는 시속 ${v1}km, 같은 길을 돌아올 때는 시속 ${v2}km로 이동했습니다. 왕복 평균 속력은 시속 몇 km인가요?`, answerDisplay: `${ans}km`, solutionSteps: [`편도 거리를 ${v1 * v2}km로 두면 갈 때 ${v2}시간, 올 때 ${v1}시간`, `왕복 평균 속력 = (2×${v1}×${v2}) ÷ (${v1}+${v2}) = ${ans}km/h`], dedupeKey: `wb56_sa:${v1}:${v2}` });
+            })
+          ],
+          5: [
+            makeBankEntry('wb56_train_tunnel', '기차 터널 통과', (rng) => {
+              const v = rng.pick([15, 20, 25, 30]), sec = rng.int(12, 35), train = rng.pick([100, 120, 150, 200]);
+              const tunnel = v * sec - train;
+              return mp({ prompt: `[사고력] 길이가 ${train}m인 기차가 초속 ${v}m로 길이가 ${tunnel}m인 터널을 완전히 통과하는 데 몇 초가 걸리나요?`, answerDisplay: `${sec}초`, solutionSteps: [`완전 통과 이동 거리 = ${train} + ${tunnel} = ${train + tunnel}m`, `시간 = ${train + tunnel} ÷ ${v} = ${sec}초`], dedupeKey: `wb56_tt:${v}:${sec}:${train}` });
+            }),
+            makeBankEntry('wb56_catch_up', '추월산(따라잡기)', (rng) => {
+              const v1 = rng.pick([50, 60, 70]), v2 = v1 + rng.pick([20, 30, 40]), lead = rng.pick([4, 6, 8, 10]);
+              const dist = v1 * lead;
+              if (dist % (v2 - v1) !== 0) {
+                const t = rng.int(3, 8);
+                return mp({ prompt: `[사고력] 동생이 분속 60m로 출발한 지 ${t * 2}분 뒤에 형이 분속 90m로 뒤따라 출발했습니다. 형은 출발한 지 몇 분 만에 동생을 따라잡나요?`, answerDisplay: `${t * 4}분`, solutionSteps: [`먼저 간 거리 = 60 × ${t * 2} = ${60 * t * 2}m`, `매분 30m씩 좁혀지므로 ${60 * t * 2} ÷ 30 = ${t * 4}분`], dedupeKey: `wb56_cu_fb:${t}` });
+              }
+              const ans = dist / (v2 - v1);
+              return mp({ prompt: `[사고력] 동생이 분속 ${v1}m로 출발한 지 ${lead}분 뒤에 형이 분속 ${v2}m로 같은 길을 뒤따라 출발했습니다. 형은 출발한 지 몇 분 만에 동생을 따라잡나요?`, answerDisplay: `${ans}분`, solutionSteps: [`동생이 먼저 간 거리 = ${v1} × ${lead} = ${dist}m`, `1분당 좁히는 거리 = ${v2} − ${v1} = ${v2 - v1}m → ${dist} ÷ ${v2 - v1} = ${ans}분`], dedupeKey: `wb56_cu:${v1}:${v2}:${lead}` });
+            }),
+            makeBankEntry('wb56_prob_dice', '주사위 확률', (rng) => {
+              const target = rng.int(4, 10);
+              let ways = 0;
+              for (let a = 1; a <= 6; a++) for (let b = 1; b <= 6; b++) if (a + b === target) ways++;
+              const r = reduceFrac(ways, 36);
+              return mp({ prompt: `[사고력] 서로 다른 두 개의 주사위를 동시에 던질 때, 나온 두 눈의 합이 ${target}이(가) 될 가능성을 기약분수로 나타내세요.`, answerDisplay: fmtFracText(r.n, r.d, false), solutionSteps: [`전체 경우의 수 36가지 중 합이 ${target}인 경우는 ${ways}가지`, `${ways}/36 = ${fmtFracText(r.n, r.d, false)}`], dedupeKey: `wb56_pd:${target}` });
+            }),
+            makeBankEntry('wb56_river_boat', '유수산(강물 배)', (rng) => {
+              const v = rng.pick([10, 12, 15, 18]), s = rng.pick([2, 3, 4]), hrs = rng.int(2, 5);
+              const dist = (v - s) * hrs;
+              return mp({ prompt: `[사고력] 흐르지 않는 물에서 시속 ${v}km로 달리는 배가 시속 ${s}km로 흐르는 강물을 거슬러 ${dist}km를 올라가는 데 몇 시간 걸리나요?`, answerDisplay: `${hrs}시간`, solutionSteps: [`거슬러 올라가는 속력 = ${v} − ${s} = ${v - s}km/h`, `시간 = ${dist} ÷ ${v - s} = ${hrs}시간`], dedupeKey: `wb56_rb:${v}:${s}:${hrs}` });
+            })
+          ]
+        }
+      };
+
+      // ============================================================
       // 8. 문제지 생성 엔진 (중복 방지 + 비복원 셔플 + 자동 검산)
       // ============================================================
       function getGradeBand(grade) {
@@ -1819,9 +2149,19 @@
         const targetUnits = cfg.unit === 'all' ? semUnits : semUnits.filter(u => u.code === cfg.unit);
         const unitPool = targetUnits.length > 0 ? targetUnits : allUnits;
 
-        const bandBank = BAND_ARCHETYPES[getGradeBand(cfg.grade)] || BAND_ARCHETYPES[34];
-        let bankDeck = rng.shuffle(bandBank);
-        let bankIdx = 0;
+        const band = getGradeBand(cfg.grade);
+        const bandBank = BAND_ARCHETYPES[band] || BAND_ARCHETYPES[34];
+        const wbBand = WORKBOOK_BANK[band] || WORKBOOK_BANK[34];
+
+        // 레벨별 문제집 유형 덱을 각각 비복원 셔플
+        const wbDecks = {};
+        const wbIdx = {};
+        [1, 2, 3, 4, 5].forEach(lv => {
+          const baseList = (wbBand[lv] || []).slice();
+          const merged = lv === 5 ? baseList.concat(bandBank) : baseList;
+          wbDecks[lv] = rng.shuffle(merged);
+          wbIdx[lv] = 0;
+        });
 
         const problems = [];
         const seenKeys = new Set();
@@ -1832,14 +2172,23 @@
           const unitObj = unitPool[i % unitPool.length];
           let chosen = null;
 
-          // 경시반(lvl 5)이나 전체 단원 혼합 시 확장 문제 은행과 단원 생성기를 조화롭게 섞음
-          for (let attempt = 0; attempt < 25; attempt++) {
-            const useBank = (lvl === 5 && (cfg.unit === 'all' || attempt >= 4)) || (lvl === 4 && attempt >= 10);
+          // 전체 단원 모드에서는 단원 생성기(50%)와 문제집 유형 은행(50%)을 균형 있게 교차 출제
+          // 특정 단원 선택 시에는 해당 단원 생성기를 우선하되, 100문항 등 대용량 중복 시 동일 난이도 은행으로 자연스럽게 보강
+          const preferBank = (cfg.unit === 'all' && i % 2 === 1);
+
+          for (let attempt = 0; attempt < 30; attempt++) {
+            const deck = wbDecks[lvl] || [];
+            const useBank = deck.length > 0 && (
+              (preferBank && attempt < 15) ||
+              (lvl === 5 && (cfg.unit === 'all' || attempt >= 5)) ||
+              (cfg.unit === 'all' && attempt >= 10) ||
+              (cfg.unit !== 'all' && attempt >= 18)
+            );
             let cand;
-            if (useBank && bankDeck.length > 0) {
-              const entry = bankDeck[bankIdx % bankDeck.length];
-              bankIdx++;
-              cand = entry.fn(rng);
+            if (useBank) {
+              const entry = deck[wbIdx[lvl] % deck.length];
+              wbIdx[lvl]++;
+              cand = entry.fn(rng, cfg.grade);
               cand.unitName = entry.label;
               cand.archLabel = entry.label;
             } else {
@@ -1849,7 +2198,7 @@
             }
             cand.level = lvl;
             const key = cand.dedupeKey || `${cand.prompt}|${cand.formulaHtml}|${cand.answerDisplay}`;
-            if (!seenKeys.has(key) || attempt === 24) {
+            if (!seenKeys.has(key) || attempt === 29) {
               seenKeys.add(key);
               chosen = cand;
               break;
